@@ -4,7 +4,7 @@
 
 ## Descarga para Claude o desarrollo local
 
-Usá un entorno con Git LFS y acceso de lectura al repositorio privado. Desde Git Bash o Linux ejecutá
+Usá un entorno con Git LFS. El repositorio es público. Desde Git Bash o Linux ejecutá
 
 ```bash
 git lfs install
