@@ -1,0 +1,98 @@
+{
+ "Drive": {
+  "frames": 61,
+  "quat_sign_flips": 40,
+  "max_ang_vel_deg_f": 16.14,
+  "max_jerk_deg_f3": 0.09,
+  "jerk_bone": "Eye",
+  "seam_pose_err_deg": 123.88,
+  "hips_speed_mps_mean": 1.0,
+  "hips_speed_cv": 0.0,
+  "hips_z_purity": 0.6475259402381237,
+  "hips_x_purity": null
+ },
+ "Drive_InPlace": {
+  "frames": 61,
+  "quat_sign_flips": 40,
+  "max_ang_vel_deg_f": 16.14,
+  "max_jerk_deg_f3": 0.09,
+  "jerk_bone": "Eye",
+  "seam_pose_err_deg": 123.88,
+  "hips_speed_mps_mean": 0.0,
+  "hips_speed_cv": 0.0,
+  "hips_z_purity": 0.6475259402381237,
+  "hips_x_purity": null
+ },
+ "Idle": {
+  "frames": 121,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 1.91,
+  "max_jerk_deg_f3": 0.1,
+  "jerk_bone": "WheelR00",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.0,
+  "hips_speed_cv": 0.0,
+  "hips_z_purity": 0.6574171897683464,
+  "hips_x_purity": null
+ },
+ "Ram": {
+  "frames": 55,
+  "quat_sign_flips": 40,
+  "max_ang_vel_deg_f": 118.93,
+  "max_jerk_deg_f3": 70.59,
+  "jerk_bone": "WheelR00",
+  "seam_pose_err_deg": 121.34,
+  "hips_speed_mps_mean": 1.555,
+  "hips_speed_cv": 1.418,
+  "hips_z_purity": 0.20646259377324006,
+  "hips_x_purity": null
+ },
+ "Reverse": {
+  "frames": 61,
+  "quat_sign_flips": 26,
+  "max_ang_vel_deg_f": 11.3,
+  "max_jerk_deg_f3": 0.1,
+  "jerk_bone": "Eye",
+  "seam_pose_err_deg": 93.98,
+  "hips_speed_mps_mean": 0.7,
+  "hips_speed_cv": 0.0,
+  "hips_z_purity": 0.6475259404161763,
+  "hips_x_purity": null
+ },
+ "Sensor_Lock": {
+  "frames": 73,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 4.74,
+  "max_jerk_deg_f3": 2.92,
+  "jerk_bone": "Eye",
+  "seam_pose_err_deg": 6.0,
+  "hips_speed_mps_mean": 0.0,
+  "hips_speed_cv": 0.0,
+  "hips_z_purity": 0.6473847240079944,
+  "hips_x_purity": null
+ },
+ "Turn_Left": {
+  "frames": 61,
+  "quat_sign_flips": 26,
+  "max_ang_vel_deg_f": 11.87,
+  "max_jerk_deg_f3": 0.13,
+  "jerk_bone": "Eye",
+  "seam_pose_err_deg": 268.83,
+  "hips_speed_mps_mean": 0.0,
+  "hips_speed_cv": 0.0,
+  "hips_z_purity": 0.6475259405459793,
+  "hips_x_purity": null
+ },
+ "Turn_Right": {
+  "frames": 61,
+  "quat_sign_flips": 26,
+  "max_ang_vel_deg_f": 11.87,
+  "max_jerk_deg_f3": 0.13,
+  "jerk_bone": "Eye",
+  "seam_pose_err_deg": 268.83,
+  "hips_speed_mps_mean": 0.0,
+  "hips_speed_cv": 0.0,
+  "hips_z_purity": 0.6475259405459793,
+  "hips_x_purity": null
+ }
+}

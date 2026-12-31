@@ -1,0 +1,32 @@
+{
+ "wrist_twist_90": {
+  "verts": 134,
+  "mean_radius_ratio": 0.803,
+  "min_ratio_p5": 0.712
+ },
+ "wrist_twist_90_forearm_mid": {
+  "verts": 109,
+  "mean_radius_ratio": 1.0,
+  "min_ratio_p5": 1.0
+ },
+ "elbow_bend_130": {
+  "verts": 51,
+  "mean_radius_ratio": 0.701,
+  "min_ratio_p5": 0.452
+ },
+ "knee_bend_120": {
+  "verts": 83,
+  "mean_radius_ratio": 0.939,
+  "min_ratio_p5": 0.517
+ },
+ "shoulder_raise_70": {
+  "verts": 1004,
+  "mean_radius_ratio": 0.996,
+  "min_ratio_p5": 0.887
+ },
+ "hip_flex_100": {
+  "verts": 251,
+  "mean_radius_ratio": 0.967,
+  "min_ratio_p5": 0.749
+ }
+}

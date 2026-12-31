@@ -1,0 +1,110 @@
+{
+ "Body_Ram": {
+  "frames": 37,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 25.66,
+  "max_jerk_deg_f3": 18.23,
+  "jerk_bone": "RightLowerLeg",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.899,
+  "hips_speed_cv": 1.456,
+  "hips_z_purity": 0.8596519300134772,
+  "hips_x_purity": null
+ },
+ "Cannon_Fire": {
+  "frames": 41,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 11.56,
+  "max_jerk_deg_f3": 21.7,
+  "jerk_bone": "LeftUpperArm",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.09,
+  "hips_speed_cv": 3.202,
+  "hips_z_purity": 0.9469461127624847,
+  "hips_x_purity": null
+ },
+ "Gatling_Burst": {
+  "frames": 49,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 17.66,
+  "max_jerk_deg_f3": 3.66,
+  "jerk_bone": "RightLowerArm",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.195,
+  "hips_speed_cv": 0.92,
+  "hips_z_purity": 0.982124752467285,
+  "hips_x_purity": null
+ },
+ "Idle": {
+  "frames": 121,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 1.13,
+  "max_jerk_deg_f3": 0.39,
+  "jerk_bone": "Torso",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.0,
+  "hips_speed_cv": 0.0,
+  "hips_z_purity": 0.6601380584741371,
+  "hips_x_purity": null
+ },
+ "Strafe_Left": {
+  "frames": 41,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 7.66,
+  "max_jerk_deg_f3": 8.32,
+  "jerk_bone": "LeftLowerLeg",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.45,
+  "hips_speed_cv": 0.222,
+  "hips_z_purity": 0.5604694060562078,
+  "hips_x_purity": 0.9577713501002774
+ },
+ "Strafe_Right": {
+  "frames": 41,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 15.66,
+  "max_jerk_deg_f3": 15.43,
+  "jerk_bone": "LeftLowerLeg",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.45,
+  "hips_speed_cv": 0.222,
+  "hips_z_purity": 0.5604694060562078,
+  "hips_x_purity": 0.909602064832613
+ },
+ "Walk": {
+  "frames": 41,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 13.82,
+  "max_jerk_deg_f3": 8.62,
+  "jerk_bone": "LeftUpperLeg",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.831,
+  "hips_speed_cv": 0.005,
+  "hips_z_purity": 0.5604694060562078,
+  "hips_x_purity": 0.7732741162644686
+ },
+ "Walk_Back": {
+  "frames": 47,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 8.44,
+  "max_jerk_deg_f3": 9.03,
+  "jerk_bone": "LeftLowerLeg",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.529,
+  "hips_speed_cv": 0.01,
+  "hips_z_purity": 0.5626318885202752,
+  "hips_x_purity": 0.7767626463874541
+ },
+ "Walk_InPlace": {
+  "frames": 41,
+  "quat_sign_flips": 0,
+  "max_ang_vel_deg_f": 13.82,
+  "max_jerk_deg_f3": 8.62,
+  "jerk_bone": "LeftUpperLeg",
+  "seam_pose_err_deg": 0.0,
+  "hips_speed_mps_mean": 0.09,
+  "hips_speed_cv": 0.481,
+  "hips_z_purity": 0.5604694060562078,
+  "hips_x_purity": 0.7732741162644686
+ }
+}
