@@ -1,0 +1,32 @@
+{
+ "Idle": {
+  "frames": [
+   0,
+   120
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 480,
+  "min_foot_z_mm": -0.0
+ },
+ "Walk": {
+  "frames": [
+   0,
+   40
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 104,
+  "min_foot_z_mm": -0.0
+ },
+ "Walk_InPlace": {
+  "frames": [
+   0,
+   40
+  ],
+  "max_slide_mm": 27.5,
+  "mean_slide_mm": 27.5,
+  "contact_samples": 104,
+  "min_foot_z_mm": -0.0
+ }
+}
