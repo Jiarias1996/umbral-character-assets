@@ -1,0 +1,38 @@
+name: Importar UMBRAL
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar y verificar
+        env:
+          MODELOS: ${{ secrets.UMBRAL_GLB }}
+        run: |
+          set -eu
+          git lfs install --local
+          python3 - <<'PY'
+          import os,struct,json,pathlib,subprocess,hashlib
+          urls=os.environ['MODELOS'].strip().splitlines()
+          assert len(set(urls))==len(urls)==19
+          for i,url in enumerate(urls):
+              assert url.startswith('https://assets.meshy.ai/')
+              p=pathlib.Path('humanos' if i<14 else 'robots')/('%02d.glb'%(i+1 if i<14 else i-13))
+              p.parent.mkdir(exist_ok=True)
+              subprocess.run(['curl','-fs','--retry','3','-o',str(p),url],stderr=subprocess.DEVNULL,check=False)
+              with p.open('rb') as f:
+                  magic,v,size,n,kind=struct.unpack('<4sIII4s',f.read(20))
+                  assert (magic,v,size,kind)==(b'glTF',2,p.stat().st_size,b'JSON')
+                  j=json.loads(f.read(n))
+                  assert j['meshes'] and j['images']
+              print(p,size,flush=True)
+          PY
+          sha256sum humanos/*.glb robots/*.glb > SHA256SUMS
+          test "$(cut -c1-64 SHA256SUMS | sort -u | wc -l)" = 19
+          git add humanos robots SHA256SUMS
+          test "$(git lfs ls-files | wc -l)" = 19
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "UMBRAL · 19 personajes GLB con Git LFS"
+          git lfs fsck
+          git push origin HEAD:main
