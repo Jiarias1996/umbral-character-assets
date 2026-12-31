@@ -1,0 +1,158 @@
+{
+ "Crouch_Idle": {
+  "mm": 54.5,
+  "n10": 9,
+  "pair": "legL->legR",
+  "f": 51
+ },
+ "Crouch_Walk": {
+  "mm": 56.4,
+  "n10": 7,
+  "pair": "legL->legR",
+  "f": 15
+ },
+ "Guard": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hands_Fist": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hands_Grip": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hands_Relaxed": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hit_React": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Idle": {
+  "mm": 41.8,
+  "n10": 7,
+  "pair": "legL->legR",
+  "f": 87
+ },
+ "Kick_Front": {
+  "mm": 46.6,
+  "n10": 4,
+  "pair": "legL->legR",
+  "f": 6
+ },
+ "Pistol_Aim": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Pistol_Fire": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Pistol_Idle": {
+  "mm": 41.3,
+  "n10": 7,
+  "pair": "legL->legR",
+  "f": 24
+ },
+ "Punch_Cross": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Punch_Jab": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Run": {
+  "mm": 52.7,
+  "n10": 9,
+  "pair": "armL->torso",
+  "f": 9
+ },
+ "Run_InPlace": {
+  "mm": 52.7,
+  "n10": 9,
+  "pair": "armL->torso",
+  "f": 9
+ },
+ "Shotgun_Aim": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shotgun_Fire": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shotgun_Idle": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shotgun_Pump": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shove": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Strafe_Left": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Strafe_Right": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Walk": {
+  "mm": 41.9,
+  "n10": 11,
+  "pair": "legL->legR",
+  "f": 24
+ },
+ "Walk_Back": {
+  "mm": 51.8,
+  "n10": 22,
+  "pair": "legL->legR",
+  "f": 27
+ },
+ "Walk_InPlace": {
+  "mm": 41.9,
+  "n10": 11,
+  "pair": "legL->legR",
+  "f": 24
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "rest_far_pairs": 0,
+ "rest_body_pairs": 0,
+ "Harpoon_Aim": {
+  "bad_edges_pct_max": 0.908,
+  "bad_edges_pct_mean": 0.843,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Harpoon_Thrust": {
+  "bad_edges_pct_max": 1.15,
+  "bad_edges_pct_mean": 0.708,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Idle": {
+  "bad_edges_pct_max": 0.374,
+  "bad_edges_pct_mean": 0.213,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Leg_Stomp": {
+  "bad_edges_pct_max": 0.494,
+  "bad_edges_pct_mean": 0.247,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Turn_Left": {
+  "bad_edges_pct_max": 0.325,
+  "bad_edges_pct_mean": 0.168,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Turn_Right": {
+  "bad_edges_pct_max": 0.306,
+  "bad_edges_pct_mean": 0.171,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Walk": {
+  "bad_edges_pct_max": 0.4,
+  "bad_edges_pct_mean": 0.215,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Walk_Back": {
+  "bad_edges_pct_max": 0.37,
+  "bad_edges_pct_mean": 0.21,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Walk_InPlace": {
+  "bad_edges_pct_max": 0.4,
+  "bad_edges_pct_mean": 0.215,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ }
+}

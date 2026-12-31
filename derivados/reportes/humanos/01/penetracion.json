@@ -1,0 +1,158 @@
+{
+ "Crouch_Idle": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Crouch_Walk": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Guard": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hands_Fist": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hands_Grip": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hands_Relaxed": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hit_React": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Idle": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Kick_Front": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Pistol_Aim": {
+  "mm": 23.1,
+  "n10": 3,
+  "pair": "armR->torso",
+  "f": 39
+ },
+ "Pistol_Fire": {
+  "mm": 41.2,
+  "n10": 6,
+  "pair": "armR->torso",
+  "f": 3
+ },
+ "Pistol_Idle": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Punch_Cross": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Punch_Jab": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Run": {
+  "mm": 57.7,
+  "n10": 9,
+  "pair": "armR->legR",
+  "f": 3
+ },
+ "Run_InPlace": {
+  "mm": 57.7,
+  "n10": 9,
+  "pair": "armR->legR",
+  "f": 3
+ },
+ "Shotgun_Aim": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shotgun_Fire": {
+  "mm": 55.6,
+  "n10": 5,
+  "pair": "armR->torso",
+  "f": 3
+ },
+ "Shotgun_Idle": {
+  "mm": 38.2,
+  "n10": 5,
+  "pair": "armR->torso",
+  "f": 39
+ },
+ "Shotgun_Pump": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shove": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Strafe_Left": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Strafe_Right": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Walk": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Walk_Back": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Walk_InPlace": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ }
+}

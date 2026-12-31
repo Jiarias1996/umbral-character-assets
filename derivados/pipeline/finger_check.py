@@ -32,4 +32,7 @@ def run(blend,poses=('Rest','ArmsDown','Reach_Grip'),acts=('Idle','Walk','Hands_
         ob.animation_data.action=None
     return rep
 if __name__=='__main__':
-    r=run(sys.argv[-1]);print("FINGERREP",json.dumps(r))
+    A=os.environ.get('ACTS');acts=tuple(a.name for a in bpy.data.actions) if False else None
+    if A=='ALL':
+        bpy.ops.wm.open_mainfile(filepath=sys.argv[-1]);acts=tuple(a.name for a in bpy.data.actions)
+    r=run(sys.argv[-1],acts=acts) if acts else run(sys.argv[-1]);print("FINGERREP",json.dumps(r))

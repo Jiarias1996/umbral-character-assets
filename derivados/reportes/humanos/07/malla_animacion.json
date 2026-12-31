@@ -1,5 +1,6 @@
 {
  "rest_far_pairs": 0,
+ "rest_body_pairs": 0,
  "Hands_Fist": {
   "bad_edges_pct_max": 0.22,
   "bad_edges_pct_mean": 0.22,
@@ -15,15 +16,15 @@
    ],
    [
     [
-     "LeftIndexProximal",
-     "LeftThumbProximal"
+     "RightIndexDistal",
+     "RightThumbDistal"
     ],
     1
    ],
    [
     [
-     "RightIndexDistal",
-     "RightThumbDistal"
+     "LeftIndexProximal",
+     "LeftThumbProximal"
     ],
     1
    ],
@@ -34,27 +35,33 @@
     ],
     1
    ]
-  ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
  },
  "Hands_Grip": {
   "bad_edges_pct_max": 0.141,
   "bad_edges_pct_mean": 0.141,
   "new_far_intersections_max": 0,
   "new_far_intersections_mean": 0.0,
-  "top_pairs": []
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
  },
  "Hands_Relaxed": {
   "bad_edges_pct_max": 0.021,
   "bad_edges_pct_mean": 0.021,
   "new_far_intersections_max": 0,
   "new_far_intersections_mean": 0.0,
-  "top_pairs": []
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
  },
  "Idle": {
-  "bad_edges_pct_max": 0.217,
+  "bad_edges_pct_max": 0.218,
   "bad_edges_pct_mean": 0.193,
-  "new_far_intersections_max": 32,
-  "new_far_intersections_mean": 26.1,
+  "new_far_intersections_max": 30,
+  "new_far_intersections_mean": 24.2,
   "top_pairs": [
    [
     [
@@ -70,20 +77,34 @@
     ],
     1
    ]
+  ],
+  "body_limb_new_max": 30,
+  "body_top": [
+   [
+    [
+     "LeftLowerLeg",
+     "RightLowerLeg"
+    ],
+    1108
+   ]
   ]
  },
  "Walk": {
-  "bad_edges_pct_max": 3.474,
-  "bad_edges_pct_mean": 2.802,
+  "bad_edges_pct_max": 0.285,
+  "bad_edges_pct_mean": 0.248,
   "new_far_intersections_max": 0,
   "new_far_intersections_mean": 0.0,
-  "top_pairs": []
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
  },
  "Walk_InPlace": {
-  "bad_edges_pct_max": 3.474,
-  "bad_edges_pct_mean": 2.802,
+  "bad_edges_pct_max": 0.285,
+  "bad_edges_pct_mean": 0.248,
   "new_far_intersections_max": 0,
   "new_far_intersections_mean": 0.0,
-  "top_pairs": []
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
  }
 }

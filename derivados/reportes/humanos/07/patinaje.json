@@ -7,7 +7,7 @@
   "max_slide_mm": 0.0,
   "mean_slide_mm": 0.0,
   "contact_samples": 4,
-  "min_foot_z_mm": -0.0
+  "min_foot_z_mm": 0.0
  },
  "Hands_Grip": {
   "frames": [
@@ -17,7 +17,7 @@
   "max_slide_mm": 0.0,
   "mean_slide_mm": 0.0,
   "contact_samples": 4,
-  "min_foot_z_mm": -0.0
+  "min_foot_z_mm": 0.0
  },
  "Hands_Relaxed": {
   "frames": [
@@ -27,7 +27,7 @@
   "max_slide_mm": 0.0,
   "mean_slide_mm": 0.0,
   "contact_samples": 4,
-  "min_foot_z_mm": -0.0
+  "min_foot_z_mm": 0.0
  },
  "Idle": {
   "frames": [

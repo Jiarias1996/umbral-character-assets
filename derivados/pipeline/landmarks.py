@@ -1,4 +1,4 @@
-import sys;import os;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import sys,os;import os;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from common import *
 def human_landmarks(m,H):
     v=verts_np(m);x,y,z=v[:,0],v[:,1],v[:,2]
@@ -31,7 +31,7 @@ def human_landmarks(m,H):
     me=m.data;me.calc_loop_triangles()
     tri=np.empty(len(me.loop_triangles)*3,dtype=np.int64);me.loop_triangles.foreach_get('vertices',tri);T=v[tri.reshape(-1,3)]
     crotch=None
-    for zz in np.arange(0.30*H,0.62*H,0.003*H):
+    for zz in np.arange(float(os.environ.get('CROTCH_MIN','0.38'))*H,0.62*H,0.003*H):
         zt=T[:,:,2];sel=(zt.min(1)<zz)&(zt.max(1)>zz)
         tt=T[sel];hit=False
         for t in tt:
@@ -42,6 +42,7 @@ def human_landmarks(m,H):
                     f=(zz-za)/(zb-za);pts.append(t[a]+(t[b]-t[a])*f)
             if len(pts)==2 and pts[0][0]*pts[1][0]<=0 and abs(pts[0][0]-pts[1][0])<0.05*H: hit=True;break
         if hit: crotch=zz;break
+    if os.environ.get('CROTCH_FIX'): crotch=float(os.environ['CROTCH_FIX'])
     hipz=crotch+0.055*H
     for side,sg in (('Left',1),('Right',-1)):
         def cen(zz,w=0.01*H):

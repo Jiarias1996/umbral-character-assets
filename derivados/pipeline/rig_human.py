@@ -10,6 +10,15 @@ reset();m=import_glb(src);m.name='UMBRAL_Body';normalize_height(m,H)
 import bmesh
 bm=bmesh.new();bm.from_mesh(m.data);bmesh.ops.remove_doubles(bm,verts=bm.verts,dist=1e-5);bm.to_mesh(m.data);bm.free()
 lm=human_landmarks(m,H)
+import os
+if os.environ.get('CUT_LEGS'):
+    # legs fused in the source mesh: remove the thin strip of faces that bridges both legs below the crotch
+    cr=lm['meta']['crotch'];bm=bmesh.new();bm.from_mesh(m.data)
+    kill=[f for f in bm.faces if ((min(v.co.x for v in f.verts)<-0.001 and max(v.co.x for v in f.verts)>0.001) or min(abs(v.co.x) for v in f.verts)<0.0025) and max(v.co.z for v in f.verts)<cr-0.03 and min(v.co.z for v in f.verts)>0.05]
+    bmesh.ops.delete(bm,geom=kill,context='FACES_ONLY');loose=[v for v in bm.verts if not v.link_faces];bmesh.ops.delete(bm,geom=loose,context='VERTS')
+    bd=[e for e in bm.edges if e.is_boundary and all(v.co.z<cr-0.01 and abs(v.co.x)<0.06 and v.co.z>0.04 for v in e.verts)]
+    r=bmesh.ops.holes_fill(bm,edges=bd,sides=0);nf=r['faces'];tri=bmesh.ops.triangulate(bm,faces=nf);bmesh.ops.recalc_face_normals(bm,faces=tri['faces']);print('CAP faces',len(tri['faces']),'boundary edges',len(bd))
+    bm.to_mesh(m.data);bm.free();print('CUT_LEGS faces',len(kill))
 from fingers2 import detect_hand,finger_weights
 fing={}
 for side in ('Left','Right'):
@@ -59,6 +68,12 @@ if len(fcols):
         own=fid[fcols[domf[r]]]
         for c in fcols:
             if fid[c]!=own: W[r,c]=0
+if os.environ.get('CUT_LEGS'):
+    lowm=co[:,2]<lm['meta']['crotch']-0.02
+    for j,n in enumerate(names):
+        if any(k in n for k in ('UpperLeg','LowerLeg','Foot','Toes')):
+            if n.startswith('Left'): W[lowm&(co[:,0]<0),j]=0
+            if n.startswith('Right'): W[lowm&(co[:,0]>0),j]=0
 # limit 4, prune, normalize
 W[W<0.01]=0
 for r in range(N):

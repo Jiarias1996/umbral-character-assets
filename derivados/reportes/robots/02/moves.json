@@ -1,0 +1,663 @@
+{
+ "loc_bones": [
+  "ClawLeft",
+  "ClawRight"
+ ],
+ "walks": [
+  {
+   "name": "Walk_Back",
+   "dir": [
+    0,
+    1
+   ],
+   "stride": 0.45,
+   "frames": 44
+  },
+  {
+   "name": "Strafe_Left",
+   "dir": [
+    1,
+    0
+   ],
+   "stride": 0.55,
+   "frames": 36
+  },
+  {
+   "name": "Strafe_Right",
+   "dir": [
+    -1,
+    0
+   ],
+   "stride": 0.55,
+   "frames": 36
+  }
+ ],
+ "tracks": [
+  {
+   "name": "Pincer_Snap",
+   "frames": 26,
+   "keys": [
+    [
+     0,
+     {}
+    ],
+    [
+     0.35,
+     {
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -28
+       ],
+       [
+        "ClawRight",
+        "X",
+        -28
+       ],
+       [
+        "ClawLeft",
+        "Z",
+        22
+       ],
+       [
+        "ClawRight",
+        "Z",
+        -22
+       ]
+      ],
+      "body": [
+       0,
+       0.024,
+       0,
+       0,
+       0,
+       -3.0
+      ]
+     }
+    ],
+    [
+     0.48,
+     {
+      "ease": "out",
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -14
+       ],
+       [
+        "ClawRight",
+        "X",
+        -14
+       ],
+       [
+        "ClawLeft",
+        "Z",
+        -12
+       ],
+       [
+        "ClawRight",
+        "Z",
+        12
+       ]
+      ],
+      "body": [
+       0,
+       -0.036,
+       0,
+       0,
+       0,
+       1.5
+      ]
+     }
+    ],
+    [
+     0.62,
+     {
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -14
+       ],
+       [
+        "ClawRight",
+        "X",
+        -14
+       ],
+       [
+        "ClawLeft",
+        "Z",
+        -12
+       ],
+       [
+        "ClawRight",
+        "Z",
+        12
+       ]
+      ],
+      "body": [
+       0,
+       -0.03,
+       0,
+       0,
+       0,
+       1.0
+      ]
+     }
+    ],
+    [
+     1,
+     {}
+    ]
+   ],
+   "idle_extra": false
+  },
+  {
+   "name": "Pincer_Jab",
+   "frames": 22,
+   "keys": [
+    [
+     0,
+     {}
+    ],
+    [
+     0.12,
+     {
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -10
+       ],
+       [
+        "ClawRight",
+        "X",
+        -10
+       ]
+      ],
+      "loc": {
+       "ClawLeft": [
+        0,
+        -0.06,
+        0
+       ],
+       "ClawRight": [
+        0,
+        -0.04,
+        0
+       ]
+      }
+     }
+    ],
+    [
+     0.24,
+     {
+      "ease": "out",
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -6
+       ],
+       [
+        "ClawRight",
+        "X",
+        -10
+       ]
+      ],
+      "loc": {
+       "ClawLeft": [
+        0,
+        0.2,
+        0
+       ],
+       "ClawRight": [
+        0,
+        -0.04,
+        0
+       ]
+      },
+      "body": [
+       0.02,
+       -0.03,
+       0,
+       -4,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     0.38,
+     {
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -10
+       ],
+       [
+        "ClawRight",
+        "X",
+        -10
+       ]
+      ],
+      "loc": {
+       "ClawLeft": [
+        0,
+        -0.04,
+        0
+       ],
+       "ClawRight": [
+        0,
+        -0.06,
+        0
+       ]
+      }
+     }
+    ],
+    [
+     0.5,
+     {
+      "ease": "out",
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -10
+       ],
+       [
+        "ClawRight",
+        "X",
+        -6
+       ]
+      ],
+      "loc": {
+       "ClawLeft": [
+        0,
+        -0.04,
+        0
+       ],
+       "ClawRight": [
+        0,
+        0.2,
+        0
+       ]
+      },
+      "body": [
+       -0.02,
+       -0.03,
+       0,
+       4,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     0.64,
+     {
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -10
+       ],
+       [
+        "ClawRight",
+        "X",
+        -10
+       ]
+      ],
+      "loc": {
+       "ClawLeft": [
+        0,
+        -0.06,
+        0
+       ],
+       "ClawRight": [
+        0,
+        -0.04,
+        0
+       ]
+      }
+     }
+    ],
+    [
+     0.76,
+     {
+      "ease": "out",
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -6
+       ],
+       [
+        "ClawRight",
+        "X",
+        -10
+       ]
+      ],
+      "loc": {
+       "ClawLeft": [
+        0,
+        0.2,
+        0
+       ],
+       "ClawRight": [
+        0,
+        -0.04,
+        0
+       ]
+      },
+      "body": [
+       0.02,
+       -0.03,
+       0,
+       -4,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     1,
+     {}
+    ]
+   ],
+   "idle_extra": false
+  },
+  {
+   "name": "Lunge",
+   "frames": 30,
+   "keys": [
+    [
+     0,
+     {}
+    ],
+    [
+     0.3,
+     {
+      "body": [
+       0,
+       0.06,
+       -0.06,
+       0,
+       0,
+       4
+      ],
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -20
+       ],
+       [
+        "ClawRight",
+        "X",
+        -20
+       ],
+       [
+        "ClawLeft",
+        "Z",
+        18
+       ],
+       [
+        "ClawRight",
+        "Z",
+        -18
+       ]
+      ]
+     }
+    ],
+    [
+     0.42,
+     {
+      "ease": "out",
+      "body": [
+       0,
+       -0.18,
+       0.04,
+       0,
+       0,
+       -4
+      ],
+      "feet": {
+       "LegFrontLeft": [
+        0,
+        -0.12,
+        0.1
+       ],
+       "LegFrontRight": [
+        0,
+        -0.12,
+        0.1
+       ]
+      },
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -24
+       ],
+       [
+        "ClawRight",
+        "X",
+        -24
+       ],
+       [
+        "ClawLeft",
+        "Z",
+        20
+       ],
+       [
+        "ClawRight",
+        "Z",
+        -20
+       ]
+      ]
+     }
+    ],
+    [
+     0.52,
+     {
+      "ease": "in",
+      "body": [
+       0,
+       -0.22,
+       -0.03,
+       0,
+       0,
+       5
+      ],
+      "feet": {
+       "LegFrontLeft": [
+        0,
+        -0.22,
+        0
+       ],
+       "LegFrontRight": [
+        0,
+        -0.22,
+        0
+       ]
+      },
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -8
+       ],
+       [
+        "ClawRight",
+        "X",
+        -8
+       ],
+       [
+        "ClawLeft",
+        "Z",
+        -12
+       ],
+       [
+        "ClawRight",
+        "Z",
+        12
+       ]
+      ]
+     }
+    ],
+    [
+     0.7,
+     {
+      "body": [
+       0,
+       -0.2,
+       -0.02,
+       0,
+       0,
+       3
+      ],
+      "feet": {
+       "LegFrontLeft": [
+        0,
+        -0.22,
+        0
+       ],
+       "LegFrontRight": [
+        0,
+        -0.22,
+        0
+       ]
+      },
+      "rot": [
+       [
+        "ClawLeft",
+        "X",
+        -8
+       ],
+       [
+        "ClawRight",
+        "X",
+        -8
+       ],
+       [
+        "ClawLeft",
+        "Z",
+        -12
+       ],
+       [
+        "ClawRight",
+        "Z",
+        12
+       ]
+      ]
+     }
+    ],
+    [
+     0.78,
+     {
+      "body": [
+       0,
+       -0.14,
+       0.0,
+       0,
+       0,
+       1
+      ],
+      "feet": {
+       "LegFrontLeft": [
+        0,
+        -0.11,
+        0.08
+       ],
+       "LegFrontRight": [
+        0,
+        -0.22,
+        0
+       ]
+      }
+     }
+    ],
+    [
+     0.86,
+     {
+      "body": [
+       0,
+       -0.1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "feet": {
+       "LegFrontLeft": [
+        0,
+        0,
+        0
+       ],
+       "LegFrontRight": [
+        0,
+        -0.22,
+        0
+       ]
+      }
+     }
+    ],
+    [
+     0.93,
+     {
+      "body": [
+       0,
+       -0.04,
+       0,
+       0,
+       0,
+       0
+      ],
+      "feet": {
+       "LegFrontLeft": [
+        0,
+        0,
+        0
+       ],
+       "LegFrontRight": [
+        0,
+        -0.11,
+        0.08
+       ]
+      }
+     }
+    ],
+    [
+     1,
+     {
+      "feet": {
+       "LegFrontLeft": [
+        0,
+        0,
+        0
+       ],
+       "LegFrontRight": [
+        0,
+        0,
+        0
+       ]
+      }
+     }
+    ]
+   ],
+   "shake": [
+    [
+     0.01,
+     12,
+     0.52,
+     0.7
+    ]
+   ],
+   "idle_extra": false
+  }
+ ]
+}

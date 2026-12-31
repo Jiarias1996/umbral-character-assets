@@ -1,0 +1,76 @@
+{
+ "rest_far_pairs": 0,
+ "rest_body_pairs": 0,
+ "Drive": {
+  "bad_edges_pct_max": 0.0,
+  "bad_edges_pct_mean": 0.0,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Drive_InPlace": {
+  "bad_edges_pct_max": 0.0,
+  "bad_edges_pct_mean": 0.0,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Idle": {
+  "bad_edges_pct_max": 0.045,
+  "bad_edges_pct_mean": 0.027,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Ram": {
+  "bad_edges_pct_max": 0.0,
+  "bad_edges_pct_mean": 0.0,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Reverse": {
+  "bad_edges_pct_max": 0.118,
+  "bad_edges_pct_mean": 0.118,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Sensor_Lock": {
+  "bad_edges_pct_max": 0.052,
+  "bad_edges_pct_mean": 0.015,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Turn_Left": {
+  "bad_edges_pct_max": 0.034,
+  "bad_edges_pct_mean": 0.027,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Turn_Right": {
+  "bad_edges_pct_max": 0.034,
+  "bad_edges_pct_mean": 0.027,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": [],
+  "body_limb_new_max": 0,
+  "body_top": []
+ }
+}

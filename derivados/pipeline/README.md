@@ -20,3 +20,21 @@ python3 check_glb.py ../humanos/01_rig.glb                               # integ
 ```
 
 Archivos clave: `landmarks.py` (articulaciones del humano a partir de la malla en T-pose), `fingers2.py` (dedos), `voxel_weights.py` (pesos geodésicos en vóxeles), `posing.py` (poses de prueba), `anim_human.py` / `anim_robot.py` (IK analítica de piernas con pies bloqueados).
+
+## Set completo de movimientos (tercera etapa)
+
+```bash
+# Humanos: primero el rig (build_human.sh NN) y después el set completo
+./build_human.sh 01 && ./build_human2.sh 01
+# El humano 13 trae las piernas pegadas en la malla original: se separan y se fija la entrepierna
+CUT_LEGS=1 CROTCH_FIX=0.76 ./build_human.sh 13 && ./build_human2.sh 13
+# Robots: rig de la etapa anterior + movimientos y ataques definidos en reportes/robots/NN/moves.json
+./bpyenv/bin/python anim_legged2.py work/r01_rig.blend work/r01_anim2 work/r01_rig_landmarks.json ../reportes/robots/01/moves.json
+./bpyenv/bin/python anim_robot2.py  work/r04_rig.blend work/r04_anim2 work/r04_rig_landmarks.json
+./bpyenv/bin/python anim_tank2.py   work/r05_rig.blend work/r05_anim2 work/r05_rig_landmarks.json
+# Revisión visual
+./bpyenv/bin/python montage.py work/h01/anim2.blend renders/m_h01 '{"seq":[["Run_InPlace",90,1],["Shotgun_Aim",30,10]]}'
+python3 montage_gif.py renders/m_h01 h01.gif
+```
+
+Archivos nuevos: `anim_human2.py` (todas las acciones humanas, IK de brazos y piernas, anclajes de armas), `estilos_humanos.json` (estilo de cada humano), `anim_legged2.py` (robots con patas: direcciones, giros y ataques por pistas de poses), `anim_robot2.py` (robot 04), `anim_tank2.py` (tanque), `val_depth.py` (cuánto se mete un brazo o una pierna en el cuerpo), `props.py` (armas de referencia solo para los renders).

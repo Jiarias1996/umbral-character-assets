@@ -1,0 +1,1212 @@
+{
+ "rest_far_pairs": 44,
+ "rest_body_pairs": 0,
+ "Crouch_Idle": {
+  "bad_edges_pct_max": 2.281,
+  "bad_edges_pct_mean": 2.259,
+  "new_far_intersections_max": 8,
+  "new_far_intersections_mean": 8.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    46
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    46
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    46
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    46
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    46
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Crouch_Walk": {
+  "bad_edges_pct_max": 2.515,
+  "bad_edges_pct_mean": 2.226,
+  "new_far_intersections_max": 8,
+  "new_far_intersections_mean": 8.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    20
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    20
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    20
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    20
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    20
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Guard": {
+  "bad_edges_pct_max": 1.3,
+  "bad_edges_pct_mean": 1.291,
+  "new_far_intersections_max": 54,
+  "new_far_intersections_mean": 54.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleProximal"
+    ],
+    31
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    31
+   ],
+   [
+    [
+     "RightHand",
+     "RightLittleDistal"
+    ],
+    31
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    31
+   ],
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    31
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Hands_Fist": {
+  "bad_edges_pct_max": 1.29,
+  "bad_edges_pct_mean": 1.29,
+  "new_far_intersections_max": 54,
+  "new_far_intersections_mean": 54.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleProximal"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "RightHand",
+     "RightLittleDistal"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    1
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Hands_Grip": {
+  "bad_edges_pct_max": 0.883,
+  "bad_edges_pct_mean": 0.883,
+  "new_far_intersections_max": 16,
+  "new_far_intersections_mean": 16.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    1
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    1
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Hands_Relaxed": {
+  "bad_edges_pct_max": 0.78,
+  "bad_edges_pct_mean": 0.78,
+  "new_far_intersections_max": 2,
+  "new_far_intersections_mean": 2.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    1
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    1
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Hit_React": {
+  "bad_edges_pct_max": 1.368,
+  "bad_edges_pct_mean": 1.309,
+  "new_far_intersections_max": 54,
+  "new_far_intersections_mean": 54.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleProximal"
+    ],
+    13
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    13
+   ],
+   [
+    [
+     "RightHand",
+     "RightLittleDistal"
+    ],
+    13
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    13
+   ],
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    13
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Idle": {
+  "bad_edges_pct_max": 0.364,
+  "bad_edges_pct_mean": 0.357,
+  "new_far_intersections_max": 2,
+  "new_far_intersections_mean": 2.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    46
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    46
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    46
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    46
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingDistal"
+    ],
+    46
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Kick_Front": {
+  "bad_edges_pct_max": 2.432,
+  "bad_edges_pct_mean": 1.729,
+  "new_far_intersections_max": 54,
+  "new_far_intersections_mean": 54.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleProximal"
+    ],
+    15
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    15
+   ],
+   [
+    [
+     "RightHand",
+     "RightLittleDistal"
+    ],
+    15
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    15
+   ],
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    15
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Pistol_Aim": {
+  "bad_edges_pct_max": 1.174,
+  "bad_edges_pct_mean": 1.174,
+  "new_far_intersections_max": 296,
+  "new_far_intersections_mean": 296.0,
+  "top_pairs": [
+   [
+    [
+     "LeftRingDistal",
+     "RightLittleIntermediate"
+    ],
+    21
+   ],
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    21
+   ],
+   [
+    [
+     "LeftRingDistal",
+     "RightRingIntermediate"
+    ],
+    21
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "RightRingProximal"
+    ],
+    21
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    21
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Pistol_Fire": {
+  "bad_edges_pct_max": 1.185,
+  "bad_edges_pct_mean": 1.177,
+  "new_far_intersections_max": 300,
+  "new_far_intersections_mean": 296.7,
+  "top_pairs": [
+   [
+    [
+     "LeftRingDistal",
+     "RightLittleIntermediate"
+    ],
+    6
+   ],
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    6
+   ],
+   [
+    [
+     "LeftRingDistal",
+     "RightRingIntermediate"
+    ],
+    6
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "RightRingProximal"
+    ],
+    6
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    6
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Pistol_Idle": {
+  "bad_edges_pct_max": 1.295,
+  "bad_edges_pct_mean": 1.291,
+  "new_far_intersections_max": 14,
+  "new_far_intersections_mean": 13.1,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    21
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    21
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    21
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    21
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    21
+   ]
+  ],
+  "body_limb_new_max": 12,
+  "body_top": [
+   [
+    [
+     "Chest",
+     "RightUpperArm"
+    ],
+    234
+   ]
+  ]
+ },
+ "Punch_Cross": {
+  "bad_edges_pct_max": 1.373,
+  "bad_edges_pct_mean": 1.297,
+  "new_far_intersections_max": 54,
+  "new_far_intersections_mean": 49.3,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleProximal"
+    ],
+    12
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    12
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    12
+   ],
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    12
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    12
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Punch_Jab": {
+  "bad_edges_pct_max": 1.3,
+  "bad_edges_pct_mean": 1.291,
+  "new_far_intersections_max": 54,
+  "new_far_intersections_mean": 54.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleProximal"
+    ],
+    10
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    10
+   ],
+   [
+    [
+     "RightHand",
+     "RightLittleDistal"
+    ],
+    10
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    10
+   ],
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    10
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Run": {
+  "bad_edges_pct_max": 2.105,
+  "bad_edges_pct_mean": 1.539,
+  "new_far_intersections_max": 176,
+  "new_far_intersections_mean": 147.2,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    10
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    10
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    10
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    10
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    10
+   ]
+  ],
+  "body_limb_new_max": 164,
+  "body_top": [
+   [
+    [
+     "Chest",
+     "LeftUpperArm"
+    ],
+    836
+   ],
+   [
+    [
+     "Chest",
+     "RightUpperArm"
+    ],
+    516
+   ]
+  ]
+ },
+ "Run_InPlace": {
+  "bad_edges_pct_max": 2.105,
+  "bad_edges_pct_mean": 1.539,
+  "new_far_intersections_max": 176,
+  "new_far_intersections_mean": 147.2,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    10
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    10
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    10
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    10
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    10
+   ]
+  ],
+  "body_limb_new_max": 164,
+  "body_top": [
+   [
+    [
+     "Chest",
+     "LeftUpperArm"
+    ],
+    836
+   ],
+   [
+    [
+     "Chest",
+     "RightUpperArm"
+    ],
+    516
+   ]
+  ]
+ },
+ "Shotgun_Aim": {
+  "bad_edges_pct_max": 1.666,
+  "bad_edges_pct_mean": 1.666,
+  "new_far_intersections_max": 16,
+  "new_far_intersections_mean": 16.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    21
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    21
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    21
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    21
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    21
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Shotgun_Fire": {
+  "bad_edges_pct_max": 1.686,
+  "bad_edges_pct_mean": 1.67,
+  "new_far_intersections_max": 20,
+  "new_far_intersections_mean": 16.4,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    9
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    9
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    9
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    9
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    9
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Shotgun_Idle": {
+  "bad_edges_pct_max": 2.045,
+  "bad_edges_pct_mean": 2.045,
+  "new_far_intersections_max": 16,
+  "new_far_intersections_mean": 16.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    21
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    21
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    21
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    21
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    21
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Shotgun_Pump": {
+  "bad_edges_pct_max": 1.702,
+  "bad_edges_pct_mean": 1.676,
+  "new_far_intersections_max": 16,
+  "new_far_intersections_mean": 16.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    11
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    11
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    11
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    11
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    11
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Shove": {
+  "bad_edges_pct_max": 0.773,
+  "bad_edges_pct_mean": 0.702,
+  "new_far_intersections_max": 2,
+  "new_far_intersections_mean": 2.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    12
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    12
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingProximal"
+    ],
+    12
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    12
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    12
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Strafe_Left": {
+  "bad_edges_pct_max": 0.439,
+  "bad_edges_pct_mean": 0.388,
+  "new_far_intersections_max": 2,
+  "new_far_intersections_mean": 2.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    14
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    14
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    14
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    14
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    14
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Strafe_Right": {
+  "bad_edges_pct_max": 0.426,
+  "bad_edges_pct_mean": 0.386,
+  "new_far_intersections_max": 2,
+  "new_far_intersections_mean": 2.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    14
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    14
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    14
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    14
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    14
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Walk": {
+  "bad_edges_pct_max": 0.631,
+  "bad_edges_pct_mean": 0.477,
+  "new_far_intersections_max": 2,
+  "new_far_intersections_mean": 2.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    15
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    15
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    15
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    15
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    15
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Walk_Back": {
+  "bad_edges_pct_max": 0.602,
+  "bad_edges_pct_mean": 0.458,
+  "new_far_intersections_max": 2,
+  "new_far_intersections_mean": 2.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    17
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    17
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    17
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    17
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    17
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ },
+ "Walk_InPlace": {
+  "bad_edges_pct_max": 0.631,
+  "bad_edges_pct_mean": 0.477,
+  "new_far_intersections_max": 2,
+  "new_far_intersections_mean": 2.0,
+  "top_pairs": [
+   [
+    [
+     "RightIndexIntermediate",
+     "RightMiddleProximal"
+    ],
+    15
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    15
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    15
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    15
+   ],
+   [
+    [
+     "RightLittleIntermediate",
+     "RightRingProximal"
+    ],
+    15
+   ]
+  ],
+  "body_limb_new_max": 0,
+  "body_top": []
+ }
+}

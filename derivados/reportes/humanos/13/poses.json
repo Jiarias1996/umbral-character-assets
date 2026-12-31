@@ -1,38 +1,38 @@
 {
  "weights": {
-  "verts": 13859,
+  "verts": 13766,
   "max_influences": 4,
-  "mean_influences": 2.68,
+  "mean_influences": 2.53,
   "sum_min": 1.0,
   "sum_max": 1.0,
   "unweighted": 0
  },
- "rest_far_intersections": 184,
+ "rest_far_intersections": 0,
  "poses": {
   "Rest": {
    "stretch_pct": 0.0,
    "compress_pct": 0.0,
    "worst_ratio": 1.0,
    "bad_by_bone": {},
-   "new_far_intersections": 6
+   "new_far_intersections": 0
   },
   "ArmsDown": {
-   "stretch_pct": 0.276,
-   "compress_pct": 0.161,
-   "worst_ratio": 4.23,
+   "stretch_pct": 0.29,
+   "compress_pct": 0.157,
+   "worst_ratio": 4.26,
    "bad_by_bone": {
-    "Chest": 49,
+    "Chest": 40,
     "LeftUpperArm": 34,
-    "RightShoulder": 21,
+    "RightShoulder": 23,
+    "LeftShoulder": 14,
     "RightRingProximal": 11,
-    "LeftShoulder": 11,
     "LeftLittleIntermediate": 11
    },
-   "new_far_intersections": 892
+   "new_far_intersections": 860
   },
   "Reach_Grip": {
-   "stretch_pct": 0.514,
-   "compress_pct": 0.127,
+   "stretch_pct": 0.54,
+   "compress_pct": 0.128,
    "worst_ratio": 15.27,
    "bad_by_bone": {
     "RightRingProximal": 31,
@@ -42,35 +42,35 @@
     "LeftRingProximal": 13,
     "RightMiddleProximal": 13
    },
-   "new_far_intersections": 74
+   "new_far_intersections": 68
   },
   "Squat": {
-   "stretch_pct": 0.168,
-   "compress_pct": 0.6,
-   "worst_ratio": 3.11,
+   "stretch_pct": 1.416,
+   "compress_pct": 0.615,
+   "worst_ratio": 8.39,
    "bad_by_bone": {
-    "RightUpperLeg": 64,
-    "LeftLowerLeg": 57,
-    "Hips": 54,
-    "LeftUpperLeg": 43,
-    "RightLowerLeg": 42,
-    "Spine": 19
+    "RightUpperLeg": 229,
+    "LeftUpperLeg": 157,
+    "Spine": 117,
+    "LeftLowerLeg": 101,
+    "RightLowerLeg": 90,
+    "Chest": 80
    },
-   "new_far_intersections": 12
+   "new_far_intersections": 8
   },
   "Twist_Reach_Up": {
-   "stretch_pct": 0.528,
-   "compress_pct": 0.158,
-   "worst_ratio": 11.83,
+   "stretch_pct": 0.62,
+   "compress_pct": 0.167,
+   "worst_ratio": 15.59,
    "bad_by_bone": {
-    "LeftLowerLeg": 48,
-    "Chest": 38,
-    "LeftFoot": 34,
+    "Chest": 59,
+    "LeftUpperLeg": 49,
+    "LeftLowerLeg": 27,
     "RightRingProximal": 26,
-    "RightShoulder": 21,
-    "RightFoot": 20
+    "RightShoulder": 25,
+    "RightUpperLeg": 20
    },
-   "new_far_intersections": -16
+   "new_far_intersections": 8
   }
  }
 }

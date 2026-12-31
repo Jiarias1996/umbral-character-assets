@@ -1,0 +1,145 @@
+{
+ "01": {
+  "desc": "arnés de altura, guantes; ágil y cautelosa",
+  "speed": 1.05,
+  "stride": 1.0,
+  "lean": 3,
+  "swing": 1.0,
+  "bounce": 1.0,
+  "guard": 1.0,
+  "stance": 1.0
+ },
+ "02": {
+  "desc": "joven con delantal de herramientas; enérgico",
+  "speed": 1.12,
+  "stride": 1.05,
+  "lean": 2,
+  "swing": 1.25,
+  "bounce": 1.3,
+  "guard": 1.05,
+  "stance": 1.0,
+  "grip": 0.8
+ },
+ "03": {
+  "desc": "chaqueta gris, pantalón verde; rápida y nerviosa",
+  "speed": 1.1,
+  "stride": 0.95,
+  "lean": 4,
+  "swing": 1.1,
+  "bounce": 1.15,
+  "guard": 1.1,
+  "stance": 0.95,
+  "arm_out": 0.04
+ },
+ "04": {
+  "desc": "mayor, faja lumbar; cansado y encorvado",
+  "speed": 0.85,
+  "stride": 0.88,
+  "lean": 9,
+  "swing": 0.7,
+  "bounce": 0.7,
+  "guard": 0.9,
+  "stance": 1.1
+ },
+ "05": {
+  "desc": "mayor, chaleco; pesado",
+  "speed": 0.88,
+  "stride": 0.9,
+  "lean": 6,
+  "swing": 0.8,
+  "bounce": 0.75,
+  "guard": 0.95,
+  "stance": 1.12
+ },
+ "06": {
+  "desc": "robusto, overol naranja y arnés; pesado y fuerte",
+  "speed": 0.9,
+  "stride": 0.95,
+  "lean": 4,
+  "swing": 0.9,
+  "bounce": 0.8,
+  "guard": 1.0,
+  "stance": 1.2
+ },
+ "07": {
+  "desc": "delgada, camisa bordó; liviana y precisa",
+  "speed": 1.08,
+  "stride": 1.0,
+  "lean": 1,
+  "swing": 0.9,
+  "bounce": 1.1,
+  "guard": 1.1,
+  "stance": 1.06
+ },
+ "08": {
+  "desc": "protectores auditivos, chaleco acolchado; firme",
+  "speed": 1.0,
+  "stride": 1.0,
+  "lean": 2,
+  "swing": 1.0,
+  "bounce": 1.0,
+  "guard": 1.0,
+  "stance": 1.05
+ },
+ "09": {
+  "desc": "peto gris, robusta; firme y pesada",
+  "speed": 0.95,
+  "stride": 0.95,
+  "lean": 3,
+  "swing": 0.9,
+  "bounce": 0.85,
+  "guard": 1.0,
+  "stance": 1.15
+ },
+ "10": {
+  "desc": "mayor, chaqueta militar; erguida y disciplinada",
+  "speed": 0.95,
+  "stride": 1.0,
+  "lean": -1,
+  "swing": 0.75,
+  "bounce": 0.8,
+  "guard": 1.05,
+  "stance": 1.15
+ },
+ "11": {
+  "desc": "joven con overol azul; relajado",
+  "speed": 1.0,
+  "stride": 1.05,
+  "lean": 2,
+  "swing": 1.15,
+  "bounce": 1.1,
+  "guard": 0.95,
+  "stance": 1.05
+ },
+ "12": {
+  "desc": "mayor con gorro; lento y encorvado",
+  "speed": 0.82,
+  "stride": 0.85,
+  "lean": 10,
+  "swing": 0.65,
+  "bounce": 0.65,
+  "guard": 0.85,
+  "stance": 1.1
+ },
+ "13": {
+  "desc": "joven con chaqueta marrón; nervioso, hombros adelante",
+  "speed": 1.08,
+  "stride": 0.95,
+  "lean": 7,
+  "swing": 1.0,
+  "bounce": 1.2,
+  "guard": 1.15,
+  "stance": 1.2,
+  "arm_out": 0.05
+ },
+ "14": {
+  "desc": "overol azul verdoso; decidida",
+  "speed": 1.02,
+  "stride": 1.02,
+  "lean": 2,
+  "swing": 1.0,
+  "bounce": 1.0,
+  "guard": 1.0,
+  "stance": 1.0
+ }
+}

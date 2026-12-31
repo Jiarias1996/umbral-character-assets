@@ -1,0 +1,262 @@
+{
+ "Crouch_Idle": {
+  "frames": [
+   0,
+   90
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 360,
+  "min_foot_z_mm": -0.0
+ },
+ "Crouch_Walk": {
+  "frames": [
+   0,
+   40
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 108,
+  "min_foot_z_mm": -0.0
+ },
+ "Guard": {
+  "frames": [
+   0,
+   60
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 240,
+  "min_foot_z_mm": -0.0
+ },
+ "Hands_Fist": {
+  "frames": [
+   0,
+   1
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 4,
+  "min_foot_z_mm": -0.0
+ },
+ "Hands_Grip": {
+  "frames": [
+   0,
+   1
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 4,
+  "min_foot_z_mm": -0.0
+ },
+ "Hands_Relaxed": {
+  "frames": [
+   0,
+   1
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 4,
+  "min_foot_z_mm": -0.0
+ },
+ "Hit_React": {
+  "frames": [
+   0,
+   24
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 96,
+  "min_foot_z_mm": -0.0
+ },
+ "Idle": {
+  "frames": [
+   0,
+   90
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 360,
+  "min_foot_z_mm": -0.0
+ },
+ "Kick_Front": {
+  "frames": [
+   0,
+   28
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 72,
+  "min_foot_z_mm": -0.0
+ },
+ "Pistol_Aim": {
+  "frames": [
+   0,
+   40
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 160,
+  "min_foot_z_mm": -0.0
+ },
+ "Pistol_Fire": {
+  "frames": [
+   0,
+   10
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 40,
+  "min_foot_z_mm": -0.0
+ },
+ "Pistol_Idle": {
+  "frames": [
+   0,
+   40
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 160,
+  "min_foot_z_mm": -0.0
+ },
+ "Punch_Cross": {
+  "frames": [
+   0,
+   22
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 88,
+  "min_foot_z_mm": -0.0
+ },
+ "Punch_Jab": {
+  "frames": [
+   0,
+   18
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 72,
+  "min_foot_z_mm": -0.0
+ },
+ "Run": {
+  "frames": [
+   0,
+   18
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 14,
+  "min_foot_z_mm": -0.0
+ },
+ "Run_InPlace": {
+  "frames": [
+   0,
+   18
+  ],
+  "max_slide_mm": 105.6,
+  "mean_slide_mm": 105.56,
+  "contact_samples": 14,
+  "min_foot_z_mm": -0.0
+ },
+ "Shotgun_Aim": {
+  "frames": [
+   0,
+   40
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 160,
+  "min_foot_z_mm": -0.0
+ },
+ "Shotgun_Fire": {
+  "frames": [
+   0,
+   16
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 64,
+  "min_foot_z_mm": -0.0
+ },
+ "Shotgun_Idle": {
+  "frames": [
+   0,
+   40
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 160,
+  "min_foot_z_mm": -0.0
+ },
+ "Shotgun_Pump": {
+  "frames": [
+   0,
+   20
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 80,
+  "min_foot_z_mm": -0.0
+ },
+ "Shove": {
+  "frames": [
+   0,
+   22
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 88,
+  "min_foot_z_mm": -0.0
+ },
+ "Strafe_Left": {
+  "frames": [
+   0,
+   27
+  ],
+  "max_slide_mm": 0.7,
+  "mean_slide_mm": 0.07,
+  "contact_samples": 66,
+  "min_foot_z_mm": -0.0
+ },
+ "Strafe_Right": {
+  "frames": [
+   0,
+   27
+  ],
+  "max_slide_mm": 0.3,
+  "mean_slide_mm": 0.04,
+  "contact_samples": 66,
+  "min_foot_z_mm": -0.0
+ },
+ "Walk": {
+  "frames": [
+   0,
+   29
+  ],
+  "max_slide_mm": 0.8,
+  "mean_slide_mm": 0.2,
+  "contact_samples": 44,
+  "min_foot_z_mm": -0.0
+ },
+ "Walk_Back": {
+  "frames": [
+   0,
+   33
+  ],
+  "max_slide_mm": 2.0,
+  "mean_slide_mm": 0.25,
+  "contact_samples": 45,
+  "min_foot_z_mm": -0.0
+ },
+ "Walk_InPlace": {
+  "frames": [
+   0,
+   29
+  ],
+  "max_slide_mm": 43.1,
+  "mean_slide_mm": 42.43,
+  "contact_samples": 44,
+  "min_foot_z_mm": -0.0
+ }
+}

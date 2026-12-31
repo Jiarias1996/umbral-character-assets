@@ -1,0 +1,604 @@
+{
+ "walks": [
+  {
+   "name": "Walk_Back",
+   "dir": [
+    0,
+    1
+   ],
+   "stride": 0.6,
+   "frames": 50
+  }
+ ],
+ "turns": [
+  {
+   "name": "Turn_Left",
+   "deg": 60
+  },
+  {
+   "name": "Turn_Right",
+   "deg": -60
+  }
+ ],
+ "tracks": [
+  {
+   "name": "Gun_Fire",
+   "frames": 40,
+   "keys": [
+    [
+     0,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ]
+      ]
+     }
+    ],
+    [
+     0.3,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "RightUpperArm",
+        "X",
+        -78
+       ],
+       [
+        "Torso",
+        "Z",
+        8
+       ]
+      ],
+      "body": [
+       0,
+       0,
+       -0.02,
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     0.36,
+     {
+      "ease": "out",
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "RightUpperArm",
+        "X",
+        -70
+       ],
+       [
+        "Torso",
+        "Z",
+        6
+       ]
+      ],
+      "body": [
+       0,
+       0.05,
+       -0.03,
+       0,
+       0,
+       -3
+      ]
+     }
+    ],
+    [
+     0.46,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "RightUpperArm",
+        "X",
+        -78
+       ],
+       [
+        "Torso",
+        "Z",
+        8
+       ]
+      ]
+     }
+    ],
+    [
+     0.52,
+     {
+      "ease": "out",
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "RightUpperArm",
+        "X",
+        -70
+       ],
+       [
+        "Torso",
+        "Z",
+        6
+       ]
+      ],
+      "body": [
+       0,
+       0.05,
+       -0.03,
+       0,
+       0,
+       -3
+      ]
+     }
+    ],
+    [
+     0.62,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "RightUpperArm",
+        "X",
+        -78
+       ],
+       [
+        "Torso",
+        "Z",
+        8
+       ]
+      ]
+     }
+    ],
+    [
+     1,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ]
+      ]
+     }
+    ]
+   ],
+   "idle_extra": false
+  },
+  {
+   "name": "Anchor_Swing",
+   "frames": 34,
+   "keys": [
+    [
+     0,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ]
+      ]
+     }
+    ],
+    [
+     0.35,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "Torso",
+        "Z",
+        28
+       ],
+       [
+        "LeftUpperArm",
+        "Y",
+        -55
+       ],
+       [
+        "LeftUpperArm",
+        "Z",
+        30
+       ]
+      ],
+      "body": [
+       0,
+       0.03,
+       -0.04,
+       10,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     0.52,
+     {
+      "ease": "out",
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "Torso",
+        "Z",
+        -32
+       ],
+       [
+        "LeftUpperArm",
+        "Y",
+        -60
+       ],
+       [
+        "LeftUpperArm",
+        "Z",
+        -95
+       ]
+      ],
+      "body": [
+       0,
+       -0.05,
+       -0.05,
+       -14,
+       0,
+       3
+      ]
+     }
+    ],
+    [
+     0.66,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "Torso",
+        "Z",
+        -34
+       ],
+       [
+        "LeftUpperArm",
+        "Y",
+        -40
+       ],
+       [
+        "LeftUpperArm",
+        "Z",
+        -100
+       ]
+      ],
+      "body": [
+       0,
+       -0.05,
+       -0.05,
+       -14,
+       0,
+       3
+      ]
+     }
+    ],
+    [
+     1,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ]
+      ]
+     }
+    ]
+   ],
+   "idle_extra": false
+  },
+  {
+   "name": "Anchor_Slam",
+   "frames": 40,
+   "keys": [
+    [
+     0,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ]
+      ]
+     }
+    ],
+    [
+     0.4,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "LeftUpperArm",
+        "X",
+        -150
+       ],
+       [
+        "Torso",
+        "X",
+        -10
+       ]
+      ],
+      "body": [
+       0,
+       0.06,
+       0.02,
+       0,
+       0,
+       -6
+      ]
+     }
+    ],
+    [
+     0.54,
+     {
+      "ease": "in",
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "LeftUpperArm",
+        "X",
+        -25
+       ],
+       [
+        "Torso",
+        "X",
+        18
+       ]
+      ],
+      "body": [
+       0,
+       -0.08,
+       -0.16,
+       0,
+       0,
+       10
+      ]
+     }
+    ],
+    [
+     0.72,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "LeftUpperArm",
+        "X",
+        -25
+       ],
+       [
+        "Torso",
+        "X",
+        16
+       ]
+      ],
+      "body": [
+       0,
+       -0.08,
+       -0.14,
+       0,
+       0,
+       9
+      ]
+     }
+    ],
+    [
+     1,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ]
+      ]
+     }
+    ]
+   ],
+   "shake": [
+    [
+     0.03,
+     12,
+     0.54,
+     0.8
+    ]
+   ],
+   "idle_extra": false
+  },
+  {
+   "name": "Ground_Pound",
+   "frames": 44,
+   "keys": [
+    [
+     0,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ]
+      ]
+     }
+    ],
+    [
+     0.38,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "LeftUpperArm",
+        "X",
+        -70
+       ],
+       [
+        "RightUpperArm",
+        "X",
+        -60
+       ],
+       [
+        "Torso",
+        "X",
+        -8
+       ]
+      ],
+      "body": [
+       0,
+       0.03,
+       0.04,
+       0,
+       0,
+       -5
+      ]
+     }
+    ],
+    [
+     0.52,
+     {
+      "ease": "in",
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "LeftUpperArm",
+        "X",
+        -5
+       ],
+       [
+        "RightUpperArm",
+        "X",
+        -10
+       ],
+       [
+        "Torso",
+        "X",
+        22
+       ]
+      ],
+      "body": [
+       0,
+       -0.05,
+       -0.22,
+       0,
+       0,
+       10
+      ]
+     }
+    ],
+    [
+     0.72,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ],
+       [
+        "LeftUpperArm",
+        "X",
+        -5
+       ],
+       [
+        "RightUpperArm",
+        "X",
+        -10
+       ],
+       [
+        "Torso",
+        "X",
+        20
+       ]
+      ],
+      "body": [
+       0,
+       -0.05,
+       -0.2,
+       0,
+       0,
+       9
+      ]
+     }
+    ],
+    [
+     1,
+     {
+      "rot": [
+       [
+        "RightUpperArm",
+        "Y",
+        7
+       ]
+      ]
+     }
+    ]
+   ],
+   "shake": [
+    [
+     0.04,
+     10,
+     0.52,
+     0.85
+    ]
+   ],
+   "idle_extra": false
+  }
+ ]
+}

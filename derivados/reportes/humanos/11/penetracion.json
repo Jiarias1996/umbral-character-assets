@@ -1,0 +1,158 @@
+{
+ "Crouch_Idle": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Crouch_Walk": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Guard": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hands_Fist": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hands_Grip": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hands_Relaxed": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Hit_React": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Idle": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Kick_Front": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Pistol_Aim": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Pistol_Fire": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Pistol_Idle": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Punch_Cross": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Punch_Jab": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Run": {
+  "mm": 7.9,
+  "n10": 1,
+  "pair": "armL->torso",
+  "f": 0
+ },
+ "Run_InPlace": {
+  "mm": 7.9,
+  "n10": 1,
+  "pair": "armL->torso",
+  "f": 0
+ },
+ "Shotgun_Aim": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shotgun_Fire": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shotgun_Idle": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shotgun_Pump": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Shove": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Strafe_Left": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Strafe_Right": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Walk": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Walk_Back": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ },
+ "Walk_InPlace": {
+  "mm": 0,
+  "n10": 0,
+  "pair": null,
+  "f": null
+ }
+}

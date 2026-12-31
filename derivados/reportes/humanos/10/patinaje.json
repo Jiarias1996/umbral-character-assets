@@ -45,8 +45,8 @@
    32
   ],
   "max_slide_mm": 5.1,
-  "mean_slide_mm": 0.24,
-  "contact_samples": 60,
+  "mean_slide_mm": 0.17,
+  "contact_samples": 59,
   "min_foot_z_mm": -0.0
  },
  "Walk_InPlace": {
@@ -55,8 +55,8 @@
    32
   ],
   "max_slide_mm": 40.7,
-  "mean_slide_mm": 40.39,
-  "contact_samples": 60,
+  "mean_slide_mm": 40.47,
+  "contact_samples": 59,
   "min_foot_z_mm": -0.0
  }
 }
