@@ -1,0 +1,51 @@
+name: SONDA 06 y 07
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar GLB en metros
+        env:
+          ORIGEN: ${{ secrets.SONDA_MODELOS }}
+        run: |
+          set -eu
+          git lfs install --local
+          python3 -m pip install -q trimesh
+          python3 - <<'PY'
+          import os,json,struct,subprocess,pathlib,trimesh,numpy as np
+          urls=os.environ.pop('ORIGEN').strip().splitlines()
+          assert len(urls)==2
+          for url,(name,axis,size) in zip(urls,[('06-Celador',1,2.06),('07-Sereno',0,0.90)]):
+              assert url.startswith('https://assets.meshy.ai/')
+              p=pathlib.Path('robots/'+name+'.glb')
+              assert not p.exists()
+              assert subprocess.run(['curl','-fs','--retry','3','-o',str(p),url],stderr=subprocess.DEVNULL).returncode==0
+              sc=trimesh.load_scene(p,process=False)
+              print(name,sc.extents,flush=True)
+              b=p.read_bytes()
+              n=struct.unpack_from('<I',b,12)[0]
+              j=json.loads(b[20:20+n])
+              assert j['meshes'] and j['images'] and all('bufferView' in x for x in j['images'])
+              print('Images',len(j['images']),'Triangles',sum(len(m.faces) for m in sc.geometry.values()))
+              s=float(size/sc.extents[axis])
+              c=sc.bounds.mean(axis=0)
+              if axis==1: c[1]=sc.bounds[0,1]
+              root=j['scenes'][j.get('scene',0)]
+              j['nodes'].append(dict(name=name,children=root['nodes'],scale=[s]*3,translation=(-s*c).tolist()))
+              root['nodes']=[len(j['nodes'])-1]
+              a=json.dumps(j,separators=(',',':')).encode()
+              a+=b' '*(-len(a)%4)
+              p.write_bytes(struct.pack('<4sIII4s',b'glTF',2,len(b)+len(a)-n,len(a),b'JSON')+a+b[20+n:])
+              v=trimesh.load_scene(p,process=False)
+              print(name,v.extents,p.stat().st_size)
+              assert abs(v.extents[axis]-size)<0.0001
+          PY
+          sha256sum robots/06-Celador.glb robots/07-Sereno.glb >> SHA256SUMS
+          git add SHA256SUMS robots/06-Celador.glb robots/07-Sereno.glb
+          test "$(git lfs ls-files | wc -l)" = 21
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "SONDA · Celador y Sereno en metros"
+          git lfs fsck --objects HEAD^..HEAD
+          git push origin HEAD:main
