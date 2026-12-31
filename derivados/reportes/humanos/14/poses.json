@@ -1,0 +1,76 @@
+{
+ "weights": {
+  "verts": 14545,
+  "max_influences": 4,
+  "mean_influences": 2.88,
+  "sum_min": 1.0,
+  "sum_max": 1.0,
+  "unweighted": 0
+ },
+ "rest_far_intersections": 0,
+ "poses": {
+  "Rest": {
+   "stretch_pct": 0.0,
+   "compress_pct": 0.0,
+   "worst_ratio": 1.0,
+   "bad_by_bone": {},
+   "new_far_intersections": 0
+  },
+  "ArmsDown": {
+   "stretch_pct": 0.629,
+   "compress_pct": 0.147,
+   "worst_ratio": 11.59,
+   "bad_by_bone": {
+    "Neck": 115,
+    "UpperChest": 48,
+    "LeftUpperArm": 41,
+    "RightUpperArm": 34,
+    "RightShoulder": 26,
+    "Spine": 23
+   },
+   "new_far_intersections": 1946
+  },
+  "Reach_Grip": {
+   "stretch_pct": 0.517,
+   "compress_pct": 0.361,
+   "worst_ratio": 20.82,
+   "bad_by_bone": {
+    "UpperChest": 71,
+    "LeftShoulder": 58,
+    "RightUpperArm": 37,
+    "LeftUpperArm": 34,
+    "Chest": 24,
+    "RightShoulder": 22
+   },
+   "new_far_intersections": 222
+  },
+  "Squat": {
+   "stretch_pct": 0.708,
+   "compress_pct": 0.673,
+   "worst_ratio": 19.1,
+   "bad_by_bone": {
+    "Spine": 94,
+    "LeftUpperLeg": 91,
+    "RightUpperLeg": 85,
+    "UpperChest": 63,
+    "LeftShoulder": 46,
+    "Hips": 41
+   },
+   "new_far_intersections": 670
+  },
+  "Twist_Reach_Up": {
+   "stretch_pct": 0.589,
+   "compress_pct": 0.244,
+   "worst_ratio": 15.66,
+   "bad_by_bone": {
+    "UpperChest": 66,
+    "RightUpperArm": 51,
+    "Chest": 41,
+    "Neck": 39,
+    "RightShoulder": 33,
+    "Spine": 25
+   },
+   "new_far_intersections": 26
+  }
+ }
+}

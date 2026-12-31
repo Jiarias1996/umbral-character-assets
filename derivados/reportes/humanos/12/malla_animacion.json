@@ -1,0 +1,98 @@
+{
+ "rest_far_pairs": 0,
+ "Hands_Fist": {
+  "bad_edges_pct_max": 0.346,
+  "bad_edges_pct_mean": 0.346,
+  "new_far_intersections_max": 14,
+  "new_far_intersections_mean": 14.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexProximal",
+     "LeftThumbProximal"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    1
+   ]
+  ]
+ },
+ "Hands_Grip": {
+  "bad_edges_pct_max": 0.146,
+  "bad_edges_pct_mean": 0.146,
+  "new_far_intersections_max": 36,
+  "new_far_intersections_mean": 36.0,
+  "top_pairs": [
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    1
+   ]
+  ]
+ },
+ "Hands_Relaxed": {
+  "bad_edges_pct_max": 0.065,
+  "bad_edges_pct_mean": 0.065,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": []
+ },
+ "Idle": {
+  "bad_edges_pct_max": 0.241,
+  "bad_edges_pct_mean": 0.216,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": []
+ },
+ "Walk": {
+  "bad_edges_pct_max": 0.369,
+  "bad_edges_pct_mean": 0.293,
+  "new_far_intersections_max": 32,
+  "new_far_intersections_mean": 7.9,
+  "top_pairs": [
+   [
+    [
+     "Chest",
+     "LeftUpperArm"
+    ],
+    6
+   ]
+  ]
+ },
+ "Walk_InPlace": {
+  "bad_edges_pct_max": 0.369,
+  "bad_edges_pct_mean": 0.293,
+  "new_far_intersections_max": 32,
+  "new_far_intersections_mean": 7.9,
+  "top_pairs": [
+   [
+    [
+     "Chest",
+     "LeftUpperArm"
+    ],
+    6
+   ]
+  ]
+ }
+}

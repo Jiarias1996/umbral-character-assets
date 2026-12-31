@@ -1,0 +1,62 @@
+{
+ "Hands_Fist": {
+  "frames": [
+   0,
+   1
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 4,
+  "min_foot_z_mm": -0.0
+ },
+ "Hands_Grip": {
+  "frames": [
+   0,
+   1
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 4,
+  "min_foot_z_mm": -0.0
+ },
+ "Hands_Relaxed": {
+  "frames": [
+   0,
+   1
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 4,
+  "min_foot_z_mm": -0.0
+ },
+ "Idle": {
+  "frames": [
+   0,
+   90
+  ],
+  "max_slide_mm": 0.0,
+  "mean_slide_mm": 0.0,
+  "contact_samples": 360,
+  "min_foot_z_mm": -0.0
+ },
+ "Walk": {
+  "frames": [
+   0,
+   32
+  ],
+  "max_slide_mm": 1.1,
+  "mean_slide_mm": 0.05,
+  "contact_samples": 60,
+  "min_foot_z_mm": -0.0
+ },
+ "Walk_InPlace": {
+  "frames": [
+   0,
+   32
+  ],
+  "max_slide_mm": 40.7,
+  "mean_slide_mm": 40.58,
+  "contact_samples": 60,
+  "min_foot_z_mm": -0.0
+ }
+}

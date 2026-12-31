@@ -1,0 +1,261 @@
+{
+ "rest_far_pairs": 40,
+ "Hands_Fist": {
+  "bad_edges_pct_max": 0.498,
+  "bad_edges_pct_mean": 0.498,
+  "new_far_intersections_max": 266,
+  "new_far_intersections_mean": 266.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingDistal"
+    ],
+    1
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    1
+   ]
+  ]
+ },
+ "Hands_Grip": {
+  "bad_edges_pct_max": 0.408,
+  "bad_edges_pct_mean": 0.408,
+  "new_far_intersections_max": 94,
+  "new_far_intersections_mean": 94.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleIntermediate",
+     "LeftRingDistal"
+    ],
+    1
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    1
+   ]
+  ]
+ },
+ "Hands_Relaxed": {
+  "bad_edges_pct_max": 0.134,
+  "bad_edges_pct_mean": 0.134,
+  "new_far_intersections_max": 26,
+  "new_far_intersections_mean": 26.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    1
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    1
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    1
+   ]
+  ]
+ },
+ "Idle": {
+  "bad_edges_pct_max": 0.673,
+  "bad_edges_pct_mean": 0.631,
+  "new_far_intersections_max": 30,
+  "new_far_intersections_mean": 21.0,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleIntermediate"
+    ],
+    46
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    46
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    46
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    46
+   ],
+   [
+    [
+     "RightMiddleProximal",
+     "RightRingIntermediate"
+    ],
+    46
+   ]
+  ]
+ },
+ "Walk": {
+  "bad_edges_pct_max": 0.996,
+  "bad_edges_pct_mean": 0.757,
+  "new_far_intersections_max": 86,
+  "new_far_intersections_mean": 45.4,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleIntermediate"
+    ],
+    17
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    17
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    17
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    17
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    17
+   ]
+  ]
+ },
+ "Walk_InPlace": {
+  "bad_edges_pct_max": 0.996,
+  "bad_edges_pct_mean": 0.757,
+  "new_far_intersections_max": 86,
+  "new_far_intersections_mean": 45.4,
+  "top_pairs": [
+   [
+    [
+     "LeftIndexIntermediate",
+     "LeftMiddleIntermediate"
+    ],
+    17
+   ],
+   [
+    [
+     "LeftLittleDistal",
+     "LeftRingDistal"
+    ],
+    17
+   ],
+   [
+    [
+     "RightMiddleIntermediate",
+     "RightRingIntermediate"
+    ],
+    17
+   ],
+   [
+    [
+     "LeftMiddleProximal",
+     "LeftRingIntermediate"
+    ],
+    17
+   ],
+   [
+    [
+     "LeftMiddleIntermediate",
+     "LeftRingIntermediate"
+    ],
+    17
+   ]
+  ]
+ }
+}

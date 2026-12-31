@@ -47,6 +47,18 @@ W=smooth_weights(W,F,iters=3,amt=0.5)
 for side,ch in fing.items():
     W=finger_weights(co,W,vg,side,ch,lm,H,gnames)
 W=smooth_weights(W,F,iters=2,amt=0.4)
+# no cross-finger weights: a finger vertex follows only its own finger (+hand)
+fid={}
+for n in names:
+    for f in ('Thumb','Index','Middle','Ring','Little'):
+        if f in n: fid[vg[n]]=n[:n.index(f)+len(f)]
+fcols=np.array(sorted(fid))
+if len(fcols):
+    domf=W[:,fcols].argmax(1);fsum=W[:,fcols].sum(1)
+    for r in np.where(fsum>0.35)[0]:
+        own=fid[fcols[domf[r]]]
+        for c in fcols:
+            if fid[c]!=own: W[r,c]=0
 # limit 4, prune, normalize
 W[W<0.01]=0
 for r in range(N):

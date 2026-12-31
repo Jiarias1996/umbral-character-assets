@@ -54,6 +54,7 @@ def set_hips(pos,yaw,roll,pitch,root):
     R=(Matrix.Rotation(math.radians(yaw),3,'Z')@Matrix.Rotation(math.radians(roll),3,'Y')@Matrix.Rotation(math.radians(pitch),3,'X')).to_4x4()
     set_mat("Hips",Matrix.Translation(hips0+pos+root)@R@REST['Hips'].to_3x3().to_4x4())
 hips0=REST['Hips'].translation.copy()
+HA_R=json.loads(ob.get('hand_amts','{"relaxed":16}'))['relaxed']
 # ---------------- WALK ----------------
 def foot_state(s,t,stride,offset):
     """t cycle phase 0..1 since this foot's heel strike. returns (pivot,pivot_world_y offset,pitch,toe_pitch,lift)"""
@@ -101,7 +102,7 @@ def build_walk(name,n=32,stride=1.30,inplace=False):
             elb=18+12*max(0,-math.cos(2*math.pi*(t-ph-0.08)))
             rot_world(ob,s+'LowerArm','Z',-sg*elb)
             rot_world(ob,s+'Hand','Y',sg*6)
-            curl(ob,s,14)
+            curl(ob,s,HA_R*0.9)
         upd()
         for s,ph in (('Left',0.0),('Right',0.5)):
             tt=(t-ph)%1.0
@@ -131,13 +132,21 @@ def build_idle(name,n=90):
         for s,sg in (('Left',1),('Right',-1)):
             rot_world(ob,s+'Shoulder','Z',0);rot_world(ob,s+'Shoulder','Y',sg*(4+0.8*br*-1))
             rot_world(ob,s+'UpperArm','Y',sg*63);rot_world(ob,s+'UpperArm','Z',-sg*6);rot_world(ob,s+'UpperArm','X',1.5*math.sin(2*math.pi*t+(0 if s=='Left' else 1.5)))
-            rot_world(ob,s+'LowerArm','Z',-sg*(14+2*br));rot_world(ob,s+'Hand','Y',sg*8);curl(ob,s,16+3*math.sin(2*math.pi*t))
+            rot_world(ob,s+'LowerArm','Z',-sg*(14+2*br));rot_world(ob,s+'Hand','Y',sg*8);curl(ob,s,HA_R*(1+0.18*math.sin(2*math.pi*t)))
         upd()
         for s in ('Left','Right'):
             A0,H0,B0=foot_points(s);solve_leg(s,A0,0,0,Vector((0,0,0)))
         key_all(f)
     return act
-acts=[build_idle('Idle'),build_walk('Walk'),build_walk('Walk_InPlace',inplace=True)]
+def build_hand(name,amt):
+    act=new_action(name)
+    for f in (0,1):
+        clear(ob);curl(ob,'Left',amt);curl(ob,'Right',amt);upd()
+        for pb in P:
+            if any(k in pb.name for k in ('Thumb','Index','Middle','Ring','Little')): pb.keyframe_insert('rotation_quaternion',frame=f)
+    return act
+HA=json.loads(ob.get('hand_amts','{"relaxed":16,"grip":45,"fist":80}'))
+acts=[build_idle('Idle'),build_walk('Walk'),build_walk('Walk_InPlace',inplace=True),build_hand('Hands_Relaxed',HA['relaxed']),build_hand('Hands_Grip',HA['grip']),build_hand('Hands_Fist',HA['fist'])]
 for a in acts:
     for fc in a.fcurves if hasattr(a,'fcurves') else []:
         for k in fc.keyframe_points: k.interpolation='LINEAR'

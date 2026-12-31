@@ -41,6 +41,10 @@ def detect_hand(m,lm,side,H):
         if abs(ax[0])<0.8: ax=np.array([sg,0,-0.25]);ax/=np.linalg.norm(ax)
         ftipx=px.max();knx=ftipx-0.47*hl
         kn=tipc+ax*((sg*knx-tipc[0])/ax[0])
+        sl=zone&(np.abs(xs-knx)<0.006)&(np.abs(co[:,1]-kn[1])<0.008)
+        if sl.sum()>=2: kn[2]=(co[sl,2].min()+co[sl,2].max())/2
+        sl=zone&(np.abs(xs-(sg*tipc[0]-0.012))<0.005)&(np.abs(co[:,1]-tipc[1])<0.008)
+        if sl.sum()>=2: tipc[2]=(co[sl,2].min()+co[sl,2].max())/2
         pts=[kn,kn+(tipc-kn)*0.45,kn+(tipc-kn)*0.75,tipc]
         fingers.append((nm,[np.array(q) for q in pts]))
     if thumb:
@@ -60,7 +64,7 @@ def finger_weights(co,W,vg,side,fingers,lm,H,segnames):
         for si in range(3):
             a,b=P[si],P[si+1];ab=b-a;t=((q-a)@ab)/(ab@ab)
             tc=np.clip(t,0 if si>0 else -0.35,1)
-            dist=np.linalg.norm(q-(a+tc[:,None]*ab),axis=1)
+            dv=q-(a+tc[:,None]*ab);dist=np.sqrt(dv[:,0]**2+dv[:,1]**2+(0.3*dv[:,2])**2)
             # penalize points before the knuckle that are far (palm)
             if si==0: dist=dist+np.where(t<0,(-t)*np.linalg.norm(ab)*1.5,0)
             upd=dist<best_d;best_d[upd]=dist[upd];best_f[upd]=fi;best_t[upd]=t[upd];best_s[upd]=si

@@ -1,0 +1,24 @@
+{
+ "rest_far_pairs": 0,
+ "Idle": {
+  "bad_edges_pct_max": 0.374,
+  "bad_edges_pct_mean": 0.213,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": []
+ },
+ "Walk": {
+  "bad_edges_pct_max": 0.4,
+  "bad_edges_pct_mean": 0.215,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": []
+ },
+ "Walk_InPlace": {
+  "bad_edges_pct_max": 0.4,
+  "bad_edges_pct_mean": 0.215,
+  "new_far_intersections_max": 0,
+  "new_far_intersections_mean": 0.0,
+  "top_pairs": []
+ }
+}

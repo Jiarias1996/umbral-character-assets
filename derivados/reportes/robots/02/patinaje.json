@@ -1,0 +1,1 @@
+{"Idle": {"max_slide_mm": 0.0, "contacts": 480, "min_ankle_below_rest_mm": -0.0}, "Walk": {"max_slide_mm": 5.1, "contacts": 83, "min_ankle_below_rest_mm": -0.0}, "Walk_InPlace": {"max_slide_mm": 15.0, "contacts": 83, "min_ankle_below_rest_mm": -0.0}}

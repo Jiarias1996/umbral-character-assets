@@ -14,11 +14,11 @@ def clear(ob):
         pb.rotation_mode='QUATERNION';pb.rotation_quaternion=(1,0,0,0);pb.location=(0,0,0);pb.scale=(1,1,1)
 FING=['Index','Middle','Ring','Little']
 def curl(ob,side,amt):
-    s=1 if side=='Left' else -1
-    for f in FING:
-        for seg,k in (('Proximal',1.0),('Intermediate',1.1),('Distal',0.8)):
-            rot_world(ob,f'{side}{f}{seg}','Y',s*amt*k)
-    rot_world(ob,f'{side}ThumbMetacarpal','X',amt*0.35);rot_world(ob,f'{side}ThumbProximal','Y',s*amt*0.4);rot_world(ob,f'{side}ThumbDistal','Y',s*amt*0.5)
+    """Natural finger curl using the per-character hand tuning (abduction, curl factors, thumb) if present."""
+    import json
+    from hand_tune import apply_hand
+    tune=json.loads(ob.get('hand_tune','{}')) if hasattr(ob,'get') else {}
+    apply_hand(ob,side,amt,tune)
 def arms_down(ob,deg=78,elbow=12):
     for side,s in (('Left',1),('Right',-1)):
         rot_world(ob,side+'UpperArm','Y',s*deg);rot_world(ob,side+'LowerArm','Z',-s*elbow)
@@ -36,7 +36,8 @@ def p_down(ob):
 def p_reach(ob):
     clear(ob)
     for side,s in (('Left',1),('Right',-1)):
-        rot_world(ob,side+'UpperArm','Z',-s*85);rot_world(ob,side+'LowerArm','Z',-s*25);curl(ob,side,75)
+        import json as _j;fa=_j.loads(ob.get('hand_amts','{"fist":75}')).get('fist',75)
+        rot_world(ob,side+'UpperArm','Z',-s*85);rot_world(ob,side+'LowerArm','Z',-s*25);curl(ob,side,fa)
 @pose('Squat')
 def p_squat(ob):
     clear(ob)

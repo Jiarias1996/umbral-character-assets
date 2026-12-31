@@ -1,0 +1,283 @@
+{
+ "name": "UMBRAL_Robot03",
+ "src": "/home/claude/umbral-character-assets/robots/03.glb",
+ "H": 2.4,
+ "n_legs": 0,
+ "leg_parent": "Hips",
+ "bones": [
+  {
+   "name": "Hips",
+   "head": [
+    -0.2,
+    -0.05,
+    0.9
+   ],
+   "tail": [
+    -0.2,
+    -0.05,
+    1.1
+   ],
+   "parent": "Root",
+   "rad": 0.2
+  },
+  {
+   "name": "Torso",
+   "head": [
+    -0.2,
+    0.05,
+    1.1
+   ],
+   "tail": [
+    -0.2,
+    0.1,
+    2.1
+   ],
+   "parent": "Hips",
+   "connect": true,
+   "rad": 0.42
+  },
+  {
+   "name": "Block",
+   "head": [
+    0.85,
+    0.48,
+    1.7
+   ],
+   "tail": [
+    0.85,
+    0.48,
+    2.36
+   ],
+   "parent": "Torso",
+   "rad": 0.28
+  },
+  {
+   "name": "RightUpperArm",
+   "head": [
+    -0.76,
+    -0.15,
+    1.53
+   ],
+   "tail": [
+    -1.05,
+    -0.3,
+    1.25
+   ],
+   "parent": "Torso",
+   "rad": 0.15
+  },
+  {
+   "name": "RightLowerArm",
+   "head": [
+    -1.05,
+    -0.3,
+    1.25
+   ],
+   "tail": [
+    -1.2,
+    -0.4,
+    0.35
+   ],
+   "parent": "RightUpperArm",
+   "connect": true,
+   "rad": 0.16
+  },
+  {
+   "name": "LeftUpperArm",
+   "head": [
+    0.62,
+    -0.17,
+    1.5
+   ],
+   "tail": [
+    0.92,
+    -0.3,
+    1.23
+   ],
+   "parent": "Torso",
+   "rad": 0.15
+  },
+  {
+   "name": "LeftLowerArm",
+   "head": [
+    0.92,
+    -0.3,
+    1.23
+   ],
+   "tail": [
+    0.96,
+    -0.35,
+    0.96
+   ],
+   "parent": "LeftUpperArm",
+   "connect": true,
+   "rad": 0.12
+  },
+  {
+   "name": "LeftHand",
+   "head": [
+    0.96,
+    -0.35,
+    0.96
+   ],
+   "tail": [
+    0.95,
+    -0.47,
+    0.1
+   ],
+   "parent": "LeftLowerArm",
+   "connect": true,
+   "rad": 0.2
+  }
+ ],
+ "legs_manual": [
+  {
+   "name": "LegLeft",
+   "hip": [
+    0.12,
+    -0.1,
+    0.92
+   ],
+   "knee": [
+    0.33,
+    -0.24,
+    0.55
+   ],
+   "ankle": [
+    0.25,
+    -0.05,
+    0.28
+   ],
+   "pad": [
+    0.27,
+    -0.05,
+    0
+   ]
+  },
+  {
+   "name": "LegRight",
+   "hip": [
+    -0.55,
+    -0.1,
+    0.92
+   ],
+   "knee": [
+    -0.72,
+    -0.28,
+    0.55
+   ],
+   "ankle": [
+    -0.69,
+    -0.12,
+    0.28
+   ],
+   "pad": [
+    -0.7,
+    -0.12,
+    0
+   ]
+  }
+ ],
+ "leg_rad": 0.09,
+ "foot_rad": 0.14,
+ "gait": {
+  "frames": 44,
+  "stride": 0.8,
+  "duty": 0.62,
+  "phases": [
+   0.0,
+   0.5
+  ],
+  "lift": 0.12,
+  "bob": 0.03,
+  "bob_freq": 2,
+  "crouch": 0.03,
+  "yaw": 3,
+  "roll": 3,
+  "sway": 0.04
+ },
+ "idle_extra": [
+  [
+   "Torso",
+   "Z",
+   6,
+   1,
+   0.0
+  ],
+  [
+   "Block",
+   "X",
+   2,
+   2,
+   0.1
+  ],
+  [
+   "LeftHand",
+   "X",
+   4,
+   1,
+   0.2
+  ],
+  [
+   "RightLowerArm",
+   "X",
+   2,
+   2,
+   0.4
+  ],
+  [
+   "RightUpperArm",
+   "Y",
+   0.5,
+   1,
+   0.0,
+   7
+  ]
+ ],
+ "walk_extra": [
+  [
+   "Torso",
+   "Z",
+   4,
+   1,
+   0.3
+  ],
+  [
+   "LeftHand",
+   "X",
+   8,
+   1,
+   0.25
+  ],
+  [
+   "LeftUpperArm",
+   "X",
+   4,
+   1,
+   0.75
+  ],
+  [
+   "RightUpperArm",
+   "X",
+   3,
+   1,
+   0.25
+  ],
+  [
+   "Block",
+   "X",
+   3,
+   2,
+   0.2
+  ],
+  [
+   "RightUpperArm",
+   "Y",
+   0.5,
+   1,
+   0.0,
+   7
+  ]
+ ],
+ "island_frac": 0.92
+}
