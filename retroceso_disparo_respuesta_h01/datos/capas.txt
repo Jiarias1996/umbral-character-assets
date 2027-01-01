@@ -1,0 +1,26 @@
+49 huesos en la capa
+Pistol_Aim_Fire sobre Walk: boca 0.3 grados max, arma 4 mm, mano izquierda respecto del arma 2 mm
+Pistol_Aim_Fire sobre Walk_Back: boca 0.4 grados max, arma 4 mm, mano izquierda respecto del arma 1 mm
+Pistol_Aim_Fire sobre Strafe_Left: boca 0.4 grados max, arma 4 mm, mano izquierda respecto del arma 1 mm
+Pistol_Aim_Fire sobre Strafe_Right: boca 0.3 grados max, arma 4 mm, mano izquierda respecto del arma 1 mm
+Pistol_Aim_Fire sobre Stealth: boca 0.3 grados max, arma 7 mm, mano izquierda respecto del arma 7 mm
+Pistol_Aim_Reload sobre Walk: boca 1.4 grados max, arma 14 mm, mano izquierda respecto del arma 51 mm, al meter el cargador 3 mm
+Pistol_Aim_Reload sobre Walk_Back: boca 1.4 grados max, arma 14 mm, mano izquierda respecto del arma 60 mm, al meter el cargador 4 mm
+Pistol_Aim_Reload sobre Strafe_Left: boca 1.4 grados max, arma 14 mm, mano izquierda respecto del arma 41 mm, al meter el cargador 3 mm
+Pistol_Aim_Reload sobre Strafe_Right: boca 1.3 grados max, arma 12 mm, mano izquierda respecto del arma 37 mm, al meter el cargador 2 mm
+Pistol_Aim_Reload sobre Stealth: boca 4.2 grados max, arma 26 mm, mano izquierda respecto del arma 138 mm, al meter el cargador 32 mm
+Shotgun_Aim_Fire sobre Walk: boca 0.3 grados max, arma 3 mm, mano izquierda respecto del arma 0 mm
+Shotgun_Aim_Fire sobre Walk_Back: boca 0.3 grados max, arma 5 mm, mano izquierda respecto del arma 0 mm
+Shotgun_Aim_Fire sobre Strafe_Left: boca 0.2 grados max, arma 8 mm, mano izquierda respecto del arma 0 mm
+Shotgun_Aim_Fire sobre Strafe_Right: boca 0.3 grados max, arma 8 mm, mano izquierda respecto del arma 0 mm
+Shotgun_Aim_Fire sobre Stealth: boca 0.3 grados max, arma 6 mm, mano izquierda respecto del arma 11 mm
+Shotgun_Aim_Pump sobre Walk: boca 0.4 grados max, arma 4 mm, mano izquierda respecto del arma 1 mm
+Shotgun_Aim_Pump sobre Walk_Back: boca 0.4 grados max, arma 4 mm, mano izquierda respecto del arma 1 mm
+Shotgun_Aim_Pump sobre Strafe_Left: boca 0.3 grados max, arma 4 mm, mano izquierda respecto del arma 1 mm
+Shotgun_Aim_Pump sobre Strafe_Right: boca 0.4 grados max, arma 4 mm, mano izquierda respecto del arma 2 mm
+Shotgun_Aim_Pump sobre Stealth: boca 0.3 grados max, arma 5 mm, mano izquierda respecto del arma 37 mm
+Shotgun_Aim_Load sobre Walk: boca 1.1 grados max, arma 12 mm, mano izquierda respecto del arma 50 mm, al meter el cartucho 5 mm
+Shotgun_Aim_Load sobre Walk_Back: boca 1.1 grados max, arma 11 mm, mano izquierda respecto del arma 61 mm, al meter el cartucho 5 mm
+Shotgun_Aim_Load sobre Strafe_Left: boca 1.2 grados max, arma 11 mm, mano izquierda respecto del arma 53 mm, al meter el cartucho 4 mm
+Shotgun_Aim_Load sobre Strafe_Right: boca 1.1 grados max, arma 11 mm, mano izquierda respecto del arma 41 mm, al meter el cartucho 2 mm
+Shotgun_Aim_Load sobre Stealth: boca 1.6 grados max, arma 27 mm, mano izquierda respecto del arma 282 mm, al meter el cartucho 73 mm

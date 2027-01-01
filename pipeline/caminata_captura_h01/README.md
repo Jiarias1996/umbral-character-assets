@@ -46,3 +46,12 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 ## Pulido
 
 `pulido_fuentes.sh` y `pulido_clips.sh` rehacen todo: `polish.py` ajusta las rodillas de cada toma contra la captura, `spread.py` separa las piernas, `finish.py` suaviza el pie en el aire, `armclear4.py` con `armpost2.py` despejan los brazos, y después corren `compose.py`, `trans.py`, `turns.py` y `turns180.py`. `qa.py`, `slip.py` y `legcol.py` comparan antes y después. `seqpol.py`, `render_pol.py` y `video_pol.py` arman el video.
+
+## Cara, retroceso, acciones en movimiento y salidas rápidas
+
+- **Cara:** `fc_fix.py` corrige los pesos del rig (`base_2k.blend` a `base_2k_cara.blend`), `fc_head.py` limita la cabeza que mira al techo, y `fc_measure.py` y `fc_cheek.py` miden la deformación y la mejilla.
+- **Retroceso y acciones en movimiento:** `bk_all.sh`, con los ajustes `bw.json` y `bss.json`.
+- **Salidas rápidas:** `rs_take.sh rs3`, `rs_take.sh rs2`, `rs_build.sh`, `rs_armas.sh` y `rs_puntos.py`.
+- **Todo junto:** los clips pasan por `fc_head.py` a una carpeta única, y ahí corren `arma.py`, `arma_actions.py`, `rs_arma.py`, `nn_bk_arma.py`, `nn_bk_actions.py` y `nn_bk_layers.py` con `W_` y `N_` apuntando a ella. `exportar_todo.sh` arma los tres archivos (`deliver4.py`) y los verifica (`glball.py`).
+- **Video:** `seqtodo.py`, `render_todo.py` y `video_todo.py`.
+- **Lista de movimientos:** `an_medir.py`, `an_tiras.py` y `an_lista.py`.

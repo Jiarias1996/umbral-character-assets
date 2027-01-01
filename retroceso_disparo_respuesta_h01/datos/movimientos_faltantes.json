@@ -1,0 +1,6682 @@
+{
+ "totales": {
+  "tiene": {
+   "sin_arma": 19,
+   "con_arma": 77,
+   "nombres_sin_arma": [
+    "Idle",
+    "Walk_Start",
+    "Walk",
+    "Walk_Stop",
+    "Run",
+    "Walk_To_Run",
+    "Run_To_Walk",
+    "Run_Stop",
+    "Strafe_Left",
+    "Strafe_Right",
+    "Stealth",
+    "Turn_Left_90",
+    "Turn_Right_90",
+    "Turn_Left_180",
+    "Turn_Right_180",
+    "Walk_Turn_Left_90",
+    "Walk_Turn_Right_90",
+    "Walk_Turn_Left_180",
+    "Walk_Turn_Right_180"
+   ]
+  },
+  "en_marcha": [
+   "retroceder, sin arma y con las dos armas",
+   "disparar y recargar en movimiento",
+   "salidas desde cualquier pie para frenar, correr y girar"
+  ],
+  "faltan": 165,
+  "por_prioridad": {
+   "1": 58,
+   "2": 78,
+   "3": 29
+  },
+  "sin_captura": 63,
+  "sin_captura_por_prioridad": {
+   "1": 24,
+   "2": 30,
+   "3": 9
+  }
+ },
+ "tandas": [
+  {
+   "nombre": "Tanda 1. Que el mundo le pegue",
+   "clips": [
+    "Stagger_Back",
+    "Knockdown_Back",
+    "Down_Back_Idle",
+    "GetUp_Back",
+    "GetUp_Front",
+    "Hit_Front",
+    "Hit_Back",
+    "Hit_Left",
+    "Hit_Add",
+    "Death_Back",
+    "Death_Front"
+   ],
+   "por_que": "Sin esto no hay enemigos posibles, sirve igual para NPC y protagonista, no necesita objetos ni decisiones, y la mayoría de las caídas tiene captura real."
+  },
+  {
+   "nombre": "Tanda 2. Estados de terror",
+   "clips": [
+    "Idle_Alert",
+    "Idle_Look_Around",
+    "Scared_Idle",
+    "Scared_Walk",
+    "Scared_Run",
+    "Injured_Idle",
+    "Injured_Walk",
+    "Limp_Run",
+    "Cower_Enter",
+    "Cower_Idle",
+    "Breath_Calm",
+    "Breath_Heavy",
+    "Look_Yaw_Pitch"
+   ],
+   "por_que": "Es lo que hace que parezca un survival horror y no una demo de caminar. Casi todo tiene captura buena."
+  },
+  {
+   "nombre": "Tanda 3. Jugable como protagonista",
+   "clips": [
+    "Crouch_Idle",
+    "Crouch_Enter",
+    "Stealth_Start",
+    "Crouch_Aim_Idle",
+    "Dodge_Back",
+    "Dodge_Left",
+    "Pistol_Draw",
+    "Shotgun_Draw",
+    "Pistol_Aim_Offset",
+    "Shotgun_Aim_Offset",
+    "Heal",
+    "Flashlight_Idle",
+    "Flashlight_Walk"
+   ],
+   "por_que": "Completa lo que se usa todo el tiempo con el control en la mano."
+  },
+  {
+   "nombre": "Tanda 4. Usar el escenario",
+   "clips": [
+    "Door_Open_Push",
+    "Door_Open_Pull",
+    "Door_Locked",
+    "PickUp_Low",
+    "PickUp_Table",
+    "Button_Press",
+    "Lever_Pull",
+    "Stairs_Up",
+    "Stairs_Down"
+   ],
+   "por_que": "Conviene cuando estén las medidas de tus puertas y escalones: si cambian, hay que rehacerlos."
+  },
+  {
+   "nombre": "Tanda 5. NPC con vida y agarres",
+   "clips": [
+    "Talk_A",
+    "Listen",
+    "Point",
+    "Head_Yes_No",
+    "Grab_Arm_Start",
+    "Grab_Arm_Struggle",
+    "Grab_Arm_Escape",
+    "Push_Off"
+   ],
+   "por_que": "Los agarres van después de tener al robot 02 con su movimiento corregido, porque se animan de a dos."
+  },
+  {
+   "nombre": "Con la cara",
+   "clips": [
+    "Blink",
+    "Eyes_Look",
+    "Face_Fear",
+    "Face_Pain"
+   ],
+   "por_que": "Apenas exista el esqueleto facial. No depende de las otras tandas."
+  }
+ ],
+ "decisiones": [
+  "¿Habla con voz, o solo con texto? De eso depende hacer las formas de la boca.",
+  "¿Los enemigos son solo los robots, o también hay personas o criaturas? Cambia los agarres, las muertes y a quién se le anima la otra mitad.",
+  "¿Va a pelear cuerpo a cuerpo? Si no, se sacan ocho movimientos de la lista.",
+  "¿Puede saltar y trepar libremente, o solo en lugares marcados? Con lugares marcados hace falta bastante menos."
+ ],
+ "grupos": [
+  {
+   "grupo": "Base: quieto, arranques y desplazamiento",
+   "intro": "Ya tiene caminar, correr, retroceder, laterales, sigilo, arranques, giros y medias vueltas. Falta esto:",
+   "filas": [
+    {
+     "clip": "Idle_Alert",
+     "que": "quieta en guardia, atenta a un ruido",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "140_06",
+       "descripcion_original": "Idle",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 3562,
+        "dur_s": 29.7,
+        "cadera_m": [
+         0.69,
+         0.79,
+         0.88
+        ],
+        "cabeza_min_m": 1.06,
+        "mano_min_m": 0.57,
+        "mano_max_m": 0.78,
+        "vel_med": 0.13,
+        "vel_max": 0.45,
+        "recorrido_m": 0.36,
+        "giro_neto": 3,
+        "ruido_mm": 0.4,
+        "salto_max_cm": 1.5,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "77_34",
+       "descripcion_original": "creep and pause, repeat",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1122,
+        "dur_s": 9.3,
+        "cadera_m": [
+         0.8,
+         0.86,
+         0.9
+        ],
+        "cabeza_min_m": 1.15,
+        "mano_min_m": 0.57,
+        "mano_max_m": 0.74,
+        "vel_med": 0.28,
+        "vel_max": 1.13,
+        "recorrido_m": 2.68,
+        "giro_neto": -8,
+        "ruido_mm": 1.6,
+        "salto_max_cm": 3.5,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "29 s en guardia, casi sin ruido de captura",
+     "sin_captura": false
+    },
+    {
+     "clip": "Idle_Look_Around",
+     "que": "mira alrededor, busca con la cabeza y el torso",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "77_04",
+       "descripcion_original": "Looking around",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 883,
+        "dur_s": 7.4,
+        "cadera_m": [
+         0.75,
+         0.84,
+         0.91
+        ],
+        "cabeza_min_m": 0.98,
+        "mano_min_m": 0.44,
+        "mano_max_m": 0.9,
+        "vel_med": 0.15,
+        "vel_max": 0.69,
+        "recorrido_m": 0.24,
+        "giro_neto": -8,
+        "ruido_mm": 2.0,
+        "salto_max_cm": 3.2,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "77_01",
+       "descripcion_original": "looking around",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1090,
+        "dur_s": 9.1,
+        "cadera_m": [
+         0.64,
+         0.78,
+         0.9
+        ],
+        "cabeza_min_m": 0.85,
+        "mano_min_m": 0.29,
+        "mano_max_m": 0.75,
+        "vel_med": 0.18,
+        "vel_max": 0.58,
+        "recorrido_m": 0.1,
+        "giro_neto": -36,
+        "ruido_mm": 1.4,
+        "salto_max_cm": 2.5,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "77_01 se agacha a mirar; 77_04 es más contenida",
+     "sin_captura": false
+    },
+    {
+     "clip": "Idle_Shift",
+     "que": "cambio de peso, para romper la quietud",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "139_02",
+       "descripcion_original": "Shifting Weight",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 937,
+        "dur_s": 7.8,
+        "cadera_m": [
+         0.88,
+         0.9,
+         0.9
+        ],
+        "cabeza_min_m": 1.3,
+        "mano_min_m": 0.65,
+        "mano_max_m": 0.75,
+        "vel_med": 0.11,
+        "vel_max": 0.32,
+        "recorrido_m": 0.02,
+        "giro_neto": -5,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 1.5,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Run_Turn_180",
+     "que": "media vuelta corriendo",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Run → Run",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "38_03",
+       "descripcion_original": "run around in a circle",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 761,
+        "dur_s": 6.3,
+        "cadera_m": [
+         0.78,
+         0.86,
+         0.94
+        ],
+        "cabeza_min_m": 1.21,
+        "mano_min_m": 0.68,
+        "mano_max_m": 0.97,
+        "vel_med": 1.71,
+        "vel_max": 2.87,
+        "recorrido_m": 0.8,
+        "giro_neto": 392,
+        "ruido_mm": 4.5,
+        "salto_max_cm": 7.3,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "cuadros 147 a 435: gira 185° en 2,4 s y sigue corriendo",
+     "sin_captura": false
+    },
+    {
+     "clip": "Run_Turn_Left_90",
+     "que": "dobla corriendo, a los dos lados",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Run → Run",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "16_51",
+       "descripcion_original": "run, 90-degree left turn",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 178,
+        "dur_s": 1.5,
+        "cadera_m": [
+         0.83,
+         0.87,
+         0.94
+        ],
+        "cabeza_min_m": 1.25,
+        "mano_min_m": 0.74,
+        "mano_max_m": 0.97,
+        "vel_med": 2.37,
+        "vel_max": 3.17,
+        "recorrido_m": 3.35,
+        "giro_neto": 90,
+        "ruido_mm": 7.7,
+        "salto_max_cm": 7.1,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "16_53",
+       "descripcion_original": "run, 90-degree right turn",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 143,
+        "dur_s": 1.2,
+        "cadera_m": [
+         0.84,
+         0.89,
+         0.93
+        ],
+        "cabeza_min_m": 1.24,
+        "mano_min_m": 0.79,
+        "mano_max_m": 0.96,
+        "vel_med": 2.62,
+        "vel_max": 2.8,
+        "recorrido_m": 2.95,
+        "giro_neto": -68,
+        "ruido_mm": 7.1,
+        "salto_max_cm": 6.3,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "127_15",
+       "descripcion_original": "Run Turn Left",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 163,
+        "dur_s": 1.4,
+        "cadera_m": [
+         0.84,
+         0.87,
+         0.9
+        ],
+        "cabeza_min_m": 1.22,
+        "mano_min_m": 0.7,
+        "mano_max_m": 0.98,
+        "vel_med": 3.26,
+        "vel_max": 3.71,
+        "recorrido_m": 4.15,
+        "giro_neto": 67,
+        "ruido_mm": 6.8,
+        "salto_max_cm": 7.7,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "127_16",
+       "descripcion_original": "Run Turn Right",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 258,
+        "dur_s": 2.1,
+        "cadera_m": [
+         0.85,
+         0.9,
+         0.99
+        ],
+        "cabeza_min_m": 1.24,
+        "mano_min_m": 0.73,
+        "mano_max_m": 1.06,
+        "vel_med": 2.82,
+        "vel_max": 3.68,
+        "recorrido_m": 5.16,
+        "giro_neto": -18,
+        "ruido_mm": 5.6,
+        "salto_max_cm": 7.6,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "más su par Run_Turn_Right_90",
+     "sin_captura": false
+    },
+    {
+     "clip": "Sprint",
+     "que": "corrida a fondo, más rápida que Run",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Run",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "127_07",
+       "descripcion_original": "Run",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 145,
+        "dur_s": 1.2,
+        "cadera_m": [
+         0.85,
+         0.92,
+         0.99
+        ],
+        "cabeza_min_m": 1.21,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.14,
+        "vel_med": 4.16,
+        "vel_max": 4.62,
+        "recorrido_m": 5.1,
+        "giro_neto": 3,
+        "ruido_mm": 6.5,
+        "salto_max_cm": 8.1,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "127_06",
+       "descripcion_original": "Run",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 173,
+        "dur_s": 1.4,
+        "cadera_m": [
+         0.85,
+         0.92,
+         0.99
+        ],
+        "cabeza_min_m": 1.23,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.15,
+        "vel_med": 3.78,
+        "vel_max": 4.43,
+        "recorrido_m": 5.49,
+        "giro_neto": -2,
+        "ruido_mm": 6.4,
+        "salto_max_cm": 7.9,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Sprint_Loop",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "hoy corre a 2,9 m/s",
+     "sin_captura": false
+    },
+    {
+     "clip": "Crouch_Idle",
+     "que": "agachada y quieta",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Stealth",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "Crouched_ID",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      },
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Crouch_Idle_Loop",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Crouch_Enter",
+     "que": "se agacha y se para (y Crouch_Exit)",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle ↔ Crouch_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "77_09",
+       "descripcion_original": "duck to avoid flying object",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 988,
+        "dur_s": 8.2,
+        "cadera_m": [
+         0.41,
+         0.76,
+         0.91
+        ],
+        "cabeza_min_m": 0.59,
+        "mano_min_m": 0.43,
+        "mano_max_m": 0.74,
+        "vel_med": 0.15,
+        "vel_max": 0.72,
+        "recorrido_m": 0.2,
+        "giro_neto": -15,
+        "ruido_mm": 1.9,
+        "salto_max_cm": 3.5,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "una misma toma baja y sube dos veces",
+     "sin_captura": false
+    },
+    {
+     "clip": "Stealth_Start",
+     "que": "arranca y frena agachada (y Stealth_Stop)",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Crouch_Idle ↔ Stealth",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "77_34",
+       "descripcion_original": "creep and pause, repeat",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1122,
+        "dur_s": 9.3,
+        "cadera_m": [
+         0.8,
+         0.86,
+         0.9
+        ],
+        "cabeza_min_m": 1.15,
+        "mano_min_m": 0.57,
+        "mano_max_m": 0.74,
+        "vel_med": 0.28,
+        "vel_max": 1.13,
+        "recorrido_m": 2.68,
+        "giro_neto": -8,
+        "ruido_mm": 1.6,
+        "salto_max_cm": 3.5,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "avanza sigilosa, para y vuelve a arrancar",
+     "sin_captura": false
+    },
+    {
+     "clip": "Stealth_Back",
+     "que": "retrocede agachada",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Crouch_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "136_11",
+       "descripcion_original": "Walk Backwards Crouched",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1438,
+        "dur_s": 12.0,
+        "cadera_m": [
+         0.78,
+         0.83,
+         0.98
+        ],
+        "cabeza_min_m": 1.11,
+        "mano_min_m": 0.53,
+        "mano_max_m": 0.79,
+        "vel_med": 0.62,
+        "vel_max": 0.8,
+        "recorrido_m": 5.79,
+        "giro_neto": -4,
+        "ruido_mm": 1.2,
+        "salto_max_cm": 2.3,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "100STYLE",
+       "toma": "Crouched_BW",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Stealth_Strafe_Left",
+     "que": "de costado agachada, a los dos lados",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Crouch_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "139_14",
+       "descripcion_original": "Sneak Sideways",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 990,
+        "dur_s": 8.2,
+        "cadera_m": [
+         0.78,
+         0.83,
+         0.86
+        ],
+        "cabeza_min_m": 1.1,
+        "mano_min_m": 0.53,
+        "mano_max_m": 0.7,
+        "vel_med": 1.03,
+        "vel_max": 1.6,
+        "recorrido_m": 0.36,
+        "giro_neto": 2,
+        "ruido_mm": 3.7,
+        "salto_max_cm": 4.3,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "100STYLE",
+       "toma": "Crouched_SW",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "más su par Stealth_Strafe_Right",
+     "sin_captura": false
+    },
+    {
+     "clip": "Stealth_Turn_90",
+     "que": "gira agachada, a los dos lados",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Crouch_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "Crouched_TR1",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    }
+   ]
+  },
+  {
+   "grupo": "Esquivar y recibir daño",
+   "intro": "Es lo que más se nota que falta: hoy no reacciona a nada.",
+   "filas": [
+    {
+     "clip": "Hit_Front",
+     "que": "golpe de frente, leve",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Hit_Chest",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      },
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Hit_Head",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "hecho a mano por su autor, no es captura; hace falta uno por dirección",
+     "sin_captura": true
+    },
+    {
+     "clip": "Hit_Back",
+     "que": "golpe por la espalda, leve",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Hit_Left",
+     "que": "golpe de costado, a los dos lados",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "más su par Hit_Right",
+     "sin_captura": true
+    },
+    {
+     "clip": "Stagger_Back",
+     "que": "golpe fuerte, retrocede a los tumbos",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "76_11",
+       "descripcion_original": "quick large steps backwards",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 513,
+        "dur_s": 4.3,
+        "cadera_m": [
+         0.82,
+         0.88,
+         0.89
+        ],
+        "cabeza_min_m": 1.18,
+        "mano_min_m": 0.71,
+        "mano_max_m": 0.89,
+        "vel_med": 0.72,
+        "vel_max": 1.18,
+        "recorrido_m": 2.23,
+        "giro_neto": -51,
+        "ruido_mm": 1.3,
+        "salto_max_cm": 3.1,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "19_03",
+       "descripcion_original": "A pulls B; B resists (2 subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 592,
+        "dur_s": 4.9,
+        "cadera_m": [
+         0.78,
+         0.92,
+         1.0
+        ],
+        "cabeza_min_m": 1.18,
+        "mano_min_m": 0.66,
+        "mano_max_m": 1.15,
+        "vel_med": 0.36,
+        "vel_max": 1.54,
+        "recorrido_m": 1.97,
+        "giro_neto": -42,
+        "ruido_mm": 2.4,
+        "salto_max_cm": 4.3,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "pasos hacia atrás reales; el sacudón inicial se suma a mano",
+     "sin_captura": false
+    },
+    {
+     "clip": "Knockdown_Back",
+     "que": "la tiran de espaldas",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Down_Back",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "90_18",
+       "descripcion_original": "RugPullFall",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 394,
+        "dur_s": 3.3,
+        "cadera_m": [
+         -0.06,
+         0.06,
+         0.96
+        ],
+        "cabeza_min_m": 0.06,
+        "mano_min_m": -0.06,
+        "mano_max_m": 0.79,
+        "vel_med": 0.01,
+        "vel_max": 0.29,
+        "recorrido_m": 0.02,
+        "giro_neto": -8,
+        "ruido_mm": 3.0,
+        "salto_max_cm": 3.9,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "caída real de espaldas en 1 s. Es un tirón de alfombra: las piernas vuelan, hay que bajarlas",
+     "sin_captura": false
+    },
+    {
+     "clip": "Knockdown_Front",
+     "que": "la tiran de boca",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Down_Front",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "90_16 figura como caída de cara, pero es un salto con voltereta: descartada",
+     "sin_captura": true
+    },
+    {
+     "clip": "Down_Back_Idle",
+     "que": "en el piso, de espaldas (y Down_Front_Idle)",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Knockdown → GetUp",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "140_08",
+       "descripcion_original": "Get Up From Ground Laying on Back",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 898,
+        "dur_s": 7.5,
+        "cadera_m": [
+         0.04,
+         0.25,
+         0.86
+        ],
+        "cabeza_min_m": 0.02,
+        "mano_min_m": -0.04,
+        "mano_max_m": 0.72,
+        "vel_med": 0.11,
+        "vel_max": 0.69,
+        "recorrido_m": 0.66,
+        "giro_neto": -9,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 2.3,
+        "salto_en": "head",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "140_01",
+       "descripcion_original": "Get Up Face Down",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 830,
+        "dur_s": 6.9,
+        "cadera_m": [
+         0.09,
+         0.52,
+         0.84
+        ],
+        "cabeza_min_m": 0.07,
+        "mano_min_m": -0.06,
+        "mano_max_m": 0.76,
+        "vel_med": 0.2,
+        "vel_max": 0.72,
+        "recorrido_m": 0.83,
+        "giro_neto": 2,
+        "ruido_mm": 0.9,
+        "salto_max_cm": 1.9,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "los cuadros iniciales de esas tomas",
+     "sin_captura": false
+    },
+    {
+     "clip": "GetUp_Back",
+     "que": "se levanta de espaldas",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Down_Back → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "140_08",
+       "descripcion_original": "Get Up From Ground Laying on Back",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 898,
+        "dur_s": 7.5,
+        "cadera_m": [
+         0.04,
+         0.25,
+         0.86
+        ],
+        "cabeza_min_m": 0.02,
+        "mano_min_m": -0.04,
+        "mano_max_m": 0.72,
+        "vel_med": 0.11,
+        "vel_max": 0.69,
+        "recorrido_m": 0.66,
+        "giro_neto": -9,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 2.3,
+        "salto_en": "head",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "140_09",
+       "descripcion_original": "Get Up From Ground Laying on Back",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 815,
+        "dur_s": 6.8,
+        "cadera_m": [
+         0.05,
+         0.3,
+         0.85
+        ],
+        "cabeza_min_m": 0.05,
+        "mano_min_m": -0.01,
+        "mano_max_m": 0.72,
+        "vel_med": 0.12,
+        "vel_max": 0.69,
+        "recorrido_m": 0.67,
+        "giro_neto": -4,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 2.0,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "GetUp_Front",
+     "que": "se levanta boca abajo",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Down_Front → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "140_01",
+       "descripcion_original": "Get Up Face Down",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 830,
+        "dur_s": 6.9,
+        "cadera_m": [
+         0.09,
+         0.52,
+         0.84
+        ],
+        "cabeza_min_m": 0.07,
+        "mano_min_m": -0.06,
+        "mano_max_m": 0.76,
+        "vel_med": 0.2,
+        "vel_max": 0.72,
+        "recorrido_m": 0.83,
+        "giro_neto": 2,
+        "ruido_mm": 0.9,
+        "salto_max_cm": 1.9,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "140_02",
+       "descripcion_original": "Get Up Face Down",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 937,
+        "dur_s": 7.8,
+        "cadera_m": [
+         0.09,
+         0.43,
+         0.88
+        ],
+        "cabeza_min_m": 0.14,
+        "mano_min_m": 0.03,
+        "mano_max_m": 0.75,
+        "vel_med": 0.17,
+        "vel_max": 0.89,
+        "recorrido_m": 0.9,
+        "giro_neto": 5,
+        "ruido_mm": 0.8,
+        "salto_max_cm": 2.4,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "GetUp_Side",
+     "que": "se levanta de costado",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Down → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "140_03",
+       "descripcion_original": "Get Up Laying on Side",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1023,
+        "dur_s": 8.5,
+        "cadera_m": [
+         0.06,
+         0.24,
+         0.87
+        ],
+        "cabeza_min_m": 0.09,
+        "mano_min_m": -0.05,
+        "mano_max_m": 0.72,
+        "vel_med": 0.11,
+        "vel_max": 0.46,
+        "recorrido_m": 0.48,
+        "giro_neto": 15,
+        "ruido_mm": 1.4,
+        "salto_max_cm": 5.4,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Dodge_Back",
+     "que": "salta o da un paso rápido atrás",
+     "para": "protagonista",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "76_03",
+       "descripcion_original": "avoid attacker",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1082,
+        "dur_s": 9.0,
+        "cadera_m": [
+         0.53,
+         0.83,
+         0.88
+        ],
+        "cabeza_min_m": 0.69,
+        "mano_min_m": 0.56,
+        "mano_max_m": 1.29,
+        "vel_med": 0.33,
+        "vel_max": 1.0,
+        "recorrido_m": 1.34,
+        "giro_neto": -82,
+        "ruido_mm": 2.0,
+        "salto_max_cm": 3.7,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "76_11",
+       "descripcion_original": "quick large steps backwards",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 513,
+        "dur_s": 4.3,
+        "cadera_m": [
+         0.82,
+         0.88,
+         0.89
+        ],
+        "cabeza_min_m": 1.18,
+        "mano_min_m": 0.71,
+        "mano_max_m": 0.89,
+        "vel_med": 0.72,
+        "vel_max": 1.18,
+        "recorrido_m": 2.23,
+        "giro_neto": -51,
+        "ruido_mm": 1.3,
+        "salto_max_cm": 3.1,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "76_03 es una persona evitando a un atacante durante 9 s",
+     "sin_captura": false
+    },
+    {
+     "clip": "Dodge_Left",
+     "que": "esquive corto, a los dos lados",
+     "para": "protagonista",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "76_03",
+       "descripcion_original": "avoid attacker",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1082,
+        "dur_s": 9.0,
+        "cadera_m": [
+         0.53,
+         0.83,
+         0.88
+        ],
+        "cabeza_min_m": 0.69,
+        "mano_min_m": 0.56,
+        "mano_max_m": 1.29,
+        "vel_med": 0.33,
+        "vel_max": 1.0,
+        "recorrido_m": 1.34,
+        "giro_neto": -82,
+        "ruido_mm": 2.0,
+        "salto_max_cm": 3.7,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "más su par Dodge_Right",
+     "sin_captura": false
+    },
+    {
+     "clip": "Dodge_Roll",
+     "que": "se tira y rueda",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Run → Run",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "128_10",
+       "descripcion_original": "Run Dive Over Roll Run",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 427,
+        "dur_s": 3.6,
+        "cadera_m": [
+         0.06,
+         0.83,
+         0.97
+        ],
+        "cabeza_min_m": 0.16,
+        "mano_min_m": -0.11,
+        "mano_max_m": 0.95,
+        "vel_med": 0.99,
+        "vel_max": 3.32,
+        "recorrido_m": 5.42,
+        "giro_neto": -3,
+        "ruido_mm": 3.6,
+        "salto_max_cm": 5.8,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "127_23",
+       "descripcion_original": "Run Dive Over Roll Run",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 349,
+        "dur_s": 2.9,
+        "cadera_m": [
+         0.11,
+         0.88,
+         1.01
+        ],
+        "cabeza_min_m": 0.17,
+        "mano_min_m": -0.01,
+        "mano_max_m": 0.91,
+        "vel_med": 1.42,
+        "vel_max": 3.64,
+        "recorrido_m": 5.3,
+        "giro_neto": 6,
+        "ruido_mm": 4.8,
+        "salto_max_cm": 6.9,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Roll",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Duck",
+     "que": "se agacha de golpe para evitar algo",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "77_09",
+       "descripcion_original": "duck to avoid flying object",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 988,
+        "dur_s": 8.2,
+        "cadera_m": [
+         0.41,
+         0.76,
+         0.91
+        ],
+        "cabeza_min_m": 0.59,
+        "mano_min_m": 0.43,
+        "mano_max_m": 0.74,
+        "vel_med": 0.15,
+        "vel_max": 0.72,
+        "recorrido_m": 0.2,
+        "giro_neto": -15,
+        "ruido_mm": 1.9,
+        "salto_max_cm": 3.5,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Run_Duck",
+     "que": "pasa corriendo por debajo de algo",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Run → Run",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "127_29",
+       "descripcion_original": "Run Duck Underneath",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 209,
+        "dur_s": 1.7,
+        "cadera_m": [
+         0.72,
+         0.84,
+         0.99
+        ],
+        "cabeza_min_m": 0.72,
+        "mano_min_m": 0.43,
+        "mano_max_m": 1.03,
+        "vel_med": 2.97,
+        "vel_max": 3.79,
+        "recorrido_m": 5.42,
+        "giro_neto": -1,
+        "ruido_mm": 7.1,
+        "salto_max_cm": 7.5,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "127_31",
+       "descripcion_original": "Run Duck Underneath",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 513,
+        "dur_s": 4.3,
+        "cadera_m": [
+         0.44,
+         0.7,
+         0.93
+        ],
+        "cabeza_min_m": 0.58,
+        "mano_min_m": 0.27,
+        "mano_max_m": 0.89,
+        "vel_med": 0.9,
+        "vel_max": 2.86,
+        "recorrido_m": 5.51,
+        "giro_neto": 35,
+        "ruido_mm": 3.7,
+        "salto_max_cm": 6.7,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Startle",
+     "que": "sobresalto",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    }
+   ]
+  },
+  {
+   "grupo": "Agarres y forcejeo",
+   "intro": "Los enemigos del repo son los cinco robots. Cada agarre se arma de a dos, con el robot que lo hace.",
+   "filas": [
+    {
+     "clip": "Grab_Arm_Start",
+     "que": "le agarran el brazo",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Grab_Arm_Struggle",
+     "necesita": "enemigo",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "19_03",
+       "descripcion_original": "A pulls B; B resists (2 subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 592,
+        "dur_s": 4.9,
+        "cadera_m": [
+         0.78,
+         0.92,
+         1.0
+        ],
+        "cabeza_min_m": 1.18,
+        "mano_min_m": 0.66,
+        "mano_max_m": 1.15,
+        "vel_med": 0.36,
+        "vel_max": 1.54,
+        "recorrido_m": 1.97,
+        "giro_neto": -42,
+        "ruido_mm": 2.4,
+        "salto_max_cm": 4.3,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "18_03",
+       "descripcion_original": "A pulls B; B resists (2 subjects - subject A)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 592,
+        "dur_s": 4.9,
+        "cadera_m": [
+         0.69,
+         0.86,
+         0.98
+        ],
+        "cabeza_min_m": 1.07,
+        "mano_min_m": 0.53,
+        "mano_max_m": 1.1,
+        "vel_med": 0.41,
+        "vel_max": 1.36,
+        "recorrido_m": 1.93,
+        "giro_neto": 42,
+        "ruido_mm": 2.5,
+        "salto_max_cm": 3.4,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "dos personas grabadas a la vez: una tira y la otra se resiste",
+     "sin_captura": false
+    },
+    {
+     "clip": "Grab_Arm_Struggle",
+     "que": "tironea para soltarse",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Grab_Arm_Start → Escape o Fail",
+     "necesita": "enemigo",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "19_03",
+       "descripcion_original": "A pulls B; B resists (2 subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 592,
+        "dur_s": 4.9,
+        "cadera_m": [
+         0.78,
+         0.92,
+         1.0
+        ],
+        "cabeza_min_m": 1.18,
+        "mano_min_m": 0.66,
+        "mano_max_m": 1.15,
+        "vel_med": 0.36,
+        "vel_max": 1.54,
+        "recorrido_m": 1.97,
+        "giro_neto": -42,
+        "ruido_mm": 2.4,
+        "salto_max_cm": 4.3,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "19_06",
+       "descripcion_original": "A pulls B by the elbow; B resists (2 subjects - subject B)",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 407,
+        "dur_s": 3.4,
+        "cadera_m": [
+         0.89,
+         0.98,
+         1.01
+        ],
+        "cabeza_min_m": 1.29,
+        "mano_min_m": 0.78,
+        "mano_max_m": 1.21,
+        "vel_med": 0.6,
+        "vel_max": 1.16,
+        "recorrido_m": 1.67,
+        "giro_neto": -12,
+        "ruido_mm": 2.6,
+        "salto_max_cm": 3.3,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Grab_Arm_Escape",
+     "que": "se suelta",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "→ Idle",
+     "necesita": "enemigo",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "19_03",
+       "descripcion_original": "A pulls B; B resists (2 subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 592,
+        "dur_s": 4.9,
+        "cadera_m": [
+         0.78,
+         0.92,
+         1.0
+        ],
+        "cabeza_min_m": 1.18,
+        "mano_min_m": 0.66,
+        "mano_max_m": 1.15,
+        "vel_med": 0.36,
+        "vel_max": 1.54,
+        "recorrido_m": 1.97,
+        "giro_neto": -42,
+        "ruido_mm": 2.4,
+        "salto_max_cm": 4.3,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "19_05",
+       "descripcion_original": "A pulls B by the elbow; B resists (2 subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 438,
+        "dur_s": 3.6,
+        "cadera_m": [
+         0.96,
+         1.01,
+         1.05
+        ],
+        "cabeza_min_m": 1.35,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.04,
+        "vel_med": 0.82,
+        "vel_max": 1.47,
+        "recorrido_m": 2.33,
+        "giro_neto": 18,
+        "ruido_mm": 2.4,
+        "salto_max_cm": 3.0,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Grab_Arm_Fail",
+     "que": "la arrastran",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "→ Death o Knockdown",
+     "necesita": "enemigo",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "19_05",
+       "descripcion_original": "A pulls B by the elbow; B resists (2 subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 438,
+        "dur_s": 3.6,
+        "cadera_m": [
+         0.96,
+         1.01,
+         1.05
+        ],
+        "cabeza_min_m": 1.35,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.04,
+        "vel_med": 0.82,
+        "vel_max": 1.47,
+        "recorrido_m": 2.33,
+        "giro_neto": 18,
+        "ruido_mm": 2.4,
+        "salto_max_cm": 3.0,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "19_06",
+       "descripcion_original": "A pulls B by the elbow; B resists (2 subjects - subject B)",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 407,
+        "dur_s": 3.4,
+        "cadera_m": [
+         0.89,
+         0.98,
+         1.01
+        ],
+        "cabeza_min_m": 1.29,
+        "mano_min_m": 0.78,
+        "mano_max_m": 1.21,
+        "vel_med": 0.6,
+        "vel_max": 1.16,
+        "recorrido_m": 1.67,
+        "giro_neto": -12,
+        "ruido_mm": 2.6,
+        "salto_max_cm": 3.3,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Grab_Leg",
+     "que": "le agarran una pierna y cae",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "→ Down_Back",
+     "necesita": "enemigo",
+     "fuentes": [],
+     "nota": "el robot 02 es bajo y con pinzas: es el agarre que mejor le va",
+     "sin_captura": true
+    },
+    {
+     "clip": "Grab_Front",
+     "que": "la levantan o la aprietan de frente",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "→ Death",
+     "necesita": "enemigo",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Push_Off",
+     "que": "empuja con las dos manos para sacárselo de encima",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Idle",
+     "necesita": "enemigo",
+     "fuentes": [],
+     "nota": "hay un Shove viejo hecho por fórmulas, del tipo que rechazaste",
+     "sin_captura": true
+    },
+    {
+     "clip": "Impaled",
+     "que": "la alcanza el arpón del robot 01",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "→ Death",
+     "necesita": "enemigo",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    }
+   ]
+  },
+  {
+   "grupo": "Muertes",
+   "intro": "",
+   "filas": [
+    {
+     "clip": "Death_Back",
+     "que": "muere hacia atrás",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → fin",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "90_18",
+       "descripcion_original": "RugPullFall",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 394,
+        "dur_s": 3.3,
+        "cadera_m": [
+         -0.06,
+         0.06,
+         0.96
+        ],
+        "cabeza_min_m": 0.06,
+        "mano_min_m": -0.06,
+        "mano_max_m": 0.79,
+        "vel_med": 0.01,
+        "vel_max": 0.29,
+        "recorrido_m": 0.02,
+        "giro_neto": -8,
+        "ruido_mm": 3.0,
+        "salto_max_cm": 3.9,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Death01",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "comparte la caída con Knockdown_Back",
+     "sin_captura": false
+    },
+    {
+     "clip": "Death_Front",
+     "que": "se desploma hacia adelante",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → fin",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Death01",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "Death01 es a mano; no encontré una captura buena",
+     "sin_captura": true
+    },
+    {
+     "clip": "Death_Knees",
+     "que": "cae de rodillas y después al piso",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → fin",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Death_Run",
+     "que": "muere corriendo",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Run → fin",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Death_Wall",
+     "que": "se desliza contra una pared",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → fin",
+     "necesita": "escenario",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Dead_Idle",
+     "que": "cuerpo quieto en el piso (dos poses)",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Death",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "90_18",
+       "descripcion_original": "RugPullFall",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 394,
+        "dur_s": 3.3,
+        "cadera_m": [
+         -0.06,
+         0.06,
+         0.96
+        ],
+        "cabeza_min_m": 0.06,
+        "mano_min_m": -0.06,
+        "mano_max_m": 0.79,
+        "vel_med": 0.01,
+        "vel_max": 0.29,
+        "recorrido_m": 0.02,
+        "giro_neto": -8,
+        "ruido_mm": 3.0,
+        "salto_max_cm": 3.9,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "140_01",
+       "descripcion_original": "Get Up Face Down",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 830,
+        "dur_s": 6.9,
+        "cadera_m": [
+         0.09,
+         0.52,
+         0.84
+        ],
+        "cabeza_min_m": 0.07,
+        "mano_min_m": -0.06,
+        "mano_max_m": 0.76,
+        "vel_med": 0.2,
+        "vel_max": 0.72,
+        "recorrido_m": 0.83,
+        "giro_neto": 2,
+        "ruido_mm": 0.9,
+        "salto_max_cm": 1.9,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    }
+   ]
+  },
+  {
+   "grupo": "Puertas, objetos y cosas para usar",
+   "intro": "De puertas, palancas y botones no hay captura. Levantar cosas y empujar sí está bien cubierto.",
+   "filas": [
+    {
+     "clip": "Door_Open_Push",
+     "que": "abre una puerta empujando y pasa",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle o Walk",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Interact",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "no hay captura de puertas: el gesto va a mano",
+     "sin_captura": true
+    },
+    {
+     "clip": "Door_Open_Pull",
+     "que": "abre tirando y pasa",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Door_Locked",
+     "que": "prueba el picaporte y no abre",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Door_Close",
+     "que": "cierra detrás de ella",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Door_Peek",
+     "que": "entreabre y espía",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Door_Heavy",
+     "que": "fuerza una puerta o una compuerta",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "81_05",
+       "descripcion_original": "push heavy object",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1364,
+        "dur_s": 11.4,
+        "cadera_m": [
+         0.69,
+         0.79,
+         0.94
+        ],
+        "cabeza_min_m": 0.9,
+        "mano_min_m": 0.45,
+        "mano_max_m": 0.79,
+        "vel_med": 0.34,
+        "vel_max": 0.66,
+        "recorrido_m": 3.58,
+        "giro_neto": 42,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 5.1,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "82_06",
+       "descripcion_original": "Pushing on heavy object",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1091,
+        "dur_s": 9.1,
+        "cadera_m": [
+         0.69,
+         0.77,
+         0.91
+        ],
+        "cabeza_min_m": 0.75,
+        "mano_min_m": 0.37,
+        "mano_max_m": 0.77,
+        "vel_med": 0.42,
+        "vel_max": 0.77,
+        "recorrido_m": 2.82,
+        "giro_neto": -71,
+        "ruido_mm": 1.2,
+        "salto_max_cm": 2.9,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "empujar algo pesado, con todo el cuerpo",
+     "sin_captura": false
+    },
+    {
+     "clip": "Door_Hold",
+     "que": "traba la puerta con el cuerpo",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "82_06",
+       "descripcion_original": "Pushing on heavy object",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1091,
+        "dur_s": 9.1,
+        "cadera_m": [
+         0.69,
+         0.77,
+         0.91
+        ],
+        "cabeza_min_m": 0.75,
+        "mano_min_m": 0.37,
+        "mano_max_m": 0.77,
+        "vel_med": 0.42,
+        "vel_max": 0.77,
+        "recorrido_m": 2.82,
+        "giro_neto": -71,
+        "ruido_mm": 1.2,
+        "salto_max_cm": 2.9,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "PickUp_Low",
+     "que": "levanta algo del piso",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "26_09",
+       "descripcion_original": "bend, pick up",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 740,
+        "dur_s": 6.2,
+        "cadera_m": [
+         0.5,
+         1.02,
+         1.02
+        ],
+        "cabeza_min_m": 0.69,
+        "mano_min_m": 0.12,
+        "mano_max_m": 0.94,
+        "vel_med": 0.05,
+        "vel_max": 0.17,
+        "recorrido_m": 0.04,
+        "giro_neto": 5,
+        "ruido_mm": 0.4,
+        "salto_max_cm": 1.0,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "69_68",
+       "descripcion_original": "walk forward and pick up object, set down object",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 824,
+        "dur_s": 6.9,
+        "cadera_m": [
+         0.67,
+         0.97,
+         0.99
+        ],
+        "cabeza_min_m": 0.79,
+        "mano_min_m": 0.2,
+        "mano_max_m": 0.95,
+        "vel_med": 0.14,
+        "vel_max": 0.77,
+        "recorrido_m": 1.02,
+        "giro_neto": -11,
+        "ruido_mm": 0.8,
+        "salto_max_cm": 2.4,
+        "salto_en": "Lsh",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "69_73",
+       "descripcion_original": "walk up to object, lean over, pick up object, set down in another place",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1091,
+        "dur_s": 9.1,
+        "cadera_m": [
+         0.93,
+         0.96,
+         0.99
+        ],
+        "cabeza_min_m": 0.82,
+        "mano_min_m": 0.24,
+        "mano_max_m": 1.07,
+        "vel_med": 0.53,
+        "vel_max": 0.86,
+        "recorrido_m": 0.76,
+        "giro_neto": -19,
+        "ruido_mm": 1.2,
+        "salto_max_cm": 2.5,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "26_09 es la más limpia: se agacha bien y sube",
+     "sin_captura": false
+    },
+    {
+     "clip": "PickUp_Table",
+     "que": "agarra algo de una mesa",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "80_08",
+       "descripcion_original": "picking up something",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 879,
+        "dur_s": 7.3,
+        "cadera_m": [
+         0.95,
+         0.96,
+         0.97
+        ],
+        "cabeza_min_m": 1.08,
+        "mano_min_m": 0.58,
+        "mano_max_m": 1.24,
+        "vel_med": 0.03,
+        "vel_max": 0.18,
+        "recorrido_m": 0.02,
+        "giro_neto": -1,
+        "ruido_mm": 1.3,
+        "salto_max_cm": 2.0,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "PickUp_Table",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "se inclina y agarra algo a media altura, sin mover los pies",
+     "sin_captura": false
+    },
+    {
+     "clip": "Button_Press",
+     "que": "aprieta un botón o una tecla de luz",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Interact",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Lever_Pull",
+     "que": "baja una palanca",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Valve_Turn",
+     "que": "gira una válvula",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "62_01",
+       "descripcion_original": "bolt loosening, wrench",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1082,
+        "dur_s": 9.0,
+        "cadera_m": [
+         0.95,
+         0.96,
+         0.97
+        ],
+        "cabeza_min_m": 1.32,
+        "mano_min_m": 0.77,
+        "mano_max_m": 0.96,
+        "vel_med": 0.06,
+        "vel_max": 0.73,
+        "recorrido_m": 0.07,
+        "giro_neto": -1,
+        "ruido_mm": 1.3,
+        "salto_max_cm": 3.3,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "es aflojar un bulón con llave: parecido, no igual",
+     "sin_captura": false
+    },
+    {
+     "clip": "Terminal_Use",
+     "que": "escribe en una terminal",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_85",
+       "descripcion_original": "typing on a laptop",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1049,
+        "dur_s": 8.7,
+        "cadera_m": [
+         0.96,
+         0.97,
+         0.97
+        ],
+        "cabeza_min_m": 1.37,
+        "mano_min_m": 0.81,
+        "mano_max_m": 1.18,
+        "vel_med": 0.01,
+        "vel_max": 0.06,
+        "recorrido_m": 0.01,
+        "giro_neto": -1,
+        "ruido_mm": 1.5,
+        "salto_max_cm": 2.4,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Key_Use",
+     "que": "pone una llave o una tarjeta",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Box_Open",
+     "que": "abre una caja o un cajón",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "62_19",
+       "descripcion_original": "opening a box",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 659,
+        "dur_s": 5.5,
+        "cadera_m": [
+         0.94,
+         0.96,
+         0.98
+        ],
+        "cabeza_min_m": 1.27,
+        "mano_min_m": 0.64,
+        "mano_max_m": 1.27,
+        "vel_med": 0.2,
+        "vel_max": 0.93,
+        "recorrido_m": 0.41,
+        "giro_neto": -2,
+        "ruido_mm": 1.8,
+        "salto_max_cm": 4.6,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Search_Ground",
+     "que": "revisa el piso en cuclillas",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "77_08",
+       "descripcion_original": "investigating thing on ground with two hands",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1008,
+        "dur_s": 8.4,
+        "cadera_m": [
+         0.46,
+         0.7,
+         0.92
+        ],
+        "cabeza_min_m": 0.65,
+        "mano_min_m": 0.12,
+        "mano_max_m": 0.89,
+        "vel_med": 0.18,
+        "vel_max": 0.74,
+        "recorrido_m": 0.21,
+        "giro_neto": -13,
+        "ruido_mm": 2.0,
+        "salto_max_cm": 3.2,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "77_06",
+       "descripcion_original": "searching ground",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1352,
+        "dur_s": 11.3,
+        "cadera_m": [
+         0.59,
+         0.7,
+         0.94
+        ],
+        "cabeza_min_m": 0.82,
+        "mano_min_m": 0.21,
+        "mano_max_m": 0.77,
+        "vel_med": 0.19,
+        "vel_max": 0.63,
+        "recorrido_m": 0.49,
+        "giro_neto": 16,
+        "ruido_mm": 2.2,
+        "salto_max_cm": 4.3,
+        "salto_en": "Lsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Push_Object",
+     "que": "empuja un mueble, con arranque y final",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "81_05",
+       "descripcion_original": "push heavy object",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1364,
+        "dur_s": 11.4,
+        "cadera_m": [
+         0.69,
+         0.79,
+         0.94
+        ],
+        "cabeza_min_m": 0.9,
+        "mano_min_m": 0.45,
+        "mano_max_m": 0.79,
+        "vel_med": 0.34,
+        "vel_max": 0.66,
+        "recorrido_m": 3.58,
+        "giro_neto": 42,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 5.1,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "81_06",
+       "descripcion_original": "push heavy box",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1274,
+        "dur_s": 10.6,
+        "cadera_m": [
+         0.67,
+         0.73,
+         0.91
+        ],
+        "cabeza_min_m": 0.88,
+        "mano_min_m": 0.4,
+        "mano_max_m": 0.75,
+        "vel_med": 0.35,
+        "vel_max": 0.6,
+        "recorrido_m": 3.48,
+        "giro_neto": 16,
+        "ruido_mm": 0.9,
+        "salto_max_cm": 2.8,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Pull_Object",
+     "que": "arrastra un mueble",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "81_07",
+       "descripcion_original": "pull heavy object",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1210,
+        "dur_s": 10.1,
+        "cadera_m": [
+         0.46,
+         0.79,
+         0.92
+        ],
+        "cabeza_min_m": 0.65,
+        "mano_min_m": 0.15,
+        "mano_max_m": 0.78,
+        "vel_med": 0.29,
+        "vel_max": 0.51,
+        "recorrido_m": 2.51,
+        "giro_neto": -4,
+        "ruido_mm": 0.9,
+        "salto_max_cm": 2.7,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "81_08",
+       "descripcion_original": "drag heavy object",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1380,
+        "dur_s": 11.5,
+        "cadera_m": [
+         0.47,
+         0.84,
+         0.93
+        ],
+        "cabeza_min_m": 0.62,
+        "mano_min_m": 0.15,
+        "mano_max_m": 0.76,
+        "vel_med": 0.28,
+        "vel_max": 0.6,
+        "recorrido_m": 3.06,
+        "giro_neto": 5,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 2.7,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Throw",
+     "que": "tira un objeto para distraer",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "111_33",
+       "descripcion_original": "Throwing",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2069,
+        "dur_s": 17.2,
+        "cadera_m": [
+         0.84,
+         0.9,
+         0.92
+        ],
+        "cabeza_min_m": 1.24,
+        "mano_min_m": 0.68,
+        "mano_max_m": 1.44,
+        "vel_med": 0.13,
+        "vel_max": 0.6,
+        "recorrido_m": 0.37,
+        "giro_neto": 25,
+        "ruido_mm": 1.5,
+        "salto_max_cm": 4.5,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "113_24",
+       "descripcion_original": "Throw",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1105,
+        "dur_s": 9.2,
+        "cadera_m": [
+         0.88,
+         0.9,
+         0.94
+        ],
+        "cabeza_min_m": 1.27,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.25,
+        "vel_med": 0.21,
+        "vel_max": 0.58,
+        "recorrido_m": 0.33,
+        "giro_neto": -11,
+        "ruido_mm": 1.4,
+        "salto_max_cm": 3.3,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Carry_Walk",
+     "que": "camina cargando una caja",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Walk",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "111_36",
+       "descripcion_original": "Walk and carry",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1465,
+        "dur_s": 12.2,
+        "cadera_m": [
+         0.87,
+         0.9,
+         0.95
+        ],
+        "cabeza_min_m": 1.26,
+        "mano_min_m": 0.74,
+        "mano_max_m": 0.97,
+        "vel_med": 0.67,
+        "vel_max": 0.98,
+        "recorrido_m": 0.64,
+        "giro_neto": 2,
+        "ruido_mm": 1.2,
+        "salto_max_cm": 2.5,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "113_26",
+       "descripcion_original": "Walk and carry",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1316,
+        "dur_s": 11.0,
+        "cadera_m": [
+         0.88,
+         0.92,
+         0.95
+        ],
+        "cabeza_min_m": 1.29,
+        "mano_min_m": 0.78,
+        "mano_max_m": 0.93,
+        "vel_med": 0.73,
+        "vel_max": 1.06,
+        "recorrido_m": 1.49,
+        "giro_neto": 378,
+        "ruido_mm": 1.6,
+        "salto_max_cm": 2.8,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    }
+   ]
+  },
+  {
+   "grupo": "Curarse, inventario y linterna",
+   "intro": "",
+   "filas": [
+    {
+     "clip": "Heal",
+     "que": "se aplica un curativo, parada y caminando",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "va en capa de brazos, así se puede caminar mientras",
+     "sin_captura": true
+    },
+    {
+     "clip": "Flashlight_Idle",
+     "que": "sostiene la linterna",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Idle_Torch_Loop",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "capa de un brazo, sirve sobre todo lo demás",
+     "sin_captura": true
+    },
+    {
+     "clip": "Flashlight_Walk",
+     "que": "camina en lo oscuro con la linterna",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Walk",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "InTheDark_FW",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      },
+      {
+       "biblioteca": "100STYLE",
+       "toma": "InTheDark_ID",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "tanteando con el cuerpo; el brazo se apunta aparte",
+     "sin_captura": false
+    },
+    {
+     "clip": "Flashlight_Pistol",
+     "que": "linterna y pistola a la vez",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Pistol_Aim",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Flashlight_Toggle",
+     "que": "la prende, la apaga o la sacude",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Inventory_Open",
+     "que": "abre la mochila o el cinturón",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Read_Note",
+     "que": "lee un papel o una pantalla chica",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_80",
+       "descripcion_original": "using a palm pilot",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 986,
+        "dur_s": 8.2,
+        "cadera_m": [
+         0.96,
+         0.97,
+         0.97
+        ],
+        "cabeza_min_m": 1.37,
+        "mano_min_m": 0.81,
+        "mano_max_m": 1.18,
+        "vel_med": 0.01,
+        "vel_max": 0.09,
+        "recorrido_m": 0.0,
+        "giro_neto": -2,
+        "ruido_mm": 1.3,
+        "salto_max_cm": 2.0,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Radio_Talk",
+     "que": "habla por radio",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_36",
+       "descripcion_original": "answering the phone",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 518,
+        "dur_s": 4.3,
+        "cadera_m": [
+         0.96,
+         0.96,
+         0.97
+        ],
+        "cabeza_min_m": 1.36,
+        "mano_min_m": 0.81,
+        "mano_max_m": 1.31,
+        "vel_med": 0.02,
+        "vel_max": 0.15,
+        "recorrido_m": 0.02,
+        "giro_neto": -2,
+        "ruido_mm": 1.8,
+        "salto_max_cm": 2.1,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "80_25",
+       "descripcion_original": "answering a phone",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1107,
+        "dur_s": 9.2,
+        "cadera_m": [
+         0.94,
+         0.94,
+         0.95
+        ],
+        "cabeza_min_m": 1.31,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.4,
+        "vel_med": 0.02,
+        "vel_max": 0.13,
+        "recorrido_m": 0.02,
+        "giro_neto": 3,
+        "ruido_mm": 1.7,
+        "salto_max_cm": 3.2,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "100STYLE",
+       "toma": "OnPhoneLeft_FW",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "contestando un teléfono; se cambia el agarre",
+     "sin_captura": false
+    },
+    {
+     "clip": "Drink",
+     "que": "toma agua",
+     "para": "NPC",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_38",
+       "descripcion_original": "drinking water",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 541,
+        "dur_s": 4.5,
+        "cadera_m": [
+         0.95,
+         0.96,
+         0.97
+        ],
+        "cabeza_min_m": 1.3,
+        "mano_min_m": 0.8,
+        "mano_max_m": 1.43,
+        "vel_med": 0.05,
+        "vel_max": 0.17,
+        "recorrido_m": 0.03,
+        "giro_neto": 0,
+        "ruido_mm": 1.1,
+        "salto_max_cm": 1.7,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "13_07",
+       "descripcion_original": "unscrew bottlecap, drink soda",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1452,
+        "dur_s": 12.1,
+        "cadera_m": [
+         1.03,
+         1.03,
+         1.03
+        ],
+        "cabeza_min_m": 1.45,
+        "mano_min_m": 0.82,
+        "mano_max_m": 1.42,
+        "vel_med": 0.01,
+        "vel_max": 0.02,
+        "recorrido_m": 0.01,
+        "giro_neto": -2,
+        "ruido_mm": 0.9,
+        "salto_max_cm": 1.9,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    }
+   ]
+  },
+  {
+   "grupo": "Escaleras, trepar, saltar y arrastrarse",
+   "intro": "",
+   "filas": [
+    {
+     "clip": "Stairs_Up",
+     "que": "sube una escalera, con entrada y salida",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Walk",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "13_35",
+       "descripcion_original": "climb 3 steps",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1201,
+        "dur_s": 10.0,
+        "cadera_m": [
+         0.96,
+         1.32,
+         1.65
+        ],
+        "cabeza_min_m": 1.38,
+        "mano_min_m": 0.76,
+        "mano_max_m": 1.47,
+        "vel_med": 0.28,
+        "vel_max": 0.59,
+        "recorrido_m": 0.42,
+        "giro_neto": 82,
+        "ruido_mm": 1.1,
+        "salto_max_cm": 2.3,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "14_21",
+       "descripcion_original": "climb 3 steps",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1217,
+        "dur_s": 10.1,
+        "cadera_m": [
+         0.97,
+         1.22,
+         1.62
+        ],
+        "cabeza_min_m": 1.38,
+        "mano_min_m": 0.76,
+        "mano_max_m": 1.47,
+        "vel_med": 0.27,
+        "vel_max": 0.46,
+        "recorrido_m": 0.1,
+        "giro_neto": 153,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 2.0,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "113_20",
+       "descripcion_original": "Walk up and down stairs",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1448,
+        "dur_s": 12.1,
+        "cadera_m": [
+         0.88,
+         0.94,
+         1.16
+        ],
+        "cabeza_min_m": 1.29,
+        "mano_min_m": 0.69,
+        "mano_max_m": 1.0,
+        "vel_med": 0.68,
+        "vel_max": 1.0,
+        "recorrido_m": 0.16,
+        "giro_neto": -316,
+        "ruido_mm": 1.4,
+        "salto_max_cm": 3.6,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "solo hay tramos de tres escalones: el ciclo sale de un paso",
+     "sin_captura": false
+    },
+    {
+     "clip": "Stairs_Down",
+     "que": "baja una escalera, con entrada y salida",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Walk",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "13_35",
+       "descripcion_original": "climb 3 steps",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1201,
+        "dur_s": 10.0,
+        "cadera_m": [
+         0.96,
+         1.32,
+         1.65
+        ],
+        "cabeza_min_m": 1.38,
+        "mano_min_m": 0.76,
+        "mano_max_m": 1.47,
+        "vel_med": 0.28,
+        "vel_max": 0.59,
+        "recorrido_m": 0.42,
+        "giro_neto": 82,
+        "ruido_mm": 1.1,
+        "salto_max_cm": 2.3,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "14_21",
+       "descripcion_original": "climb 3 steps",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1217,
+        "dur_s": 10.1,
+        "cadera_m": [
+         0.97,
+         1.22,
+         1.62
+        ],
+        "cabeza_min_m": 1.38,
+        "mano_min_m": 0.76,
+        "mano_max_m": 1.47,
+        "vel_med": 0.27,
+        "vel_max": 0.46,
+        "recorrido_m": 0.1,
+        "giro_neto": 153,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 2.0,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "113_20",
+       "descripcion_original": "Walk up and down stairs",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1448,
+        "dur_s": 12.1,
+        "cadera_m": [
+         0.88,
+         0.94,
+         1.16
+        ],
+        "cabeza_min_m": 1.29,
+        "mano_min_m": 0.69,
+        "mano_max_m": 1.0,
+        "vel_med": 0.68,
+        "vel_max": 1.0,
+        "recorrido_m": 0.16,
+        "giro_neto": -316,
+        "ruido_mm": 1.4,
+        "salto_max_cm": 3.6,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Stairs_Run",
+     "que": "sube y baja corriendo",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Run",
+     "necesita": "escenario",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Ladder_Up",
+     "que": "sube por una escalera de mano (y Ladder_Down)",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Idle",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "13_33",
+       "descripcion_original": "climb ladder",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1499,
+        "dur_s": 12.5,
+        "cadera_m": [
+         0.98,
+         1.43,
+         1.92
+        ],
+        "cabeza_min_m": 1.39,
+        "mano_min_m": 0.77,
+        "mano_max_m": 1.87,
+        "vel_med": 0.15,
+        "vel_max": 0.47,
+        "recorrido_m": 0.29,
+        "giro_neto": -59,
+        "ruido_mm": 0.7,
+        "salto_max_cm": 1.8,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "14_33",
+       "descripcion_original": "climb ladder",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1387,
+        "dur_s": 11.6,
+        "cadera_m": [
+         0.96,
+         1.23,
+         1.86
+        ],
+        "cabeza_min_m": 1.37,
+        "mano_min_m": 0.74,
+        "mano_max_m": 1.76,
+        "vel_med": 0.16,
+        "vel_max": 0.62,
+        "recorrido_m": 0.25,
+        "giro_neto": 5,
+        "ruido_mm": 1.0,
+        "salto_max_cm": 2.5,
+        "salto_en": "Lsh",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "86_13",
+       "descripcion_original": "walking around, walk up ladder, step down ladder",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 6221,
+        "dur_s": 51.8,
+        "cadera_m": [
+         0.99,
+         1.29,
+         1.62
+        ],
+        "cabeza_min_m": 1.39,
+        "mano_min_m": 0.78,
+        "mano_max_m": 2.13,
+        "vel_med": 0.17,
+        "vel_max": 0.92,
+        "recorrido_m": 1.73,
+        "giro_neto": 561,
+        "ruido_mm": 0.8,
+        "salto_max_cm": 2.9,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "sube unos 90 cm: alcanza para armar el ciclo",
+     "sin_captura": false
+    },
+    {
+     "clip": "Climb_Up",
+     "que": "se sube a algo de un metro",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Idle",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "01_02",
+       "descripcion_original": "playground - climb",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 4346,
+        "dur_s": 36.2,
+        "cadera_m": [
+         0.92,
+         1.02,
+         1.71
+        ],
+        "cabeza_min_m": 1.23,
+        "mano_min_m": 0.73,
+        "mano_max_m": 1.51,
+        "vel_med": 0.34,
+        "vel_max": 1.18,
+        "recorrido_m": 3.39,
+        "giro_neto": 70,
+        "ruido_mm": 2.1,
+        "salto_max_cm": 5.0,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "juegos de plaza; hay que revisar qué tramo sirve",
+     "sin_captura": false
+    },
+    {
+     "clip": "Climb_Down",
+     "que": "se descuelga de un borde",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Idle",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "81_14",
+       "descripcion_original": "climb backwards off ledge",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2090,
+        "dur_s": 17.4,
+        "cadera_m": [
+         0.69,
+         1.49,
+         1.54
+        ],
+        "cabeza_min_m": 0.94,
+        "mano_min_m": 0.51,
+        "mano_max_m": 1.91,
+        "vel_med": 0.11,
+        "vel_max": 0.55,
+        "recorrido_m": 2.11,
+        "giro_neto": 174,
+        "ruido_mm": 0.8,
+        "salto_max_cm": 2.0,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "81_15",
+       "descripcion_original": "climb backwards off ledge",
+       "revision": "sin ver ni medir"
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Drop_Down",
+     "que": "salta desde un borde y cae",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Idle",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "82_02",
+       "descripcion_original": "Jump off ledge",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1808,
+        "dur_s": 15.1,
+        "cadera_m": [
+         0.7,
+         1.49,
+         1.58
+        ],
+        "cabeza_min_m": 0.99,
+        "mano_min_m": 0.47,
+        "mano_max_m": 1.71,
+        "vel_med": 0.18,
+        "vel_max": 1.25,
+        "recorrido_m": 1.37,
+        "giro_neto": 119,
+        "ruido_mm": 1.9,
+        "salto_max_cm": 5.4,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "82_03",
+       "descripcion_original": "Jump off ledge",
+       "revision": "sin ver ni medir"
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Vault",
+     "que": "pasa por encima de un obstáculo bajo",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Walk → Walk",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "40_06",
+       "descripcion_original": "climb, step over, sit on, jump over stepstool",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 6583,
+        "dur_s": 54.9,
+        "cadera_m": [
+         0.45,
+         0.99,
+         1.39
+        ],
+        "cabeza_min_m": 0.76,
+        "mano_min_m": 0.29,
+        "mano_max_m": 1.3,
+        "vel_med": 0.43,
+        "vel_max": 1.01,
+        "recorrido_m": 0.61,
+        "giro_neto": 64,
+        "ruido_mm": 1.8,
+        "salto_max_cm": 4.7,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "143_16",
+       "descripcion_original": "Walk And Step Over",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 611,
+        "dur_s": 5.1,
+        "cadera_m": [
+         0.76,
+         0.8,
+         0.91
+        ],
+        "cabeza_min_m": 1.06,
+        "mano_min_m": 0.62,
+        "mano_max_m": 0.94,
+        "vel_med": 1.36,
+        "vel_max": 1.95,
+        "recorrido_m": 0.17,
+        "giro_neto": -165,
+        "ruido_mm": 7.2,
+        "salto_max_cm": 11.5,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "es pasar por encima caminando, no apoyando las manos",
+     "sin_captura": false
+    },
+    {
+     "clip": "Jump_Over",
+     "que": "salta un obstáculo corriendo",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Run → Run",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "127_25",
+       "descripcion_original": "Run Jump Over",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 230,
+        "dur_s": 1.9,
+        "cadera_m": [
+         0.83,
+         0.93,
+         1.47
+        ],
+        "cabeza_min_m": 1.17,
+        "mano_min_m": 0.64,
+        "mano_max_m": 1.49,
+        "vel_med": 2.68,
+        "vel_max": 3.4,
+        "recorrido_m": 5.37,
+        "giro_neto": 15,
+        "ruido_mm": 6.6,
+        "salto_max_cm": 7.5,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "127_27",
+       "descripcion_original": "Run Jump Over",
+       "revision": "sin ver ni medir"
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Jump",
+     "que": "salto hacia adelante, parada",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "13_11",
+       "descripcion_original": "forward jump",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 415,
+        "dur_s": 3.5,
+        "cadera_m": [
+         0.8,
+         1.02,
+         1.29
+        ],
+        "cabeza_min_m": 1.2,
+        "mano_min_m": 0.54,
+        "mano_max_m": 1.43,
+        "vel_med": 0.18,
+        "vel_max": 1.63,
+        "recorrido_m": 1.34,
+        "giro_neto": -1,
+        "ruido_mm": 2.6,
+        "salto_max_cm": 4.7,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "91_39",
+       "descripcion_original": "JumpForward",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 446,
+        "dur_s": 3.7,
+        "cadera_m": [
+         0.63,
+         0.81,
+         1.14
+        ],
+        "cabeza_min_m": 0.89,
+        "mano_min_m": 0.37,
+        "mano_max_m": 1.65,
+        "vel_med": 0.19,
+        "vel_max": 1.35,
+        "recorrido_m": 1.19,
+        "giro_neto": -2,
+        "ruido_mm": 4.1,
+        "salto_max_cm": 4.7,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Fall_Loop",
+     "que": "cayendo (y Land)",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": false,
+     "une": "→ Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Jump_Loop",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      },
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Jump_Land",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Crawl",
+     "que": "gatea",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Crouch_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "111_03",
+       "descripcion_original": "Crawling",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1524,
+        "dur_s": 12.7,
+        "cadera_m": [
+         0.33,
+         0.47,
+         0.88
+        ],
+        "cabeza_min_m": 0.5,
+        "mano_min_m": -0.01,
+        "mano_max_m": 0.75,
+        "vel_med": 0.17,
+        "vel_max": 0.37,
+        "recorrido_m": 0.58,
+        "giro_neto": 17,
+        "ruido_mm": 1.1,
+        "salto_max_cm": 2.3,
+        "salto_en": "Lsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "es una embarazada gateando despacio, con cuidado; hay que ver si va",
+     "sin_captura": false
+    },
+    {
+     "clip": "Crawl_Prone",
+     "que": "se arrastra cuerpo a tierra",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Down_Front",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Squeeze",
+     "que": "pasa de costado por un hueco",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Idle",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "139_14",
+       "descripcion_original": "Sneak Sideways",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 990,
+        "dur_s": 8.2,
+        "cadera_m": [
+         0.78,
+         0.83,
+         0.86
+        ],
+        "cabeza_min_m": 1.1,
+        "mano_min_m": 0.53,
+        "mano_max_m": 0.7,
+        "vel_med": 1.03,
+        "vel_max": 1.6,
+        "recorrido_m": 0.36,
+        "giro_neto": 2,
+        "ruido_mm": 3.7,
+        "salto_max_cm": 4.3,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "laterales con sigilo; los brazos van a mano",
+     "sin_captura": false
+    },
+    {
+     "clip": "Balance_Walk",
+     "que": "camina por una viga",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Walk",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "Balance_FW",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    }
+   ]
+  },
+  {
+   "grupo": "Esconderse y cubrirse",
+   "intro": "",
+   "filas": [
+    {
+     "clip": "Hide_Enter",
+     "que": "se mete en un casillero (y Hide_Exit)",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Idle → Hide_Idle",
+     "necesita": "escenario",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Hide_Idle",
+     "que": "escondida, respira apenas",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Hide_Enter",
+     "necesita": "escenario",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Hide_Under",
+     "que": "se mete abajo de una mesa",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": true,
+     "une": "Crouch_Idle",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "77_09",
+       "descripcion_original": "duck to avoid flying object",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 988,
+        "dur_s": 8.2,
+        "cadera_m": [
+         0.41,
+         0.76,
+         0.91
+        ],
+        "cabeza_min_m": 0.59,
+        "mano_min_m": 0.43,
+        "mano_max_m": 0.74,
+        "vel_med": 0.15,
+        "vel_max": 0.72,
+        "recorrido_m": 0.2,
+        "giro_neto": -15,
+        "ruido_mm": 1.9,
+        "salto_max_cm": 3.5,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "111_03",
+       "descripcion_original": "Crawling",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1524,
+        "dur_s": 12.7,
+        "cadera_m": [
+         0.33,
+         0.47,
+         0.88
+        ],
+        "cabeza_min_m": 0.5,
+        "mano_min_m": -0.01,
+        "mano_max_m": 0.75,
+        "vel_med": 0.17,
+        "vel_max": 0.37,
+        "recorrido_m": 0.58,
+        "giro_neto": 17,
+        "ruido_mm": 1.1,
+        "salto_max_cm": 2.3,
+        "salto_en": "Lsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Cover_Idle",
+     "que": "espalda contra la pared",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "escenario",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Cover_Move",
+     "que": "avanza pegada a la pared",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Cover_Idle",
+     "necesita": "escenario",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "139_15",
+       "descripcion_original": "Sneak Sideways",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1078,
+        "dur_s": 9.0,
+        "cadera_m": [
+         0.76,
+         0.81,
+         0.84
+        ],
+        "cabeza_min_m": 1.06,
+        "mano_min_m": 0.51,
+        "mano_max_m": 0.74,
+        "vel_med": 0.82,
+        "vel_max": 1.48,
+        "recorrido_m": 0.3,
+        "giro_neto": 15,
+        "ruido_mm": 3.4,
+        "salto_max_cm": 5.3,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Cover_Peek",
+     "que": "se asoma por la esquina, con y sin arma",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Cover_Idle",
+     "necesita": "escenario",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    }
+   ]
+  },
+  {
+   "grupo": "Cuerpo a cuerpo",
+   "intro": "",
+   "filas": [
+    {
+     "clip": "Melee_Swing",
+     "que": "golpe con caño o llave, a dos manos",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "124_07",
+       "descripcion_original": "Baseball Swing",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1297,
+        "dur_s": 10.8,
+        "cadera_m": [
+         0.9,
+         0.94,
+         0.97
+        ],
+        "cabeza_min_m": 1.3,
+        "mano_min_m": 0.76,
+        "mano_max_m": 1.33,
+        "vel_med": 0.15,
+        "vel_max": 0.59,
+        "recorrido_m": 0.14,
+        "giro_neto": 9,
+        "ruido_mm": 3.0,
+        "salto_max_cm": 4.5,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "es un bateo de béisbol: buen giro de cadera",
+     "sin_captura": false
+    },
+    {
+     "clip": "Melee_Overhead",
+     "que": "golpe de arriba hacia abajo",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_01",
+       "descripcion_original": "chopping wood",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 586,
+        "dur_s": 4.9,
+        "cadera_m": [
+         0.91,
+         0.97,
+         0.98
+        ],
+        "cabeza_min_m": 1.27,
+        "mano_min_m": 0.78,
+        "mano_max_m": 1.56,
+        "vel_med": 0.09,
+        "vel_max": 0.49,
+        "recorrido_m": 0.0,
+        "giro_neto": 0,
+        "ruido_mm": 6.0,
+        "salto_max_cm": 7.9,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "80_71",
+       "descripcion_original": "chopping wood",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1086,
+        "dur_s": 9.1,
+        "cadera_m": [
+         0.94,
+         0.95,
+         0.98
+        ],
+        "cabeza_min_m": 1.28,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.57,
+        "vel_med": 0.15,
+        "vel_max": 0.4,
+        "recorrido_m": 0.05,
+        "giro_neto": 1,
+        "ruido_mm": 8.6,
+        "salto_max_cm": 5.8,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "hachando madera; algo de ruido en las manos",
+     "sin_captura": false
+    },
+    {
+     "clip": "Melee_Combo",
+     "que": "segundo golpe encadenado",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "124_07",
+       "descripcion_original": "Baseball Swing",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1297,
+        "dur_s": 10.8,
+        "cadera_m": [
+         0.9,
+         0.94,
+         0.97
+        ],
+        "cabeza_min_m": 1.3,
+        "mano_min_m": 0.76,
+        "mano_max_m": 1.33,
+        "vel_med": 0.15,
+        "vel_max": 0.59,
+        "recorrido_m": 0.14,
+        "giro_neto": 9,
+        "ruido_mm": 3.0,
+        "salto_max_cm": 4.5,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "02_07",
+       "descripcion_original": "swordplay",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2251,
+        "dur_s": 18.8,
+        "cadera_m": [
+         0.84,
+         0.94,
+         0.96
+        ],
+        "cabeza_min_m": 1.13,
+        "mano_min_m": 0.62,
+        "mano_max_m": 1.49,
+        "vel_med": 0.11,
+        "vel_max": 0.27,
+        "recorrido_m": 0.04,
+        "giro_neto": 2,
+        "ruido_mm": 1.5,
+        "salto_max_cm": 3.6,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Knife_Attack",
+     "que": "cuchillada",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "02_07",
+       "descripcion_original": "swordplay",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2251,
+        "dur_s": 18.8,
+        "cadera_m": [
+         0.84,
+         0.94,
+         0.96
+        ],
+        "cabeza_min_m": 1.13,
+        "mano_min_m": 0.62,
+        "mano_max_m": 1.49,
+        "vel_med": 0.11,
+        "vel_max": 0.27,
+        "recorrido_m": 0.04,
+        "giro_neto": 2,
+        "ruido_mm": 1.5,
+        "salto_max_cm": 3.6,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Sword_Attack",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "es esgrima: hay que acortarla",
+     "sin_captura": false
+    },
+    {
+     "clip": "Melee_Idle",
+     "que": "guardia con arma de mano",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "76_02",
+       "descripcion_original": "walk backwards, feign a few attacks, then attack",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1164,
+        "dur_s": 9.7,
+        "cadera_m": [
+         0.81,
+         0.87,
+         0.89
+        ],
+        "cabeza_min_m": 1.1,
+        "mano_min_m": 0.69,
+        "mano_max_m": 1.01,
+        "vel_med": 0.15,
+        "vel_max": 0.92,
+        "recorrido_m": 0.41,
+        "giro_neto": -102,
+        "ruido_mm": 1.4,
+        "salto_max_cm": 3.6,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Gun_Butt",
+     "que": "culatazo con la escopeta",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Shotgun_Aim",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Punch",
+     "que": "trompada desesperada",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "76_01",
+       "descripcion_original": "walk backwards then attack with a punch",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 930,
+        "dur_s": 7.8,
+        "cadera_m": [
+         0.81,
+         0.87,
+         0.89
+        ],
+        "cabeza_min_m": 1.1,
+        "mano_min_m": 0.72,
+        "mano_max_m": 0.96,
+        "vel_med": 0.15,
+        "vel_max": 0.94,
+        "recorrido_m": 0.67,
+        "giro_neto": -15,
+        "ruido_mm": 1.7,
+        "salto_max_cm": 4.3,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "143_23",
+       "descripcion_original": "Punching",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 814,
+        "dur_s": 6.8,
+        "cadera_m": [
+         0.76,
+         0.83,
+         0.84
+        ],
+        "cabeza_min_m": 1.13,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.26,
+        "vel_med": 0.06,
+        "vel_max": 0.14,
+        "recorrido_m": 0.02,
+        "giro_neto": -1,
+        "ruido_mm": 6.0,
+        "salto_max_cm": 5.9,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Kick",
+     "que": "patada",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "143_24",
+       "descripcion_original": "Kicking",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1005,
+        "dur_s": 8.4,
+        "cadera_m": [
+         0.75,
+         0.79,
+         0.89
+        ],
+        "cabeza_min_m": 1.12,
+        "mano_min_m": 0.6,
+        "mano_max_m": 0.97,
+        "vel_med": 0.36,
+        "vel_max": 1.04,
+        "recorrido_m": 0.27,
+        "giro_neto": 4,
+        "ruido_mm": 4.5,
+        "salto_max_cm": 8.2,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "135_04",
+       "descripcion_original": "Front Kick",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1316,
+        "dur_s": 11.0,
+        "cadera_m": [
+         0.74,
+         0.78,
+         0.9
+        ],
+        "cabeza_min_m": 1.18,
+        "mano_min_m": 0.61,
+        "mano_max_m": 1.02,
+        "vel_med": 0.11,
+        "vel_max": 1.29,
+        "recorrido_m": 3.83,
+        "giro_neto": 100,
+        "ruido_mm": 5.4,
+        "salto_max_cm": 8.8,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    }
+   ]
+  },
+  {
+   "grupo": "Armas: lo que falta",
+   "intro": "Pistola y escopeta ya tienen arma baja, apuntar, disparar y recargar.",
+   "filas": [
+    {
+     "clip": "Pistol_Draw",
+     "que": "saca la pistola (y Pistol_Holster)",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle ↔ Pistol_Low",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "139_05",
+       "descripcion_original": "Pulling a Gun",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 511,
+        "dur_s": 4.3,
+        "cadera_m": [
+         0.81,
+         0.82,
+         0.83
+        ],
+        "cabeza_min_m": 1.18,
+        "mano_min_m": 0.63,
+        "mano_max_m": 0.99,
+        "vel_med": 0.06,
+        "vel_max": 0.16,
+        "recorrido_m": 0.06,
+        "giro_neto": 3,
+        "ruido_mm": 2.0,
+        "salto_max_cm": 2.6,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "4 s, parada",
+     "sin_captura": false
+    },
+    {
+     "clip": "Shotgun_Draw",
+     "que": "saca la escopeta de la espalda (y la guarda)",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle ↔ Shotgun_Low",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Weapon_Switch",
+     "que": "cambia de un arma a la otra",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Pistol_Low ↔ Shotgun_Low",
+     "necesita": "objeto",
+     "fuentes": [],
+     "nota": "sale de los dos de arriba",
+     "sin_captura": true
+    },
+    {
+     "clip": "Crouch_Aim_Idle",
+     "que": "apunta agachada y quieta, con cada arma",
+     "para": "protagonista",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Crouch_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "Crouched_ID",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "ya puede avanzar agachada apuntando",
+     "sin_captura": false
+    },
+    {
+     "clip": "Crouch_Fire",
+     "que": "dispara y recarga agachada",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Crouch_Aim_Idle",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "mismas capas de disparo y recarga, sobre otras piernas",
+     "sin_captura": true
+    },
+    {
+     "clip": "Pistol_Jam",
+     "que": "arma trabada o sin balas",
+     "para": "protagonista",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Pistol_Aim",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Hit_Armed",
+     "que": "recibe un golpe apuntando",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Aim_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Hit_Chest",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "en capa",
+     "sin_captura": true
+    },
+    {
+     "clip": "Bow_Aim",
+     "que": "arco o arma nueva",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_86",
+       "descripcion_original": "shooting bow and arrow",
+       "revision": "sin ver ni medir"
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    }
+   ]
+  },
+  {
+   "grupo": "Herida, cansada y asustada",
+   "intro": "Un cambio de estado completo lleva quieta, caminar, correr, arrancar y frenar.",
+   "filas": [
+    {
+     "clip": "Injured_Idle",
+     "que": "quieta, dolorida",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "LimpRight_ID",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "91_26",
+       "descripcion_original": "HurtStomachWalk",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2082,
+        "dur_s": 17.4,
+        "cadera_m": [
+         0.79,
+         0.82,
+         0.84
+        ],
+        "cabeza_min_m": 1.13,
+        "mano_min_m": 0.69,
+        "mano_max_m": 0.91,
+        "vel_med": 0.63,
+        "vel_max": 0.99,
+        "recorrido_m": 0.06,
+        "giro_neto": -12,
+        "ruido_mm": 1.1,
+        "salto_max_cm": 2.6,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Injured_Walk",
+     "que": "camina agarrándose la panza",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Injured_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "91_26",
+       "descripcion_original": "HurtStomachWalk",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2082,
+        "dur_s": 17.4,
+        "cadera_m": [
+         0.79,
+         0.82,
+         0.84
+        ],
+        "cabeza_min_m": 1.13,
+        "mano_min_m": 0.69,
+        "mano_max_m": 0.91,
+        "vel_med": 0.63,
+        "vel_max": 0.99,
+        "recorrido_m": 0.06,
+        "giro_neto": -12,
+        "ruido_mm": 1.1,
+        "salto_max_cm": 2.6,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "17 s seguidos y muy limpia",
+     "sin_captura": false
+    },
+    {
+     "clip": "Limp_Walk",
+     "que": "camina rengueando",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Injured_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "LimpRight_FW",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "77_19",
+       "descripcion_original": "limping, hurt right leg",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1000,
+        "dur_s": 8.3,
+        "cadera_m": [
+         0.69,
+         0.79,
+         0.91
+        ],
+        "cabeza_min_m": 0.92,
+        "mano_min_m": 0.44,
+        "mano_max_m": 0.75,
+        "vel_med": 0.65,
+        "vel_max": 1.11,
+        "recorrido_m": 3.97,
+        "giro_neto": 40,
+        "ruido_mm": 2.9,
+        "salto_max_cm": 3.7,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "91_25",
+       "descripcion_original": "DragBadLegWalk",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 3137,
+        "dur_s": 26.1,
+        "cadera_m": [
+         0.78,
+         0.83,
+         0.85
+        ],
+        "cabeza_min_m": 1.12,
+        "mano_min_m": 0.58,
+        "mano_max_m": 0.86,
+        "vel_med": 0.36,
+        "vel_max": 0.77,
+        "recorrido_m": 0.04,
+        "giro_neto": 3,
+        "ruido_mm": 1.5,
+        "salto_max_cm": 3.0,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Limp_Run",
+     "que": "corre rengueando",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Limp_Walk",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "LimpRight_FR",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "100STYLE trae el juego completo de la renguera",
+     "sin_captura": false
+    },
+    {
+     "clip": "Injured_Back",
+     "que": "retrocede herida",
+     "para": "protagonista",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Injured_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "LimpRight_BW",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Exhausted_Idle",
+     "que": "sin aire, manos en las rodillas",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Run_Stop → Idle",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Scared_Idle",
+     "que": "quieta, con miedo",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_73",
+       "descripcion_original": "scared",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 887,
+        "dur_s": 7.4,
+        "cadera_m": [
+         0.96,
+         0.97,
+         0.99
+        ],
+        "cabeza_min_m": 1.35,
+        "mano_min_m": 0.84,
+        "mano_max_m": 1.12,
+        "vel_med": 0.07,
+        "vel_max": 0.33,
+        "recorrido_m": 0.01,
+        "giro_neto": -1,
+        "ruido_mm": 1.2,
+        "salto_max_cm": 2.4,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "7 s, se abraza y se encoge",
+     "sin_captura": false
+    },
+    {
+     "clip": "Scared_Walk",
+     "que": "camina con miedo, mirando atrás",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Scared_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "142_16",
+       "descripcion_original": "Scared",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 5818,
+        "dur_s": 48.5,
+        "cadera_m": [
+         0.53,
+         0.91,
+         1.01
+        ],
+        "cabeza_min_m": 0.74,
+        "mano_min_m": 0.37,
+        "mano_max_m": 1.07,
+        "vel_med": 0.29,
+        "vel_max": 1.51,
+        "recorrido_m": 0.04,
+        "giro_neto": -360,
+        "ruido_mm": 1.9,
+        "salto_max_cm": 5.7,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "91_32",
+       "descripcion_original": "ScaredWalk",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 3724,
+        "dur_s": 31.0,
+        "cadera_m": [
+         0.8,
+         0.83,
+         0.85
+        ],
+        "cabeza_min_m": 1.17,
+        "mano_min_m": 0.65,
+        "mano_max_m": 0.77,
+        "vel_med": 0.31,
+        "vel_max": 0.73,
+        "recorrido_m": 0.11,
+        "giro_neto": 390,
+        "ruido_mm": 0.6,
+        "salto_max_cm": 2.2,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "100STYLE",
+       "toma": "Followed_FW",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "142_16 es la más expresiva",
+     "sin_captura": false
+    },
+    {
+     "clip": "Scared_Run",
+     "que": "corre escapando, mirando atrás",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Scared_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "100STYLE",
+       "toma": "Followed_FR",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      },
+      {
+       "biblioteca": "100STYLE",
+       "toma": "Rushed_FR",
+       "revision": "está en la biblioteca, sin ver",
+       "bajada": false
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Cold_Idle",
+     "que": "tiene frío",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_68",
+       "descripcion_original": "cold",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1180,
+        "dur_s": 9.8,
+        "cadera_m": [
+         0.97,
+         0.98,
+         0.99
+        ],
+        "cabeza_min_m": 1.32,
+        "mano_min_m": 0.81,
+        "mano_max_m": 1.12,
+        "vel_med": 0.13,
+        "vel_max": 0.42,
+        "recorrido_m": 0.03,
+        "giro_neto": 1,
+        "ruido_mm": 2.2,
+        "salto_max_cm": 1.9,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "80_41",
+       "descripcion_original": "freezing",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1065,
+        "dur_s": 8.9,
+        "cadera_m": [
+         0.94,
+         0.95,
+         0.96
+        ],
+        "cabeza_min_m": 1.31,
+        "mano_min_m": 0.71,
+        "mano_max_m": 1.13,
+        "vel_med": 0.03,
+        "vel_max": 0.13,
+        "recorrido_m": 0.03,
+        "giro_neto": 0,
+        "ruido_mm": 2.6,
+        "salto_max_cm": 2.7,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    }
+   ]
+  },
+  {
+   "grupo": "NPC: convivir, hablar y trabajar",
+   "intro": "",
+   "filas": [
+    {
+     "clip": "Talk_A",
+     "que": "habla con gestos (tres variantes)",
+     "para": "NPC",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "19_08",
+       "descripcion_original": "conversation - explain with hand gestures (2 subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2086,
+        "dur_s": 17.4,
+        "cadera_m": [
+         1.0,
+         1.02,
+         1.02
+        ],
+        "cabeza_min_m": 1.42,
+        "mano_min_m": 0.8,
+        "mano_max_m": 1.75,
+        "vel_med": 0.05,
+        "vel_max": 0.22,
+        "recorrido_m": 0.11,
+        "giro_neto": -23,
+        "ruido_mm": 1.9,
+        "salto_max_cm": 4.6,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "18_08",
+       "descripcion_original": "conversation - explain with hand gestures (2 subjects - subject A)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2086,
+        "dur_s": 17.4,
+        "cadera_m": [
+         0.96,
+         0.97,
+         0.98
+        ],
+        "cabeza_min_m": 1.39,
+        "mano_min_m": 0.74,
+        "mano_max_m": 1.43,
+        "vel_med": 0.02,
+        "vel_max": 0.27,
+        "recorrido_m": 0.32,
+        "giro_neto": -18,
+        "ruido_mm": 1.3,
+        "salto_max_cm": 3.1,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "charla real entre dos personas, 17 s",
+     "sin_captura": false
+    },
+    {
+     "clip": "Listen",
+     "que": "escucha y asiente",
+     "para": "NPC",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "18_08",
+       "descripcion_original": "conversation - explain with hand gestures (2 subjects - subject A)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2086,
+        "dur_s": 17.4,
+        "cadera_m": [
+         0.96,
+         0.97,
+         0.98
+        ],
+        "cabeza_min_m": 1.39,
+        "mano_min_m": 0.74,
+        "mano_max_m": 1.43,
+        "vel_med": 0.02,
+        "vel_max": 0.27,
+        "recorrido_m": 0.32,
+        "giro_neto": -18,
+        "ruido_mm": 1.3,
+        "salto_max_cm": 3.1,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Point",
+     "que": "señala un lugar",
+     "para": "NPC",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "13_26",
+       "descripcion_original": "direct traffic, wave",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 3028,
+        "dur_s": 25.2,
+        "cadera_m": [
+         0.93,
+         1.01,
+         1.03
+        ],
+        "cabeza_min_m": 1.34,
+        "mano_min_m": 0.76,
+        "mano_max_m": 1.76,
+        "vel_med": 0.23,
+        "vel_max": 0.5,
+        "recorrido_m": 0.28,
+        "giro_neto": 31,
+        "ruido_mm": 2.8,
+        "salto_max_cm": 3.9,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "139_25",
+       "descripcion_original": "Giving Directions",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 663,
+        "dur_s": 5.5,
+        "cadera_m": [
+         0.73,
+         0.79,
+         0.92
+        ],
+        "cabeza_min_m": 1.04,
+        "mano_min_m": 0.55,
+        "mano_max_m": 1.07,
+        "vel_med": 0.18,
+        "vel_max": 0.84,
+        "recorrido_m": 0.82,
+        "giro_neto": -30,
+        "ruido_mm": 2.3,
+        "salto_max_cm": 3.2,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Call_Over",
+     "que": "hace señas para que la sigan o paren",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "13_26",
+       "descripcion_original": "direct traffic, wave",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 3028,
+        "dur_s": 25.2,
+        "cadera_m": [
+         0.93,
+         1.01,
+         1.03
+        ],
+        "cabeza_min_m": 1.34,
+        "mano_min_m": 0.76,
+        "mano_max_m": 1.76,
+        "vel_med": 0.23,
+        "vel_max": 0.5,
+        "recorrido_m": 0.28,
+        "giro_neto": 31,
+        "ruido_mm": 2.8,
+        "salto_max_cm": 3.9,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "141_16",
+       "descripcion_original": "Wave Hello",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 299,
+        "dur_s": 2.5,
+        "cadera_m": [
+         0.84,
+         0.85,
+         0.86
+        ],
+        "cabeza_min_m": 1.24,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.33,
+        "vel_med": 0.2,
+        "vel_max": 0.61,
+        "recorrido_m": 0.02,
+        "giro_neto": -3,
+        "ruido_mm": 3.9,
+        "salto_max_cm": 3.4,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Argue",
+     "que": "discute, enojada",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "18_10",
+       "descripcion_original": "quarrel - angry hand gestures (2 subjects - subject A)",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1805,
+        "dur_s": 15.0,
+        "cadera_m": [
+         0.91,
+         0.97,
+         0.99
+        ],
+        "cabeza_min_m": 1.34,
+        "mano_min_m": 0.74,
+        "mano_max_m": 1.57,
+        "vel_med": 0.34,
+        "vel_max": 0.77,
+        "recorrido_m": 1.91,
+        "giro_neto": 112,
+        "ruido_mm": 2.4,
+        "salto_max_cm": 4.0,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "19_10",
+       "descripcion_original": "quarrel - angry hand gestures (2 subjects - subject B)",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1805,
+        "dur_s": 15.0,
+        "cadera_m": [
+         0.95,
+         1.01,
+         1.04
+        ],
+        "cabeza_min_m": 1.39,
+        "mano_min_m": 0.81,
+        "mano_max_m": 1.65,
+        "vel_med": 0.35,
+        "vel_max": 0.86,
+        "recorrido_m": 1.54,
+        "giro_neto": -47,
+        "ruido_mm": 2.7,
+        "salto_max_cm": 4.5,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Talk_Scared",
+     "que": "cuenta algo alterada",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Scared_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_74",
+       "descripcion_original": "upset",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 925,
+        "dur_s": 7.7,
+        "cadera_m": [
+         0.92,
+         0.97,
+         0.98
+        ],
+        "cabeza_min_m": 1.21,
+        "mano_min_m": 0.77,
+        "mano_max_m": 1.42,
+        "vel_med": 0.08,
+        "vel_max": 0.33,
+        "recorrido_m": 0.03,
+        "giro_neto": -1,
+        "ruido_mm": 6.9,
+        "salto_max_cm": 8.6,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "80_48",
+       "descripcion_original": "arguing",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1150,
+        "dur_s": 9.6,
+        "cadera_m": [
+         0.94,
+         0.95,
+         0.96
+        ],
+        "cabeza_min_m": 1.31,
+        "mano_min_m": 0.72,
+        "mano_max_m": 1.39,
+        "vel_med": 0.04,
+        "vel_max": 0.26,
+        "recorrido_m": 0.03,
+        "giro_neto": 0,
+        "ruido_mm": 7.8,
+        "salto_max_cm": 6.2,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "las dos con ruido en las manos",
+     "sin_captura": false
+    },
+    {
+     "clip": "Shrug",
+     "que": "se encoge de hombros",
+     "para": "NPC",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "141_21",
+       "descripcion_original": "Shrug",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 272,
+        "dur_s": 2.3,
+        "cadera_m": [
+         0.81,
+         0.82,
+         0.84
+        ],
+        "cabeza_min_m": 1.22,
+        "mano_min_m": 0.7,
+        "mano_max_m": 0.93,
+        "vel_med": 0.04,
+        "vel_max": 0.06,
+        "recorrido_m": 0.03,
+        "giro_neto": 5,
+        "ruido_mm": 2.6,
+        "salto_max_cm": 5.9,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "111_25",
+       "descripcion_original": "Shrug",
+       "revision": "sin ver ni medir"
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Wait_Idle",
+     "que": "espera, impaciente",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "40_10",
+       "descripcion_original": "wait for bus",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 6214,
+        "dur_s": 51.8,
+        "cadera_m": [
+         0.99,
+         1.01,
+         1.02
+        ],
+        "cabeza_min_m": 1.32,
+        "mano_min_m": 0.74,
+        "mano_max_m": 1.47,
+        "vel_med": 0.23,
+        "vel_max": 0.58,
+        "recorrido_m": 0.46,
+        "giro_neto": -40,
+        "ruido_mm": 0.7,
+        "salto_max_cm": 2.2,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "40_11",
+       "descripcion_original": "wait for bus",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 6020,
+        "dur_s": 50.2,
+        "cadera_m": [
+         0.99,
+         1.0,
+         1.03
+        ],
+        "cabeza_min_m": 1.32,
+        "mano_min_m": 0.74,
+        "mano_max_m": 1.41,
+        "vel_med": 0.24,
+        "vel_max": 0.55,
+        "recorrido_m": 0.41,
+        "giro_neto": -11,
+        "ruido_mm": 0.7,
+        "salto_max_cm": 3.6,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "casi un minuto cada una: salen varias variantes",
+     "sin_captura": false
+    },
+    {
+     "clip": "Sit_Down",
+     "que": "se sienta y se levanta (y Stand_Up)",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle ↔ Sit_Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "143_18",
+       "descripcion_original": "Sit Down And Get Up",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 752,
+        "dur_s": 6.3,
+        "cadera_m": [
+         0.47,
+         0.67,
+         0.84
+        ],
+        "cabeza_min_m": 0.72,
+        "mano_min_m": 0.24,
+        "mano_max_m": 0.74,
+        "vel_med": 0.2,
+        "vel_max": 0.7,
+        "recorrido_m": 0.1,
+        "giro_neto": -34,
+        "ruido_mm": 1.6,
+        "salto_max_cm": 2.0,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "13_04",
+       "descripcion_original": "sit on stepstool, chin in hand",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 4759,
+        "dur_s": 39.7,
+        "cadera_m": [
+         0.51,
+         0.54,
+         1.05
+        ],
+        "cabeza_min_m": 0.78,
+        "mano_min_m": 0.33,
+        "mano_max_m": 0.95,
+        "vel_med": 0.08,
+        "vel_max": 0.68,
+        "recorrido_m": 0.22,
+        "giro_neto": -97,
+        "ruido_mm": 0.7,
+        "salto_max_cm": 1.9,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Sit_Idle",
+     "que": "sentada en una silla",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Sit_Down",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "13_04",
+       "descripcion_original": "sit on stepstool, chin in hand",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 4759,
+        "dur_s": 39.7,
+        "cadera_m": [
+         0.51,
+         0.54,
+         1.05
+        ],
+        "cabeza_min_m": 0.78,
+        "mano_min_m": 0.33,
+        "mano_max_m": 0.95,
+        "vel_med": 0.08,
+        "vel_max": 0.68,
+        "recorrido_m": 0.22,
+        "giro_neto": -97,
+        "ruido_mm": 0.7,
+        "salto_max_cm": 1.9,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "13_05",
+       "descripcion_original": "sit on stepstool, hands against chin, fidget, stand up",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 4403,
+        "dur_s": 36.7,
+        "cadera_m": [
+         0.52,
+         0.55,
+         1.06
+        ],
+        "cabeza_min_m": 0.86,
+        "mano_min_m": 0.36,
+        "mano_max_m": 0.93,
+        "vel_med": 0.05,
+        "vel_max": 0.67,
+        "recorrido_m": 0.7,
+        "giro_neto": 11,
+        "ruido_mm": 0.8,
+        "salto_max_cm": 2.3,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Sit_Despair",
+     "que": "sentada, cara entre las manos",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Sit_Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "22_03",
+       "descripcion_original": "A sits, holds face in hands; B kneels, comforts A (2 subjects - subject A)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 812,
+        "dur_s": 6.8,
+        "cadera_m": [
+         0.69,
+         0.71,
+         0.75
+        ],
+        "cabeza_min_m": 1.06,
+        "mano_min_m": 0.61,
+        "mano_max_m": 1.22,
+        "vel_med": 0.01,
+        "vel_max": 0.14,
+        "recorrido_m": 0.07,
+        "giro_neto": -9,
+        "ruido_mm": 1.6,
+        "salto_max_cm": 3.4,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Sit_Ground",
+     "que": "sentada en el piso",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "82_05",
+       "descripcion_original": "sitting on ground relaxing",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 2247,
+        "dur_s": 18.7,
+        "cadera_m": [
+         0.12,
+         0.13,
+         0.14
+        ],
+        "cabeza_min_m": 0.48,
+        "mano_min_m": -0.08,
+        "mano_max_m": 0.43,
+        "vel_med": 0.0,
+        "vel_max": 0.06,
+        "recorrido_m": 0.07,
+        "giro_neto": -1,
+        "ruido_mm": 0.6,
+        "salto_max_cm": 1.6,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Sleep",
+     "que": "acostada, duerme",
+     "para": "NPC",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "113_08",
+       "descripcion_original": "Lay down and get up",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1845,
+        "dur_s": 15.4,
+        "cadera_m": [
+         0.07,
+         0.09,
+         0.92
+        ],
+        "cabeza_min_m": 0.11,
+        "mano_min_m": -0.09,
+        "mano_max_m": 0.77,
+        "vel_med": 0.07,
+        "vel_max": 0.49,
+        "recorrido_m": 0.2,
+        "giro_neto": 7,
+        "ruido_mm": 1.1,
+        "salto_max_cm": 3.4,
+        "salto_en": "Lsh",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Work_Wrench",
+     "que": "ajusta algo con una llave",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "62_01",
+       "descripcion_original": "bolt loosening, wrench",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 1082,
+        "dur_s": 9.0,
+        "cadera_m": [
+         0.95,
+         0.96,
+         0.97
+        ],
+        "cabeza_min_m": 1.32,
+        "mano_min_m": 0.77,
+        "mano_max_m": 0.96,
+        "vel_med": 0.06,
+        "vel_max": 0.73,
+        "recorrido_m": 0.07,
+        "giro_neto": -1,
+        "ruido_mm": 1.3,
+        "salto_max_cm": 3.3,
+        "salto_en": "Rsh",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "62_02",
+       "descripcion_original": "bolt tightening, wrench",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1040,
+        "dur_s": 8.7,
+        "cadera_m": [
+         0.94,
+         0.96,
+         0.97
+        ],
+        "cabeza_min_m": 1.35,
+        "mano_min_m": 0.76,
+        "mano_max_m": 0.98,
+        "vel_med": 0.05,
+        "vel_max": 0.73,
+        "recorrido_m": 0.19,
+        "giro_neto": 12,
+        "ruido_mm": 1.5,
+        "salto_max_cm": 4.0,
+        "salto_en": "head",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Work_Hammer",
+     "que": "martilla",
+     "para": "NPC",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "62_07",
+       "descripcion_original": "hammering a nail",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 1114,
+        "dur_s": 9.3,
+        "cadera_m": [
+         0.94,
+         0.96,
+         0.98
+        ],
+        "cabeza_min_m": 1.33,
+        "mano_min_m": 0.77,
+        "mano_max_m": 0.92,
+        "vel_med": 0.03,
+        "vel_max": 0.96,
+        "recorrido_m": 0.22,
+        "giro_neto": 0,
+        "ruido_mm": 1.4,
+        "salto_max_cm": 3.1,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "62_10",
+       "descripcion_original": "hammering sequence",
+       "revision": "sin ver ni medir"
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Work_Rope",
+     "que": "enrolla una soga",
+     "para": "NPC",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "62_21",
+       "descripcion_original": "coiling a rope",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 3449,
+        "dur_s": 28.7,
+        "cadera_m": [
+         0.95,
+         0.96,
+         0.98
+        ],
+        "cabeza_min_m": 1.37,
+        "mano_min_m": 0.75,
+        "mano_max_m": 1.54,
+        "vel_med": 0.05,
+        "vel_max": 0.38,
+        "recorrido_m": 0.39,
+        "giro_neto": -4,
+        "ruido_mm": 1.9,
+        "salto_max_cm": 4.5,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "pega con su arnés de altura",
+     "sin_captura": false
+    },
+    {
+     "clip": "Work_Kneeling",
+     "que": "repara algo de rodillas",
+     "para": "NPC",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Fixing_Kneeling",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Cry",
+     "que": "llora",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "79_72",
+       "descripcion_original": "crying",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 953,
+        "dur_s": 7.9,
+        "cadera_m": [
+         0.96,
+         0.98,
+         0.98
+        ],
+        "cabeza_min_m": 1.18,
+        "mano_min_m": 0.82,
+        "mano_max_m": 1.22,
+        "vel_med": 0.05,
+        "vel_max": 0.25,
+        "recorrido_m": 0.01,
+        "giro_neto": 2,
+        "ruido_mm": 1.5,
+        "salto_max_cm": 5.0,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "80_45",
+       "descripcion_original": "crying",
+       "revision": "sin ver ni medir"
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    }
+   ]
+  },
+  {
+   "grupo": "NPC: peligro y escolta",
+   "intro": "",
+   "filas": [
+    {
+     "clip": "Cower_Enter",
+     "que": "se encoge contra el piso (y Cower_Exit)",
+     "para": "NPC",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Scared_Idle → Cower_Idle",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "76_04",
+       "descripcion_original": "defensive guard pose",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 417,
+        "dur_s": 3.5,
+        "cadera_m": [
+         0.6,
+         0.82,
+         0.89
+        ],
+        "cabeza_min_m": 0.8,
+        "mano_min_m": 0.63,
+        "mano_max_m": 1.0,
+        "vel_med": 0.16,
+        "vel_max": 0.4,
+        "recorrido_m": 0.38,
+        "giro_neto": -9,
+        "ruido_mm": 0.9,
+        "salto_max_cm": 1.1,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "77_09",
+       "descripcion_original": "duck to avoid flying object",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 988,
+        "dur_s": 8.2,
+        "cadera_m": [
+         0.41,
+         0.76,
+         0.91
+        ],
+        "cabeza_min_m": 0.59,
+        "mano_min_m": 0.43,
+        "mano_max_m": 0.74,
+        "vel_med": 0.15,
+        "vel_max": 0.72,
+        "recorrido_m": 0.2,
+        "giro_neto": -15,
+        "ruido_mm": 1.9,
+        "salto_max_cm": 3.5,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "76_04 pasa de cubrirse a quedar en cuclillas",
+     "sin_captura": false
+    },
+    {
+     "clip": "Cower_Idle",
+     "que": "acurrucada, temblando",
+     "para": "NPC",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Cower_Enter",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "76_04",
+       "descripcion_original": "defensive guard pose",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 417,
+        "dur_s": 3.5,
+        "cadera_m": [
+         0.6,
+         0.82,
+         0.89
+        ],
+        "cabeza_min_m": 0.8,
+        "mano_min_m": 0.63,
+        "mano_max_m": 1.0,
+        "vel_med": 0.16,
+        "vel_max": 0.4,
+        "recorrido_m": 0.38,
+        "giro_neto": -9,
+        "ruido_mm": 0.9,
+        "salto_max_cm": 1.1,
+        "salto_en": "Rft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "el final de la toma; el temblor va en capa",
+     "sin_captura": false
+    },
+    {
+     "clip": "Follow_Led",
+     "que": "camina llevada del brazo",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": true,
+     "une": "Walk",
+     "necesita": "otro personaje",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "19_07",
+       "descripcion_original": "navigate busy sidewalk; A leads the way, takes B by the arm (2 subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 291,
+        "dur_s": 2.4,
+        "cadera_m": [
+         0.93,
+         0.97,
+         1.0
+        ],
+        "cabeza_min_m": 1.36,
+        "mano_min_m": 0.72,
+        "mano_max_m": 0.85,
+        "vel_med": 1.03,
+        "vel_max": 1.35,
+        "recorrido_m": 1.81,
+        "giro_neto": 50,
+        "ruido_mm": 3.3,
+        "salto_max_cm": 4.4,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "18_07",
+       "descripcion_original": "navigate busy sidewalk; A leads the way, takes B by the arm (2 subjects - subject A)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 291,
+        "dur_s": 2.4,
+        "cadera_m": [
+         0.88,
+         0.93,
+         0.94
+        ],
+        "cabeza_min_m": 1.31,
+        "mano_min_m": 0.74,
+        "mano_max_m": 1.01,
+        "vel_med": 0.92,
+        "vel_max": 1.36,
+        "recorrido_m": 1.83,
+        "giro_neto": 12,
+        "ruido_mm": 3.6,
+        "salto_max_cm": 4.6,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "dos personas, 2,4 s",
+     "sin_captura": false
+    },
+    {
+     "clip": "Shelter",
+     "que": "se refugia detrás de alguien",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Scared_Idle",
+     "necesita": "otro personaje",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "22_11",
+       "descripcion_original": "B shelters A, a younger child, from harm (2 subjects - subject A)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 541,
+        "dur_s": 4.5,
+        "cadera_m": [
+         0.82,
+         0.9,
+         0.99
+        ],
+        "cabeza_min_m": 1.16,
+        "mano_min_m": 0.59,
+        "mano_max_m": 0.86,
+        "vel_med": 0.42,
+        "vel_max": 0.87,
+        "recorrido_m": 1.16,
+        "giro_neto": -8,
+        "ruido_mm": 2.4,
+        "salto_max_cm": 3.8,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "23_11",
+       "descripcion_original": "B shelters A, a younger child, from harm (2 subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 541,
+        "dur_s": 4.5,
+        "cadera_m": [
+         0.82,
+         0.97,
+         1.02
+        ],
+        "cabeza_min_m": 1.15,
+        "mano_min_m": 0.84,
+        "mano_max_m": 1.15,
+        "vel_med": 0.29,
+        "vel_max": 0.88,
+        "recorrido_m": 1.11,
+        "giro_neto": 48,
+        "ruido_mm": 2.4,
+        "salto_max_cm": 3.5,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Help_Up",
+     "que": "la ayudan a levantarse, o ayuda ella",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Down o Sit → Idle",
+     "necesita": "otro personaje",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "23_01",
+       "descripcion_original": "B sits; A pulls up B (subjects - subject B)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 782,
+        "dur_s": 6.5,
+        "cadera_m": [
+         0.69,
+         0.73,
+         1.02
+        ],
+        "cabeza_min_m": 1.11,
+        "mano_min_m": 0.62,
+        "mano_max_m": 1.09,
+        "vel_med": 0.17,
+        "vel_max": 0.8,
+        "recorrido_m": 1.39,
+        "giro_neto": -29,
+        "ruido_mm": 1.4,
+        "salto_max_cm": 2.2,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "22_01",
+       "descripcion_original": "B sits; A pulls up B (2 subjects - subject A)",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 782,
+        "dur_s": 6.5,
+        "cadera_m": [
+         0.96,
+         0.98,
+         1.03
+        ],
+        "cabeza_min_m": 1.36,
+        "mano_min_m": 0.76,
+        "mano_max_m": 1.09,
+        "vel_med": 0.51,
+        "vel_max": 0.98,
+        "recorrido_m": 3.03,
+        "giro_neto": -312,
+        "ruido_mm": 1.8,
+        "salto_max_cm": 4.0,
+        "salto_en": "Lft",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "desde una silla, no desde el piso",
+     "sin_captura": false
+    },
+    {
+     "clip": "Give_Item",
+     "que": "entrega o recibe un objeto",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "objeto",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "22_13",
+       "descripcion_original": "A passes soda to B; both drink (2 subjects - subject A)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 919,
+        "dur_s": 7.7,
+        "cadera_m": [
+         0.98,
+         0.98,
+         0.99
+        ],
+        "cabeza_min_m": 1.39,
+        "mano_min_m": 0.8,
+        "mano_max_m": 1.41,
+        "vel_med": 0.02,
+        "vel_max": 0.05,
+        "recorrido_m": 0.01,
+        "giro_neto": 5,
+        "ruido_mm": 0.8,
+        "salto_max_cm": 1.7,
+        "salto_en": "Lfa",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "23_13",
+       "descripcion_original": "A passes soda to B; both drink (2 subjects - subject B)",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 919,
+        "dur_s": 7.7,
+        "cadera_m": [
+         1.02,
+         1.03,
+         1.03
+        ],
+        "cabeza_min_m": 1.44,
+        "mano_min_m": 0.8,
+        "mano_max_m": 1.44,
+        "vel_med": 0.02,
+        "vel_max": 0.15,
+        "recorrido_m": 0.06,
+        "giro_neto": -12,
+        "ruido_mm": 1.6,
+        "salto_max_cm": 3.8,
+        "salto_en": "Rfa",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Comfort",
+     "que": "le apoya la mano a alguien",
+     "para": "NPC",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "Idle → Idle",
+     "necesita": "otro personaje",
+     "fuentes": [
+      {
+       "biblioteca": "CMU",
+       "toma": "22_04",
+       "descripcion_original": "B comforts A, puts one hand on A's shoulder (2 subjects - subject A)",
+       "revision": "vista",
+       "medida": {
+        "cuadros": 520,
+        "dur_s": 4.3,
+        "cadera_m": [
+         0.98,
+         0.99,
+         1.0
+        ],
+        "cabeza_min_m": 1.36,
+        "mano_min_m": 0.79,
+        "mano_max_m": 0.91,
+        "vel_med": 0.19,
+        "vel_max": 0.37,
+        "recorrido_m": 0.25,
+        "giro_neto": -45,
+        "ruido_mm": 1.8,
+        "salto_max_cm": 4.2,
+        "salto_en": "Lhand",
+        "desde_tpose": false
+       }
+      },
+      {
+       "biblioteca": "CMU",
+       "toma": "23_04",
+       "descripcion_original": "B comforts A, puts one hand on A's shoulder (2 subjects - subject B)",
+       "revision": "medida, sin ver",
+       "medida": {
+        "cuadros": 520,
+        "dur_s": 4.3,
+        "cadera_m": [
+         1.0,
+         1.02,
+         1.03
+        ],
+        "cabeza_min_m": 1.37,
+        "mano_min_m": 0.77,
+        "mano_max_m": 1.38,
+        "vel_med": 0.33,
+        "vel_max": 0.76,
+        "recorrido_m": 0.64,
+        "giro_neto": 63,
+        "ruido_mm": 1.7,
+        "salto_max_cm": 3.4,
+        "salto_en": "Rhand",
+        "desde_tpose": false
+       }
+      }
+     ],
+     "nota": "",
+     "sin_captura": false
+    },
+    {
+     "clip": "Beg",
+     "que": "pide ayuda o que no la dejen",
+     "para": "NPC",
+     "prioridad": 3,
+     "bucle": true,
+     "recorrido": false,
+     "une": "Scared_Idle",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    }
+   ]
+  },
+  {
+   "grupo": "Cara",
+   "intro": "El modelo hoy no trae huesos ni formas en la cara. Todo este grupo espera a que eso exista.",
+   "filas": [
+    {
+     "clip": "Blink",
+     "que": "parpadeo",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "capa, al azar",
+     "sin_captura": true
+    },
+    {
+     "clip": "Eyes_Look",
+     "que": "los ojos siguen un punto",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "lo mueve el juego",
+     "sin_captura": true
+    },
+    {
+     "clip": "Face_Fear",
+     "que": "miedo",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Face_Pain",
+     "que": "dolor y esfuerzo",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Face_Alert",
+     "que": "atenta, tensa",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Face_Anger",
+     "que": "enojo",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Face_Sad",
+     "que": "tristeza y llanto",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Face_Relief",
+     "que": "alivio",
+     "para": "ambos",
+     "prioridad": 3,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Face_Dead",
+     "que": "cara sin vida",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Mouth_Breath",
+     "que": "boca entreabierta al respirar",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Visemes",
+     "que": "formas de la boca para hablar (unas 12)",
+     "para": "NPC",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "cara",
+     "fuentes": [],
+     "nota": "solo si habla con voz",
+     "sin_captura": true
+    }
+   ]
+  },
+  {
+   "grupo": "Capas que se suman a todo",
+   "intro": "Van encima de cualquier movimiento, así no hay que multiplicar los clips.",
+   "filas": [
+    {
+     "clip": "Breath_Calm",
+     "que": "respiración tranquila",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "ninguna de las fuentes captura la respiración",
+     "sin_captura": true
+    },
+    {
+     "clip": "Breath_Heavy",
+     "que": "respiración agitada",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": true,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Look_Yaw_Pitch",
+     "que": "cabeza y torso miran a un punto",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "poses de mezcla: izquierda, derecha, arriba, abajo",
+     "sin_captura": true
+    },
+    {
+     "clip": "Pistol_Aim_Offset",
+     "que": "apunta arriba, abajo y a los lados",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Pistol_Aim_Up",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      },
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Pistol_Aim_Down",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "a partir de la pose que ya tiene",
+     "sin_captura": true
+    },
+    {
+     "clip": "Shotgun_Aim_Offset",
+     "que": "lo mismo con la escopeta",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "a partir de la pose que ya tiene",
+     "sin_captura": true
+    },
+    {
+     "clip": "Hit_Add",
+     "que": "sacudón corto al recibir un golpe",
+     "para": "ambos",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [
+      {
+       "biblioteca": "Universal Animation Library",
+       "toma": "Hit_Chest",
+       "revision": "está en la biblioteca, sin ver; hecha a mano, no es captura"
+      }
+     ],
+     "nota": "sirve caminando, corriendo y apuntando",
+     "sin_captura": true
+    },
+    {
+     "clip": "Tremble",
+     "que": "temblor de miedo o frío",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": true,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Lean_Turn",
+     "que": "se inclina al doblar",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "poses de mezcla para caminar y correr en curva",
+     "sin_captura": true
+    },
+    {
+     "clip": "Head_Yes_No",
+     "que": "asiente y niega",
+     "para": "NPC",
+     "prioridad": 1,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "",
+     "sin_captura": true
+    },
+    {
+     "clip": "Hand_Poses",
+     "que": "manos: relajada, puño, agarrar, señalar",
+     "para": "ambos",
+     "prioridad": 2,
+     "bucle": false,
+     "recorrido": false,
+     "une": "capa",
+     "necesita": "",
+     "fuentes": [],
+     "nota": "hay tres viejas: Hands_Relaxed, Hands_Grip y Hands_Fist",
+     "sin_captura": true
+    }
+   ]
+  }
+ ]
+}

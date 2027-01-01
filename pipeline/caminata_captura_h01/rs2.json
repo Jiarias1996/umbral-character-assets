@@ -1,0 +1,199 @@
+{
+ "src": "/home/claude/mocap/cmu/143_02.bvh",
+ "f0": 8,
+ "L": 196,
+ "open": 1,
+ "open_heading": [
+  0,
+  80
+ ],
+ "ref": [
+  150,
+  190
+ ],
+ "hz": 10,
+ "gait_mix": [
+  1.3,
+  2.3
+ ],
+ "aux": {
+  "src": "/home/claude/mocap/100style/Neutral_FR.bvh",
+  "a": 463,
+  "b": 572
+ },
+ "aux_env": 1,
+ "floor_fix": 5,
+ "floor_v": 0.6,
+ "flat_thr": 0.3,
+ "trunk": {
+  "hips": 0,
+  "tho": 3,
+  "neck": 6,
+  "head": 2
+ },
+ "arm": {
+  "cla_dep": 9,
+  "cla_pro": 0,
+  "abdL": 0,
+  "abdR": 0,
+  "flexL": 0,
+  "flexR": 0,
+  "pron": 11,
+  "wflex": 5,
+  "wdev": 0,
+  "clear": "/home/claude/work/RS/src/rs2_arm.npz"
+ },
+ "leg": {
+  "width": 0.14,
+  "hscale": 0.86,
+  "pitch_up": 0.7,
+  "pitch_dn": 1.0,
+  "vthr": 0.45,
+  "vthr_run": 1.6,
+  "min_stance": 0.15,
+  "heel_lift": 4,
+  "knee_bias": -8,
+  "reach": 0.997,
+  "toe_land": 1,
+  "swing_free": 1,
+  "to_free": 6,
+  "min_clear": 0.016,
+  "ease_sig": 3,
+  "ease_it": 1,
+  "ease_in": 3,
+  "ease_out": 3,
+  "knee_smooth_it": 0,
+  "flat_ease": [
+   3,
+   7,
+   5,
+   11
+  ],
+  "toe_max": 38,
+  "edges": 1,
+  "soft_sig": 4,
+  "soft_lo": 0.955,
+  "wreach": 60,
+  "dz_max": 0.2,
+  "vel_span": 22,
+  "toe_h": 0.03
+ },
+ "hand": {
+  "L": {
+   "Thumb": [
+    7,
+    12,
+    16
+   ],
+   "Index": [
+    18,
+    25,
+    12
+   ],
+   "Middle": [
+    22,
+    30,
+    16
+   ],
+   "Ring": [
+    26,
+    33,
+    18
+   ],
+   "Little": [
+    28,
+    35,
+    19
+   ]
+  },
+  "R": {
+   "Thumb": [
+    5,
+    14,
+    18
+   ],
+   "Index": [
+    20,
+    28,
+    14
+   ],
+   "Middle": [
+    26,
+    33,
+    18
+   ],
+   "Ring": [
+    29,
+    35,
+    19
+   ],
+   "Little": [
+    32,
+    37,
+    21
+   ]
+  },
+  "spread": {
+   "Index": 0,
+   "Middle": 0,
+   "Ring": 0,
+   "Little": 0
+  }
+ },
+ "hand_run": {
+  "L": {
+   "Thumb": [
+    12,
+    20,
+    22
+   ],
+   "Index": [
+    36,
+    46,
+    24
+   ],
+   "Middle": [
+    42,
+    50,
+    26
+   ],
+   "Ring": [
+    45,
+    52,
+    28
+   ],
+   "Little": [
+    47,
+    54,
+    30
+   ]
+  },
+  "R": {
+   "Thumb": [
+    10,
+    22,
+    24
+   ],
+   "Index": [
+    40,
+    48,
+    26
+   ],
+   "Middle": [
+    45,
+    52,
+    28
+   ],
+   "Ring": [
+    48,
+    55,
+    30
+   ],
+   "Little": [
+    50,
+    56,
+    30
+   ]
+  }
+ }
+}

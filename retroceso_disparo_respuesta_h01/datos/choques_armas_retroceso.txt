@@ -1,0 +1,32 @@
+BK/arm/Pistol_Aim_Stealth_Fire.npz  
+BK/arm/Pistol_Aim_Walk_Back_Reload.npz  
+BK/arm/Pistol_Aim_Stealth_Reload.npz  
+BK/arm/Pistol_Aim_Strafe_Left_Fire.npz  
+BK/arm/Pistol_Aim_Walk_Back_Start.npz  
+BK/arm/Pistol_Aim_Strafe_Left_Reload.npz mano L-cuerpo 7@64 
+BK/arm/Pistol_Aim_Walk_Back_Stop.npz  
+BK/arm/Pistol_Aim_Strafe_Right_Fire.npz  
+BK/arm/Pistol_Aim_Walk_Fire.npz  
+BK/arm/Pistol_Aim_Strafe_Right_Reload.npz  
+BK/arm/Pistol_Aim_Walk_Reload.npz  
+BK/arm/Pistol_Aim_Walk_Back.npz  
+BK/arm/Pistol_Low_Walk_Back.npz  
+BK/arm/Pistol_Aim_Walk_Back_Fire.npz  
+BK/arm/Pistol_Low_Walk_Back_Start.npz  
+BK/arm/Shotgun_Aim_Stealth_Fire_Pump.npz  | culata a 48..57 mm
+BK/arm/Pistol_Low_Walk_Back_Stop.npz  
+BK/arm/Shotgun_Aim_Stealth_Load.npz  | culata a 53..58 mm
+BK/arm/Shotgun_Aim_Strafe_Left_Fire_Pump.npz arma-cabeza 8@32 | culata a 58..66 mm
+BK/arm/Shotgun_Aim_Walk_Back_Load.npz arma-cabeza 13@177 mano L-cuerpo 4@88 | culata a 56..65 mm
+BK/arm/Shotgun_Aim_Strafe_Left_Load.npz arma-cabeza 7@226 | culata a 57..65 mm
+BK/arm/Shotgun_Aim_Walk_Back_Start.npz arma-cabeza 11@205 | culata a 64..66 mm
+BK/arm/Shotgun_Aim_Strafe_Right_Fire_Pump.npz arma-cabeza 11@104 | culata a 58..66 mm
+BK/arm/Shotgun_Aim_Walk_Back_Stop.npz arma-cabeza 14@11 | culata a 65..66 mm
+BK/arm/Shotgun_Aim_Strafe_Right_Load.npz arma-cabeza 11@194 | culata a 56..65 mm
+BK/arm/Shotgun_Aim_Walk_Fire_Pump.npz arma-cabeza 7@173 | culata a 61..66 mm
+BK/arm/Shotgun_Aim_Walk_Back.npz arma-cabeza 13@66 | culata a 64..66 mm
+BK/arm/Shotgun_Aim_Walk_Load.npz arma-cabeza 11@190 antebrazo L-cuerpo 6@121 | culata a 56..65 mm
+BK/arm/Shotgun_Aim_Walk_Back_Fire_Pump.npz arma-cabeza 15@44 | culata a 60..66 mm
+BK/arm/Shotgun_Low_Walk_Back.npz  | culata a 89..92 mm
+BK/arm/Shotgun_Low_Walk_Back_Start.npz  | culata a 88..92 mm
+BK/arm/Shotgun_Low_Walk_Back_Stop.npz  | culata a 86..92 mm

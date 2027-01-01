@@ -1,0 +1,4 @@
+cd /home/claude/work; P="/home/claude/bpyenv/bin/python -I"; mkdir -p NV nvdat
+one(){ $P ../scripts/deliver4.py FC/base_2k_cara.blend $PWD/NV/$1 "${@:4}" > /tmp/d_$1.txt 2>&1; grep -E "^ERROR [PSRWIT]|EXPORTED|Traceback|Error:" /tmp/d_$1.txt; $P ../scripts/glball.py NV/$1.glb $2 $3 nvdat/glb_$1.json; (cd /home/claude/nv; node -e "
+const v=require('gltf-validator'),fs=require('fs');v.validateBytes(new Uint8Array(fs.readFileSync('/home/claude/work/NV/$1.glb')),{maxIssues:20}).then(r=>{fs.writeFileSync('/home/claude/work/nvdat/gltf_validator_$1.json',JSON.stringify(r,null,1));console.log('validador $1',r.issues.numErrors,'errores',r.issues.numWarnings,'avisos',[...new Set(r.issues.messages.map(m=>m.code))].join())})"); }
+one humano_01_locomocion_captura N/cmp - N/cmp:. & one humano_01_pistola N/arm Pistol_Low_,Pistol_Aim_ N/arm:Pistol N/capas:Add_Pistol & one humano_01_escopeta N/arm Shotgun_Low_,Shotgun_Aim_ N/arm:Shotgun N/capas:Add_Shotgun & wait

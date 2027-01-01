@@ -1,0 +1,145 @@
+{
+ "Walk_Start": {
+  "duracion": 2.67,
+  "visible": 0.14,
+  "efecto": 0.83,
+  "que": "caminando (>0,75 m/s)",
+  "desde": "Idle",
+  "cuadro": 0,
+  "espera_max": 6.37,
+  "total_visible": 6.51,
+  "total_efecto": 7.2
+ },
+ "Walk_Stop": {
+  "duracion": 3.32,
+  "visible": 0.93,
+  "efecto": 2.12,
+  "que": "casi quieta (<0,35 m/s)",
+  "desde": "Walk",
+  "cuadro": 0,
+  "espera_max": 2.17,
+  "total_visible": 3.1,
+  "total_efecto": 4.29
+ },
+ "Walk_To_Run": {
+  "duracion": 1.18,
+  "visible": 0.06,
+  "efecto": 0.15,
+  "que": "corriendo (>2 m/s)",
+  "desde": "Walk",
+  "cuadro": 0,
+  "espera_max": 2.17,
+  "total_visible": 2.23,
+  "total_efecto": 2.32
+ },
+ "Walk_Turn_Left_90": {
+  "duracion": 2.34,
+  "visible": 0.23,
+  "efecto": 0.85,
+  "que": "media vuelta del giro",
+  "desde": "Walk",
+  "cuadro": 0,
+  "espera_max": 2.17,
+  "total_visible": 2.4,
+  "total_efecto": 3.02
+ },
+ "Walk_Turn_Right_90": {
+  "duracion": 2.2,
+  "visible": 0.29,
+  "efecto": 0.8,
+  "que": "media vuelta del giro",
+  "desde": "Walk",
+  "cuadro": 0,
+  "espera_max": 2.17,
+  "total_visible": 2.46,
+  "total_efecto": 2.97
+ },
+ "Walk_Turn_Left_180": {
+  "duracion": 3.12,
+  "visible": 0.26,
+  "efecto": 0.93,
+  "que": "media vuelta del giro",
+  "desde": "Walk",
+  "cuadro": 0,
+  "espera_max": 2.17,
+  "total_visible": 2.43,
+  "total_efecto": 3.1
+ },
+ "Walk_Turn_Right_180": {
+  "duracion": 3.33,
+  "visible": 0.28,
+  "efecto": 0.7,
+  "que": "media vuelta del giro",
+  "desde": "Walk",
+  "cuadro": 0,
+  "espera_max": 2.17,
+  "total_visible": 2.46,
+  "total_efecto": 2.88
+ },
+ "Run_Stop": {
+  "duracion": 2.11,
+  "visible": 0.24,
+  "efecto": 1.57,
+  "que": "casi quieta (<0,35 m/s)",
+  "desde": "Run",
+  "cuadro": 0,
+  "espera_max": 0.75,
+  "total_visible": 0.99,
+  "total_efecto": 2.32
+ },
+ "Run_To_Walk": {
+  "duracion": 2.13,
+  "visible": 0.24,
+  "efecto": 0.65,
+  "que": "paso de caminata (<1,6 m/s)",
+  "desde": "Run",
+  "cuadro": 0,
+  "espera_max": 0.75,
+  "total_visible": 0.99,
+  "total_efecto": 1.4
+ },
+ "Turn_Left_90": {
+  "duracion": 1.65,
+  "visible": 0.06,
+  "efecto": 0.55,
+  "que": "media vuelta del giro",
+  "desde": "Idle",
+  "cuadro": 0,
+  "espera_max": 6.37,
+  "total_visible": 6.43,
+  "total_efecto": 6.92
+ },
+ "Turn_Right_90": {
+  "duracion": 1.78,
+  "visible": 0.06,
+  "efecto": 0.72,
+  "que": "media vuelta del giro",
+  "desde": "Idle",
+  "cuadro": 0,
+  "espera_max": 6.37,
+  "total_visible": 6.43,
+  "total_efecto": 7.09
+ },
+ "Turn_Left_180": {
+  "duracion": 1.62,
+  "visible": 0.17,
+  "efecto": 0.73,
+  "que": "media vuelta del giro",
+  "desde": "Idle",
+  "cuadro": 0,
+  "espera_max": 6.37,
+  "total_visible": 6.54,
+  "total_efecto": 7.1
+ },
+ "Turn_Right_180": {
+  "duracion": 1.63,
+  "visible": 0.07,
+  "efecto": 0.82,
+  "que": "media vuelta del giro",
+  "desde": "Idle",
+  "cuadro": 0,
+  "espera_max": 6.37,
+  "total_visible": 6.44,
+  "total_efecto": 7.19
+ }
+}
