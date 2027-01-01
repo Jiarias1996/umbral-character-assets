@@ -83,7 +83,7 @@ Lámina en `img/fases.png`: arriba la captura, en el medio el esqueleto, abajo e
 
 ## 7. Archivos
 
-- `videos/`: comparación A, B y C.
+- `videos/humano01_caminata_ABC.mp4` (31 s): frente, perfil y espalda a velocidad normal y a un cuarto, más pies y torso a la mitad. En A, el cuerpo liso es solo una forma de ver el esqueleto capturado: está al 97 % de su tamaño y con los extremos del ciclo unidos (2,5° de promedio) para que se repita. Cada columna tiene su propia cámara, que avanza a la velocidad media de esa figura.
 - `glb/humano_01_caminata_captura.glb`: clips `Walk` (avanza con el hueso Root) y `Walk_InPlace` (en el lugar), 60 cuadros por segundo, ciclo de dos zancadas de 2,2 s.
 - `blender/humano_01_caminata_captura.blend`: lo mismo, editable.
 - `referencias/`: las dos capturas usadas. `LICENCIAS.md`: créditos obligatorios.
