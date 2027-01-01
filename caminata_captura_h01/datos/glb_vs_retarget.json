@@ -1,0 +1,10 @@
+{
+ "Walk": {
+  "cuadros": 66,
+  "diferencia_max_mm": 0.0017
+ },
+ "Walk_InPlace": {
+  "cuadros": 66,
+  "diferencia_max_mm": 0.0017
+ }
+}

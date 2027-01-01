@@ -1,0 +1,12 @@
+# Caminata desde captura real, humano 01
+
+Python 3.13 con bpy 5.3.1, numpy, scipy y Pillow. Los scripts esperan esta disposición: `/home/claude/scripts` (estos archivos), `/home/claude/work` (trabajo) y `/home/claude/mocap/{cmu,100style}` (capturas).
+
+1. `scan.py`, `gait.py`, `closure.py`, `xs_scan.py`: miden las tomas (velocidad, ángulos, ruido, cierre de bucle) y eligen la fuente.
+2. `prep.py`, `dump_rig.py`: copia de trabajo del rig corregido y volcado de huesos, malla y pesos.
+3. `full.sh c0702`: `retarget.py` (retargeting anatómico con contactos), `armclear.py` (despeje mínimo de brazos sobre la malla) y controles. `armclear2.py` da la segunda pasada.
+4. `bake.py`, `deliver.py`: acción sobre el rig, `.blend` y `.glb`.
+5. `compare.py`, `ground.py`, `collide.py`, `smoothchk.py`: comparación cuadro a cuadro, pies, choques y suavidad.
+6. `abc.py`, `render_all.py`, `sheet8.py`: video de tres elementos y lámina de las ocho fases.
+
+Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarget.json`.
