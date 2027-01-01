@@ -1,0 +1,147 @@
+{
+ "src": "/home/claude/work/TR/100style/Followed_FR.bvh",
+ "f0": 600,
+ "L": 84,
+ "hz": 9,
+ "trunk": {
+  "hips": 0,
+  "tho": 5,
+  "neck": 6,
+  "head": 2
+ },
+ "arm": {
+  "cla_dep": 9,
+  "cla_pro": 0,
+  "abdL": 0,
+  "abdR": 0,
+  "flexL": 0,
+  "flexR": 0,
+  "pron": 14,
+  "wflex": 6,
+  "wdev": 0
+ },
+ "leg": {
+  "width": 0.12,
+  "hscale": 0.85,
+  "pitch_up": 0.8,
+  "pitch_dn": 0.95,
+  "vthr": 1.6,
+  "heel_lift": 6,
+  "knee_bias": -12,
+  "reach": 0.997,
+  "toe_land": 1,
+  "swing_free": 1,
+  "to_free": 5,
+  "min_clear": 0.02,
+  "ease_sig": 3,
+  "ease_it": 1,
+  "ease_in": 3,
+  "ease_out": 3,
+  "knee_sigma": 4,
+  "knee_smooth_it": 0,
+  "flat_ease": [
+   3,
+   7,
+   4,
+   9
+  ],
+  "edges": 1,
+  "soft_sig": 5,
+  "soft_lo": 0.95,
+  "wreach": 100,
+  "dz_max": 0.2,
+  "pz_smooth": 5,
+  "min_stance": 0.15,
+  "toe_max": 38
+ },
+ "hand": {
+  "L": {
+   "Thumb": [
+    7,
+    12,
+    16
+   ],
+   "Index": [
+    18,
+    25,
+    12
+   ],
+   "Middle": [
+    22,
+    30,
+    16
+   ],
+   "Ring": [
+    26,
+    33,
+    18
+   ],
+   "Little": [
+    28,
+    35,
+    19
+   ]
+  },
+  "R": {
+   "Thumb": [
+    5,
+    14,
+    18
+   ],
+   "Index": [
+    20,
+    28,
+    14
+   ],
+   "Middle": [
+    26,
+    33,
+    18
+   ],
+   "Ring": [
+    29,
+    35,
+    19
+   ],
+   "Little": [
+    32,
+    37,
+    21
+   ]
+  },
+  "spread": {
+   "Index": 0,
+   "Middle": 0,
+   "Ring": 0,
+   "Little": 0
+  }
+ },
+ "aux": {
+  "src": "/home/claude/mocap/100style/Neutral_FR.bvh",
+  "a": 463,
+  "b": 572
+ },
+ "cyc_heading": 1,
+ "ref_vals": [
+  [
+   0,
+   -0.21,
+   -6.28
+  ],
+  [
+   -1.56,
+   -1.05,
+   5.05
+  ],
+  [
+   -3.35,
+   -0.89,
+   23.79
+  ],
+  [
+   -6.59,
+   -0.1,
+   22.38
+  ]
+ ]
+}

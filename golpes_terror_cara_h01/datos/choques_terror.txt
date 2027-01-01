@@ -1,0 +1,25 @@
+Cower_Enter L mano/cabeza 8mm en 72 (7/14) ; R mano/cabeza 10mm en 117 (2/14)
+Cower_Exit sin choques > 4 mm
+Cower_Idle L mano/tronco 5mm en 153 (2/28) ; L mano/cabeza 12mm en 234 (4/28) ; R mano/tronco 6mm en 126 (2/28) ; R mano/cabeza 14mm en 0 (9/28)
+Idle_Alert sin choques > 4 mm
+Idle_Alert_Enter sin choques > 4 mm
+Idle_Alert_Exit sin choques > 4 mm
+Idle_Look_Around L mano/pierna 6mm en 99 (1/52) ; L antebr/tronco 11mm en 72 (9/52) ; R mano/pierna 11mm en 351 (1/52) ; R antebr/tronco 21mm en 351 (2/52)
+Injured_Enter sin choques > 4 mm
+Injured_Exit sin choques > 4 mm
+Injured_Idle L antebr/tronco 6mm en 90 (4/28) ; R antebr/tronco 4mm en 36 (1/28)
+Injured_Walk L antebr/tronco 25mm en 135 (18/35)
+Injured_Walk_Start L antebr/tronco 24mm en 189 (11/22) ; R antebr/tronco 5mm en 54 (1/22)
+Injured_Walk_Stop L antebr/tronco 23mm en 0 (7/22) ; R mano/pierna 5mm en 90 (1/22)
+Limp_Run sin choques > 4 mm
+Limp_Run_Start sin choques > 4 mm
+Limp_Run_Stop sin choques > 4 mm
+Scared_Enter L antebr/tronco 5mm en 117 (2/30) ; L antebr/pierna 6mm en 18 (1/30) ; R mano/tronco 71mm en 36 (3/30)
+Scared_Exit L mano/tronco 61mm en 162 (2/25) ; L antebr/otro_brazo 6mm en 9 (2/25)
+Scared_Idle L mano/otro_brazo 11mm en 315 (1/37) ; R mano/otro_brazo 6mm en 261 (2/37)
+Scared_Run L mano/pierna 5mm en 81 (2/21) ; R mano/tronco 115mm en 108 (1/21)
+Scared_Run_Start sin choques > 4 mm
+Scared_Run_Stop sin choques > 4 mm
+Scared_Walk sin choques > 4 mm
+Scared_Walk_Start sin choques > 4 mm
+Scared_Walk_Stop sin choques > 4 mm

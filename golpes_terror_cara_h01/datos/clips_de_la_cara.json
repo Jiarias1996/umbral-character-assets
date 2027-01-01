@@ -1,0 +1,458 @@
+{
+ "Blink": {
+  "segundos": 0.4,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R"
+  ],
+  "mueve_ojos": false
+ },
+ "Blink_Double": {
+  "segundos": 0.8,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R"
+  ],
+  "mueve_ojos": false
+ },
+ "Blink_Auto": {
+  "segundos": 20.0,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R"
+  ],
+  "mueve_ojos": false
+ },
+ "Eyes_Look_Center": {
+  "segundos": 0.1,
+  "formas": [],
+  "mueve_ojos": false
+ },
+ "Eyes_Look_Left": {
+  "segundos": 0.1,
+  "formas": [],
+  "mueve_ojos": true
+ },
+ "Eyes_Look_Right": {
+  "segundos": 0.1,
+  "formas": [],
+  "mueve_ojos": true
+ },
+ "Eyes_Look_Up": {
+  "segundos": 0.1,
+  "formas": [
+   "Lids_Up"
+  ],
+  "mueve_ojos": true
+ },
+ "Eyes_Look_Down": {
+  "segundos": 0.1,
+  "formas": [
+   "Lids_Down"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Neutral": {
+  "segundos": 12.0,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Lids_Down",
+   "Lids_Up",
+   "Lips_Part",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Alert": {
+  "segundos": 10.0,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Brow_OuterUp_L",
+   "Brow_OuterUp_R",
+   "Eye_Wide_L",
+   "Eye_Wide_R",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lids_Up",
+   "Lips_Part",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Alert_In": {
+  "segundos": 0.5,
+  "formas": [
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Brow_OuterUp_L",
+   "Brow_OuterUp_R",
+   "Eye_Wide_L",
+   "Eye_Wide_R",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lids_Up",
+   "Lips_Part",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Alert_Out": {
+  "segundos": 0.8,
+  "formas": [
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Brow_OuterUp_L",
+   "Brow_OuterUp_R",
+   "Eye_Wide_L",
+   "Eye_Wide_R",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lids_Up",
+   "Lips_Part",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Fear": {
+  "segundos": 8.0,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Brow_OuterUp_L",
+   "Brow_OuterUp_R",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Chin_Raise",
+   "Eye_Wide_L",
+   "Eye_Wide_R",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lids_Up",
+   "Lips_Part",
+   "Lower_Lip_Down",
+   "Mouth_Frown_L",
+   "Mouth_Frown_R",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nostril_Flare"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Fear_In": {
+  "segundos": 0.45,
+  "formas": [
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Brow_OuterUp_L",
+   "Brow_OuterUp_R",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Chin_Raise",
+   "Eye_Wide_L",
+   "Eye_Wide_R",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lids_Up",
+   "Lips_Part",
+   "Lower_Lip_Down",
+   "Mouth_Frown_L",
+   "Mouth_Frown_R",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nostril_Flare"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Fear_Out": {
+  "segundos": 1.2,
+  "formas": [
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Brow_OuterUp_L",
+   "Brow_OuterUp_R",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Eye_Wide_L",
+   "Eye_Wide_R",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lids_Up",
+   "Lips_Part",
+   "Lower_Lip_Down",
+   "Mouth_Frown_L",
+   "Mouth_Frown_R",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nostril_Flare"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Pain": {
+  "segundos": 5.0,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Chin_Raise",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lips_Part",
+   "Lower_Lip_Down",
+   "Mouth_Frown_L",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nose_Sneer_L",
+   "Nose_Sneer_R",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R",
+   "Upper_Lip_Raise"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Pain_In": {
+  "segundos": 0.25,
+  "formas": [
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Chin_Raise",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lower_Lip_Down",
+   "Mouth_Frown_L",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nose_Sneer_L",
+   "Nose_Sneer_R",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R",
+   "Upper_Lip_Raise"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Pain_Out": {
+  "segundos": 1.0,
+  "formas": [
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Chin_Raise",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lips_Part",
+   "Lower_Lip_Down",
+   "Mouth_Frown_L",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nose_Sneer_L",
+   "Nose_Sneer_R",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R",
+   "Upper_Lip_Raise"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Effort": {
+  "segundos": 4.0,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Chin_Raise",
+   "Lids_Down",
+   "Lids_Up",
+   "Lips_Press",
+   "Mouth_Frown_L",
+   "Mouth_Frown_R",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nose_Sneer_L",
+   "Nose_Sneer_R",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Effort_In": {
+  "segundos": 0.3,
+  "formas": [
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Chin_Raise",
+   "Lids_Down",
+   "Lids_Up",
+   "Lips_Press",
+   "Mouth_Frown_L",
+   "Mouth_Frown_R",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nose_Sneer_L",
+   "Nose_Sneer_R",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Effort_Out": {
+  "segundos": 0.5,
+  "formas": [
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Chin_Raise",
+   "Lids_Up",
+   "Lips_Press",
+   "Mouth_Frown_L",
+   "Mouth_Frown_R",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nose_Sneer_L",
+   "Nose_Sneer_R",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Dead": {
+  "segundos": 2.0,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_InnerUp",
+   "Jaw_Open",
+   "Lips_Part",
+   "Mouth_Frown_L",
+   "Mouth_Frown_R"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Dead_In": {
+  "segundos": 1.2,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_InnerUp",
+   "Jaw_Open",
+   "Lips_Part",
+   "Mouth_Frown_L",
+   "Mouth_Frown_R"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Pain_Hit": {
+  "segundos": 0.9,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Chin_Raise",
+   "Jaw_Open",
+   "Lids_Down",
+   "Lower_Lip_Down",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nose_Sneer_L",
+   "Nose_Sneer_R",
+   "Nostril_Flare",
+   "Squint_L",
+   "Squint_R",
+   "Upper_Lip_Raise"
+  ],
+  "mueve_ojos": true
+ },
+ "Face_Startle": {
+  "segundos": 1.1,
+  "formas": [
+   "Blink_L",
+   "Blink_R",
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Brow_OuterUp_L",
+   "Brow_OuterUp_R",
+   "Eye_Wide_L",
+   "Eye_Wide_R",
+   "Jaw_Open",
+   "Lips_Part",
+   "Nostril_Flare"
+  ],
+  "mueve_ojos": false
+ },
+ "Face_Scream": {
+  "segundos": 1.7,
+  "formas": [
+   "Brow_Down_L",
+   "Brow_Down_R",
+   "Brow_InnerUp",
+   "Cheek_Raise_L",
+   "Cheek_Raise_R",
+   "Eye_Wide_L",
+   "Eye_Wide_R",
+   "Jaw_Open",
+   "Lower_Lip_Down",
+   "Mouth_Stretch_L",
+   "Mouth_Stretch_R",
+   "Nose_Sneer_L",
+   "Nose_Sneer_R",
+   "Nostril_Flare",
+   "Upper_Lip_Raise"
+  ],
+  "mueve_ojos": false
+ }
+}

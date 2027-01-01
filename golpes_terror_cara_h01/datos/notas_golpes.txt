@@ -1,0 +1,51 @@
+GOLPES, CAIDAS Y MUERTES (tanda 1) - humano 01
+Solo cuerpo: la cara, el rig y los pesos no se tocaron. 120 Hz, mismo formato que N/cmp (names, G, H, fps, TV, travel). Capas en GP/capas, mismo formato que N/capas.
+
+DE DONDE SALE CADA CLIP
+CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu), uso libre tambien comercial; no se pueden revender los archivos originales. Credito: "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
+Cuadros a 120 Hz del archivo original. No hay en esa biblioteca ninguna toma de una persona que recibe un golpe de verdad: los pasos, las caidas y las levantadas son captura; el golpe en si es a mano.
+
+Hit_Front       76_11, 60 a 218, acelerado 1.25x (primer paso atras)
+Hit_Back        19_05, 169 a 297, 1.03x (una persona a la que tironean y recupera el equilibrio)
+Hit_Left        19_06, 130 a 286, 1.2x
+Hit_Right       la misma toma 19_06, ESPEJADA, algo mas rapida
+Stagger_Back    76_11, 59 a 347, 1.17x (pasos hacia atras)
+Knockdown_Back  90_18, 60 a 238 (le sacan la alfombra de abajo de los pies), 1.2x al principio
+GetUp_Back      140_08, 120 a 657, 1.2x
+GetUp_Front     140_01, 114 a 627, 1.15x
+Death_Front     140_01 al REVES en el tiempo (la levantada boca abajo), con el tiempo de una caida, hasta 3 a 4 veces mas rapida
+Death_Back      primer paso de 76_11 y despues 140_08 al REVES y ESPEJADA, hasta 9 veces mas rapida mientras esta sentada
+Down_Back_Idle  pose final de Knockdown_Back + temblor minimo de 113_08 (persona acostada, desde el cuadro 860), suavizado
+Down_Front_Idle pose de 140_01 (cuadro 70) + temblor minimo de 114_02, suavizado
+
+LO QUE ESTA HECHO A MANO (sin captura)
+- El golpe en todos los Hit, Stagger, Knockdown y Death: claves de tronco, cabeza y brazos en los primeros 0.1 a 0.5 s. El tronco sale primero (pico a 50 ms), la cabeza queda atras y despues latiguea, los brazos llegan ultimos.
+- Knockdown_Back: el empuje hacia atras de toda la escena (1.5 m/s), porque en la toma la persona cae casi en el lugar; los brazos que bajan al piso al final y la cabeza que se ladea 28 grados.
+- Death_Back: la mezcla entre las dos tomas (cuadros 44 a 70), la cabeza floja, los brazos separados del cuerpo, la pierna derecha que se estira sola al final (136 a 180).
+- Death_Front: brazos flojos y cabeza. La pierna derecha de la pose boca abajo se aflojo a mano (en la toma apoyaba los dedos del pie).
+- Respiracion de los dos Down: claves a mano, 1.3 a 1.5 grados de tronco, tres respiraciones desparejas en 4.4 s.
+- Add_Hit_*: enteras a mano, sin captura.
+- Apoyo: un ajuste de todo el cuerpo apoya la malla en el piso, sin deslizar; otro separa los brazos del cuerpo. En la toma de la alfombra el colchon cedia y hubo que levantar el tronco hasta 19 cm.
+
+CIFRAS (GP/check.json, todos los cuadros y toda la malla; brazos y piernas medidos en 36 cuadros por clip)
+- Uniones: 0.000 grados y 0.00 mm en todas. Idle > golpes > Idle; Idle > Knockdown_Back > Down_Back_Idle > GetUp_Back > Idle; Idle > Death_Front > Down_Front_Idle > GetUp_Front > Idle. Los dos Down cierran en bucle exacto.
+- Piso: nada entra mas de 5 mm (golpes, 2 mm). La cola del pelo entra hasta 28 mm cuando esta boca arriba: se arregla con los huesos del pelo o una colision en el motor. La cabeza entra 3.4 mm como maximo.
+- Flota como maximo: muslos y cadera boca abajo 12 mm, manos en Knockdown_Back 14 mm, pecho 8.5 mm.
+- Deslizamiento de partes apoyadas: hasta 6 mm por cuadro en los pies durante los primeros 7 cuadros del golpe, 13 en el pie que sale a dar el paso en Hit_Left y Hit_Right. En las levantadas, 4 o menos.
+- Rodillas: siempre flexionadas, entre 5 y 166 grados. Codos entre 3 y 133. Codo fuera de su plano, 11 grados como maximo.
+- Manos contra el cuerpo: 8 mm como maximo; antebrazo 15 (Stagger_Back). La axila todavia se cruza en pocos puntos (hasta 64 mm en 10 puntos de Death_Front).
+- Poses finales quietas desde el cuadro 188 (Knockdown_Back), 230 (Death_Back) y 217 (Death_Front).
+
+USO EN EL MOTOR
+- Con arma: Add_Hit_* encima de cualquier animacion de apuntar o caminar. Las manos no se separan del arma (0.0 mm), que se desvia hasta 11 grados y vuelve en medio segundo.
+- Hit_*, Stagger, Knockdown y Death son de cuerpo entero y sin arma en la mano. En Hit y Stagger el arma se puede dejar en la mano derecha. En Knockdown y Death conviene soltarla como objeto fisico en el cuadro "soltar_arma".
+- Cada clip se mueve con su Root. Death_Back no lleva exacto a ningun Down: si no muere, usar Knockdown_Back. Death_Front si sirve como caida hacia adelante.
+
+LO MAS FLOJO
+- Hit_Left y Hit_Right son la misma toma espejada, y se nota si se ven seguidas.
+- Death_Back pasa por una sentada que en la captura era controlada: la velocidad y la cabeza floja ayudan, pero es la menos violenta.
+- Knockdown_Back sale de un resbalon y no de una embestida: los pies se van hacia adelante.
+- Las manos quedan abiertas y quietas en el piso: no hay captura de dedos.
+- Hit_Front y Stagger_Back empiezan con el mismo paso.
+- Sin gesto en la cara: conviene sumarle dolor y ojos cerrados de la tanda de la cara.
+- Revisado con imagenes fijas y numeros; no se vio en video ni se probo en Godot.

@@ -1,0 +1,57 @@
+ESTADOS DE TERROR (tanda 2). Humano 01.
+
+Qué hay
+  cmp/     25 clips a 120 Hz, mismo formato que el resto.   capas/  6 capas aditivas (respiración y miradas).
+  eventos_tr.json  duración, avance, velocidad, apoyo de cada pie, cuándo las manos tocan el cuerpo, cómo se entra y se sale de cada estado.
+  img/estados_quietos.jpg e img/estados_andando.jpg: la persona capturada arriba y ella abajo, de frente y de perfil.
+  medidas.txt y choques.txt: las mediciones completas.
+
+De dónde sale cada uno (ninguno está espejado; cuadros de la toma original)
+  Idle_Alert                CMU 140_06, cuadros 1824 a 2190 (120 Hz). Bucle de 3,05 s.
+  Idle_Look_Around          CMU 77_04, 4 a 470. Sale del quieto y vuelve al quieto.
+  Scared_Enter, Idle, Exit  CMU 79_73, 36 a 300, 300 a 632 y 575 a 799. Se tensa, mira a los dos lados, se abraza y afloja.
+  Injured_Idle              CMU 91_26, 40 a 284. Un brazo sobre la panza y la otra mano en la cadera del lado malo (derecho).
+  Injured_Walk              CMU 91_26, 555 a 867. Arranque y frenada hechos con esos mismos pasos.
+  Cower_Enter, Idle, Exit   CMU 77_09, 588 a 690, 690 a 812 y 782 a 929. Se cubre la cabeza y espía.
+  Scared_Walk               CMU 142_17, 1123 a 1671 (el bucle empieza en el 1175). Arranque y frenada con esos mismos pasos.
+  Limp_Run                  100STYLE LimpRight_FR, 493 a 587 (60 Hz). Renguea de la derecha. Arranque y frenada con esos mismos pasos.
+  Scared_Run                piernas, cadera y avance de Run (CMU 09_07, ya en uso); tronco, cabeza y brazos de 100STYLE Followed_FR, 600 a 684.
+  Scared_Run_Start y Stop   piernas de Run_Start y Run_Stop, ya en uso, con ese mismo tronco.
+  Clavículas y muñecas      en las caminatas, 100STYLE Neutral_FW; en Scared_Run, Neutral_FR. CMU no las trae. En los estados quietos no se agregó nada.
+
+Qué está hecho a mano y no sale de una captura
+  Breath_Calm y Breath_Heavy: ninguna captura trae respiración. Las hice con tiempos de respiración real: inspirar más corto que soltar, pausa, cada
+    respiración distinta. Calma: 5 en 21,5 s (14 por minuto). Agitada: 9 en 15,3 s (35 por minuto), con una que se corta. Mueven pecho, clavículas, cuello y cabeza.
+  Look_Left, Look_Right (70 grados), Look_Up (30), Look_Down (40): poses repartidas entre columna, cuello y cabeza.
+  Idle_Alert_Enter y Exit, Injured_Enter y Exit: mezclas suaves entre dos capturas, de 0,55 y 0,70 s.
+  Las manos: llevé cada mano hasta la ropa de ella, con la palma apoyada y los dedos cerrados hasta tocar, y abrí los codos. El momento en que tocan es el de la captura.
+  Cower_Idle va a la mitad de la velocidad capturada; al entrar frena y al salir acelera. Las rodillas las cerré un 45 % respecto de la captura.
+  Todos los estados quietos pisan exactamente donde pisa Idle. La pisada de cada captura era otra.
+  En los arranques y frenadas de caminata la trayectoria de cada pie en el aire es la capturada, corrida para salir de la pisada de Idle o llegar a ella.
+
+Mediciones
+  Uniones: las 34 dan 0,05 grados y 0,0 mm como máximo. Salto de velocidad máximo 0,39 m/s, en una mano, al entrar a Cower_Idle.
+  Cierre de los 8 bucles: 0,00 grados y 0,0 mm.
+  Pies: en los quietos no se mueven. En las caminatas y carreras, lo peor de un apoyo entero es 15,5 mm, en Scared_Run_Stop, que usa las piernas ya entregadas.
+  Rodillas contra la captura, promedio: Scared_Walk 1,4 y 1,7 grados; Injured_Walk 1,9 y 2,3; Limp_Run 2,8 y 1,9. Peor caso 7 grados.
+  Distancia de la mano a la ropa donde apoya: mediana entre 0,0 y 1,6 mm; máxima 9,7 mm. Excepción: la mano izquierda de Injured_Walk, mediana 4,4 mm.
+  Choques que quedan: antebrazo izquierdo dentro de la campera 25 mm en Injured_Walk y su arranque y frenada (queda del lado del codo);
+    antebrazo derecho 21 mm en dos momentos de Idle_Look_Around; manos hasta 14 mm dentro del pelo en Cower_Idle; una mano 11 mm en el otro brazo en Scared_Idle.
+  choques.txt marca además valores sueltos de 61 a 115 mm en Scared_Enter, Scared_Exit y Scared_Run: son lecturas falsas del medidor cerca de las hebillas.
+    Los dos primeros los miré cuadro por cuadro y la mano está afuera. El de Scared_Run lo descarté con la otra medición, que da la mano a 13 mm de la ropa.
+
+Flojo o para saber
+  En los estados quietos las clavículas no tienen movimiento propio: los hombros no suben por el miedo, solo acompañan al tronco. Breath_Heavy los levanta hasta 4 grados.
+  Limp_Run va a 1,14 m/s: es un trote rengo, más rápido que Injured_Walk pero no una carrera.
+  Scared_Idle dura 2,77 s y en cada vuelta se abraza y se suelta; si queda mucho en pantalla se va a notar la repetición. Injured_Idle y Cower_Idle duran 2,03 s.
+  Idle_Alert es muy agachada, como en la captura: sirve más para acecho que para estar de pie atenta.
+  Scared_Run junta dos personas distintas: el parecido del paso entre las dos es 0,89 sobre 1.
+  Scared_Walk_Stop y los otros finales usan dos pasos; desde la mitad del bucle hay que esperar al cuadro 0 o mezclar.
+  Las mezclas de 0,3 a 0,35 s entre Walk y estas caminatas son una recomendación: no las probé.
+  Con Breath_Heavy a peso 1 sobre Scared_Idle una mano entra hasta 16 mm en el otro brazo; por eso conviene 0,5 a 0,6.
+  Nada de esto se probó en Godot.
+
+Licencias
+  CMU Graphics Lab Motion Capture Database: uso libre. Crédito: "The data used in this project was obtained from mocap.cs.cmu.edu.
+    The database was created with funding from NSF EIA-0196217."
+  100STYLE (Ian Mason, Sebastian Starke, Taku Komura): CC BY 4.0, hay que nombrarlos.

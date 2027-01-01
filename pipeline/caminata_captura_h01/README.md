@@ -55,3 +55,11 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 - **Todo junto:** los clips pasan por `fc_head.py` a una carpeta única, y ahí corren `arma.py`, `arma_actions.py`, `rs_arma.py`, `nn_bk_arma.py`, `nn_bk_actions.py` y `nn_bk_layers.py` con `W_` y `N_` apuntando a ella. `exportar_todo.sh` arma los tres archivos (`deliver4.py`) y los verifica (`glball.py`).
 - **Video:** `seqtodo.py`, `render_todo.py` y `video_todo.py`.
 - **Lista de movimientos:** `an_medir.py`, `an_tiras.py` y `an_lista.py`.
+
+## Golpes y muertes, estados de terror y cara
+
+- **Golpes, caídas y muertes:** `gp_build.py` (primero `Down_Front_pose` y `Knockdown_Back`, después el resto) y `gp_add.py` para las capas; `gp_check.py` mide piso, empalmes y choques. Las poses finales están en `golpes_terror_cara_h01/datos`.
+- **Estados de terror:** `tr_cfg.py`, `tr_take.sh`, `tr_states.sh`, `tr_walk.sh`, `tr_layers.py`, `tr_final.py`, `tr_check.py`, con los ajustes de `ajustes_terror`.
+- **Cara:** `ex_face.py` la pone en un `.blend`, `ex_export.py` en un `.glb` ya exportado y `ex_check.py` lo verifica. Los datos están en `golpes_terror_cara_h01/datos/cara_fuente` (variable `EXD`).
+- **Todo junto:** `exportar_con_cara.sh`, con `deliver5.py` y `glball2.py`.
+- **Video:** `seqter.py`, `render_ter.py` y `video_ter.py`.

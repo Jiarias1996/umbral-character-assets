@@ -1,0 +1,61 @@
+UNIONES  grados max / mm max / salto de velocidad max m/s (hueso)
+Idle>Idle_Alert_Enter: 0.02 (LeftLowerArmTwist) 0.0 0.01 (RightLowerLeg) talon-cadera 0.00
+Idle_Alert_Enter>Idle_Alert: 0.05 (RightElbowHelper) 0.0 0.01 (LeftLittleDistal) talon-cadera 0.00
+Idle_Alert>Idle_Alert_Exit: 0.05 (RightElbowHelper) 0.0 0.01 (LeftLittleDistal) talon-cadera 0.00
+Idle_Alert_Exit>Idle: 0.02 (LeftLowerArmTwist) 0.0 0.01 (RightLowerLeg) talon-cadera 0.00
+Idle>Idle_Look_Around: 0.02 (LeftLowerArmTwist) 0.0 0.03 (LeftLowerArm) talon-cadera 0.00
+Idle_Look_Around>Idle: 0.02 (LeftLowerArmTwist) 0.0 0.01 (LeftLowerLeg) talon-cadera 0.00
+Idle>Scared_Enter: 0.02 (LeftLowerArmTwist) 0.0 0.11 (RightLowerArm) talon-cadera 0.00
+Scared_Enter>Scared_Idle: 0.00 (RightLittleDistal) 0.0 0.27 (LeftLowerArm) talon-cadera 0.01
+Scared_Idle>Scared_Exit: 0.00 (LeftLittleDistal) 0.0 0.14 (LeftThumbDistal) talon-cadera 0.00
+Scared_Exit>Idle: 0.02 (LeftLowerArmTwist) 0.0 0.03 (RightLowerArm) talon-cadera 0.00
+Idle>Injured_Enter: 0.02 (LeftLowerArmTwist) 0.0 0.01 (LeftLowerLeg) talon-cadera 0.00
+Injured_Enter>Injured_Idle: 0.00 (RightLittleDistal) 0.0 0.04 (RightIndexProximal) talon-cadera 0.00
+Injured_Idle>Injured_Exit: 0.00 (RightLittleDistal) 0.0 0.03 (RightThumbDistal) talon-cadera 0.00
+Injured_Exit>Idle: 0.02 (LeftLowerArmTwist) 0.0 0.01 (LeftLowerLeg) talon-cadera 0.00
+Idle>Cower_Enter: 0.02 (LeftLowerArmTwist) 0.0 0.03 (LeftLowerArm) talon-cadera 0.01
+Cower_Enter>Cower_Idle: 0.00 (LeftLittleDistal) 0.0 0.39 (LeftHand) talon-cadera 0.00
+Cower_Idle>Cower_Exit: 0.00 (RightLittleDistal) 0.0 0.33 (RightLowerArm) talon-cadera 0.00
+Cower_Exit>Idle: 0.02 (LeftLowerArmTwist) 0.0 0.01 (LeftRingDistal) talon-cadera 0.00
+Idle>Scared_Walk_Start: 0.02 (LeftLowerArmTwist) 0.0 0.02 (Root) talon-cadera 0.00
+Scared_Walk_Start>Scared_Walk: 0.00 (RightUpperLeg) 0.0 0.05 (Root) talon-cadera 0.00
+Scared_Walk>Scared_Walk_Stop: 0.00 (LeftLowerLeg) 0.0 0.03 (LeftLowerLeg) talon-cadera 0.00
+Scared_Walk_Stop>Idle: 0.00 (Head) 0.0 0.02 (Root) talon-cadera 0.00
+Injured_Idle>Injured_Walk_Start: 0.00 (RightLowerLeg) 0.0 0.03 (Root) talon-cadera 0.00
+Injured_Walk_Start>Injured_Walk: 0.00 (RightLowerLeg) 0.0 0.04 (LeftLowerArm) talon-cadera 0.01
+Injured_Walk>Injured_Walk_Stop: 0.00 (RightLowerLeg) 0.0 0.09 (LeftLowerArm) talon-cadera 0.01
+Injured_Walk_Stop>Injured_Idle: 0.00 (RightLowerLeg) 0.0 0.02 (Root) talon-cadera 0.00
+Idle>Limp_Run_Start: 0.02 (LeftLowerArmTwist) 0.0 0.01 (LeftLowerLeg) talon-cadera 0.00
+Limp_Run_Start>Limp_Run: 0.00 (RightLowerLeg) 0.0 0.10 (LeftLowerArm) talon-cadera 0.00
+Limp_Run>Limp_Run_Stop: 0.00 (RightLowerLeg) 0.0 0.10 (LeftLowerArm) talon-cadera 0.00
+Limp_Run_Stop>Idle: 0.01 (RightLowerArmTwist) 0.0 0.01 (LeftLowerLeg) talon-cadera 0.00
+Idle>Scared_Run_Start: 0.02 (LeftLowerArmTwist) 0.0 0.08 (Root) talon-cadera 0.01
+Scared_Run_Start>Scared_Run: 0.00 (RightLowerLeg) 0.0 0.09 (RightToes) talon-cadera 0.01
+Scared_Run>Scared_Run_Stop: 0.00 (RightLowerLeg) 0.0 0.13 (RightToes) talon-cadera 0.01
+Scared_Run_Stop>Idle: 0.00 (Head) 0.0 0.04 (Root) talon-cadera 0.00
+CLIPS  cierre grados/mm | desliza total mm apoyado L R (peor apoyo) | piso min mm | acel max m/s2: cabeza, mano L, mano R, rodilla L, rodilla R, pelvis
+Cower_Enter 123  | [0.0, 0.0] | {'L': -0.0, 'R': 0.0} | [30, 43, 48, 14, 30, 15]
+Cower_Exit 156  | [0.0, 0.0] | {'L': -0.0, 'R': -0.0} | [11, 33, 21, 5, 11, 7]
+Cower_Idle 244 0.00/0.0 vel 0.06 | [0.0, 0.0] | {'L': -0.0, 'R': -0.0} | [5, 11, 11, 3, 3, 3]
+Idle_Alert 366 0.00/0.0 vel 0.01 | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [5, 7, 5, 1, 1, 2]
+Idle_Alert_Enter 66  | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [7, 7, 9, 16, 10, 6]
+Idle_Alert_Exit 66  | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [7, 4, 7, 4, 2, 4]
+Idle_Look_Around 466  | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [22, 33, 30, 17, 15, 7]
+Injured_Enter 84  | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [3, 11, 8, 13, 8, 3]
+Injured_Exit 84  | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [3, 11, 8, 2, 2, 1]
+Injured_Idle 244 0.00/0.0 vel 0.04 | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [2, 2, 9, 1, 1, 1]
+Injured_Walk 312 0.00/0.0 vel 0.05 | [14.4, 9.7] | {'L': -1.1, 'R': -0.7} | [5, 20, 9, 35, 45, 6]
+Injured_Walk_Start 191  | [12.7, 3.2] | {'L': -0.2, 'R': -0.0} | [5, 26, 9, 34, 15, 5]
+Injured_Walk_Stop 196  | [10.0, 11.0] | {'L': -0.0, 'R': -0.4} | [4, 21, 9, 19, 24, 4]
+Limp_Run 188 0.00/0.0 vel 0.20 | [8.3, 1.6] | {'L': 0.1, 'R': 0.9} | [7, 26, 13, 23, 25, 4]
+Limp_Run_Start 206  | [8.3, 1.8] | {'L': 0.0, 'R': 0.0} | [6, 26, 13, 26, 26, 4]
+Limp_Run_Stop 184  | [8.2, 1.5] | {'L': 0.0, 'R': 0.0} | [8, 16, 13, 18, 22, 6]
+Scared_Enter 264  | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [6, 37, 24, 12, 6, 5]
+Scared_Exit 224  | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [8, 36, 47, 8, 7, 8]
+Scared_Idle 332 0.00/0.0 vel 0.14 | [0.0, 0.0] | {'L': 0.0, 'R': 0.0} | [4, 13, 8, 3, 4, 5]
+Scared_Run 180 0.00/0.0 vel 0.18 | [8.2, 12.1] | {'L': -1.8, 'R': -1.3} | [31, 26, 26, 44, 57, 15]
+Scared_Run_Start 105  | [13.5, 12.2] | {'L': -2.1, 'R': -2.4} | [45, 46, 35, 87, 88, 21]
+Scared_Run_Stop 253  | [15.2, 15.5] | {'L': -2.7, 'R': -0.7} | [40, 21, 23, 52, 82, 11]
+Scared_Walk 548 0.00/0.0 vel 0.06 | [10.0, 8.2] | {'L': -0.3, 'R': -0.0} | [3, 8, 5, 35, 33, 3]
+Scared_Walk_Start 190  | [7.0, 4.1] | {'L': -0.0, 'R': -0.0} | [7, 9, 6, 37, 32, 3]
+Scared_Walk_Stop 208  | [5.0, 6.6] | {'L': -0.2, 'R': -0.0} | [2, 3, 3, 16, 15, 2]

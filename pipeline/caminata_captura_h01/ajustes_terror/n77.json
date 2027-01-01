@@ -1,0 +1,123 @@
+{
+ "src": "/home/claude/mocap/cmu/77_34.bvh",
+ "f0": 2,
+ "L": 70,
+ "hz": 8,
+ "trunk": {
+  "hips": 0,
+  "tho": 3,
+  "neck": 6,
+  "head": 2
+ },
+ "arm": {
+  "cla_dep": 9,
+  "cla_pro": 0,
+  "abdL": 0,
+  "abdR": 0,
+  "flexL": 0,
+  "flexR": 0,
+  "pron": 14,
+  "wflex": 6,
+  "wdev": 0
+ },
+ "leg": {
+  "width": 0.2,
+  "hscale": 0.84,
+  "pitch_up": 0.6,
+  "pitch_dn": 1.05,
+  "vthr": 5,
+  "heel_lift": 6,
+  "knee_bias": 0,
+  "reach": 0.992,
+  "toe_land": 1,
+  "swing_free": 1,
+  "to_free": 0,
+  "min_clear": 0.012,
+  "ease_sig": 3,
+  "ease_it": 1,
+  "ease_in": 2,
+  "ease_out": 3,
+  "knee_sigma": 4,
+  "knee_smooth_it": 2,
+  "flat_ease": [
+   6,
+   12,
+   8,
+   16
+  ],
+  "edges": 1,
+  "soft_sig": 5,
+  "soft_lo": 0.95,
+  "wreach": 30,
+  "dz_max": 0.2,
+  "pz_smooth": 5
+ },
+ "hand": {
+  "L": {
+   "Thumb": [
+    7,
+    12,
+    16
+   ],
+   "Index": [
+    18,
+    25,
+    12
+   ],
+   "Middle": [
+    22,
+    30,
+    16
+   ],
+   "Ring": [
+    26,
+    33,
+    18
+   ],
+   "Little": [
+    28,
+    35,
+    19
+   ]
+  },
+  "R": {
+   "Thumb": [
+    5,
+    14,
+    18
+   ],
+   "Index": [
+    20,
+    28,
+    14
+   ],
+   "Middle": [
+    26,
+    33,
+    18
+   ],
+   "Ring": [
+    29,
+    35,
+    19
+   ],
+   "Little": [
+    32,
+    37,
+    21
+   ]
+  },
+  "spread": {
+   "Index": 0,
+   "Middle": 0,
+   "Ring": 0,
+   "Little": 0
+  }
+ },
+ "still": 1,
+ "facing": 1,
+ "ref": [
+  0,
+  70
+ ]
+}

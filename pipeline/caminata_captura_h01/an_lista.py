@@ -1,7 +1,7 @@
 """builds movimientos.json and MOVIMIENTOS_FALTANTES.md; checks that every source named really exists in the local libraries"""
 import json,subprocess,re,os
 from collections import Counter
-O='/home/claude/work/AN/';M={}
+O='/home/claude/work/M/';M={}
 for i in(1,2,3,4): M.update(json.load(open(f'/tmp/an_med{i}.json')))
 VI=set('18_03 19_03 19_05 18_05 76_03 76_04 77_09 90_16 90_18 128_10 140_01 140_08 77_05 77_08 69_68 26_09 91_32 91_26 91_25 142_16 79_73 22_11 23_11 143_18 113_19 113_20 13_35 13_33 143_37 111_03 81_05 81_07 62_19 86_13 127_19 76_11 124_07 79_01 02_07 79_08 111_33 76_02 40_06 81_14 82_02 83_02 13_11 127_25 127_29 136_11 22_03 82_05 18_08 139_25 141_20 40_10 79_36 18_07 19_07 22_04 77_06 139_14 56_02 01_12 140_06 77_01 77_04 19_08 104_53 143_03 91_18 77_19 77_34 76_01 139_02 23_12 22_13 23_01 13_26 62_01 139_11 140_09 140_02 83_05 19_04 69_73 14_21 33_02 38_03 16_51 127_03 01_02 143_16 139_05 80_08 69_72 127_06 78_18 78_19'.split())
 IX={}
@@ -27,7 +27,7 @@ r('Stealth_Start','arranca y frena agachada (y Stealth_Stop)','A',1,'r','Crouch_
 r('Stealth_Back','retrocede agachada','P',2,'br','Crouch_Idle','','C:136_11 S:Crouched_BW')
 r('Stealth_Strafe_Left','de costado agachada, a los dos lados','P',2,'br','Crouch_Idle','','C:139_14 S:Crouched_SW','más su par Stealth_Strafe_Right')
 r('Stealth_Turn_90','gira agachada, a los dos lados','P',2,'','Crouch_Idle','','S:Crouched_TR1')
-g('Esquivar y recibir daño','Es lo que más se nota que falta: hoy no reacciona a nada.')
+g('Esquivar y recibir daño','Ya recibe golpes, trastabilla, cae y se levanta. Falta esto:')
 r('Hit_Front','golpe de frente, leve','A',1,'',I,'','U:Hit_Chest U:Hit_Head','hecho a mano por su autor, no es captura; hace falta uno por dirección')
 r('Hit_Back','golpe por la espalda, leve','A',1,'',I,'','','')
 r('Hit_Left','golpe de costado, a los dos lados','A',1,'',I,'','','más su par Hit_Right')
@@ -171,7 +171,7 @@ r('Help_Up','la ayudan a levantarse, o ayuda ella','A',2,'','Down o Sit → Idle
 r('Give_Item','entrega o recibe un objeto','N',2,'',I,'objeto','C:22_13 C:23_13')
 r('Comfort','le apoya la mano a alguien','N',3,'',I,'otro personaje','C:22_04 C:23_04')
 r('Beg','pide ayuda o que no la dejen','N',3,'b','Scared_Idle','','','')
-g('Cara','El modelo hoy no trae huesos ni formas en la cara. Todo este grupo espera a que eso exista.')
+g('Cara','Ya tiene párpados, ojos que giran, boca por dentro, parpadeo, mirada, alerta, miedo, dolor, esfuerzo y cara sin vida. Falta esto:')
 for a in(('Blink','parpadeo',1,'capa, al azar'),('Eyes_Look','los ojos siguen un punto',1,'lo mueve el juego'),('Face_Fear','miedo',1,''),('Face_Pain','dolor y esfuerzo',1,''),('Face_Alert','atenta, tensa',2,''),('Face_Anger','enojo',2,''),('Face_Sad','tristeza y llanto',2,''),('Face_Relief','alivio',3,''),('Face_Dead','cara sin vida',2,''),('Mouth_Breath','boca entreabierta al respirar',2,''),('Visemes','formas de la boca para hablar (unas 12)',2,'solo si habla con voz')): r(a[0],a[1],'N' if a[0]=='Visemes' else 'A',a[2],'b' if a[0] in('Mouth_Breath',) else '','capa','cara','',a[3])
 g('Capas que se suman a todo','Van encima de cualquier movimiento, así no hay que multiplicar los clips.')
 r('Breath_Calm','respiración tranquila','A',1,'b','capa','','','ninguna de las fuentes captura la respiración')
@@ -196,15 +196,16 @@ for _,q in F:
         elif k=='S': assert i in X100,i;S.append(dict(biblioteca='100STYLE',toma=i,revision='está en la biblioteca, sin ver',bajada=os.path.exists(f'/home/claude/mocap/100style/{i}.bvh')))
         else: assert i in UAL,i;S.append(dict(biblioteca='Universal Animation Library',toma=i,revision='está en la biblioteca, sin ver; hecha a mano, no es captura'))
     q['fuentes']=S;q['sin_captura']=not any(s['biblioteca']!='Universal Animation Library' for s in S)
-TIENE=dict(sin_arma=19,con_arma=77,nombres_sin_arma=['Idle','Walk_Start','Walk','Walk_Stop','Run','Walk_To_Run','Run_To_Walk','Run_Stop','Strafe_Left','Strafe_Right','Stealth','Turn_Left_90','Turn_Right_90','Turn_Left_180','Turn_Right_180','Walk_Turn_Left_90','Walk_Turn_Right_90','Walk_Turn_Left_180','Walk_Turn_Right_180'])
-HACE=['retroceder, sin arma y con las dos armas','disparar y recargar en movimiento','salidas desde cualquier pie para frenar, correr y girar']
+HECHO='Idle_Alert Idle_Look_Around Hit_Front Hit_Back Hit_Left Hit_Add Hit_Armed Stagger_Back Knockdown_Back Down_Back_Idle GetUp_Back GetUp_Front Death_Back Death_Front Injured_Idle Injured_Walk Limp_Run Scared_Idle Scared_Walk Scared_Run Cower_Enter Cower_Idle Breath_Calm Breath_Heavy Look_Yaw_Pitch Blink Eyes_Look Face_Fear Face_Pain Face_Alert Face_Dead'.split();assert set(HECHO)<={q['clip'] for _,q in F},set(HECHO)-{q['clip'] for _,q in F}
+F=[t for t in F if t[1]['clip'] not in HECHO]
+for x in G: x['filas']=[q for q in x['filas'] if q['clip'] not in HECHO]
+G=[x for x in G if x['filas']]
+TIENE=dict(sin_arma=84,con_arma=193,nombres_sin_arma=['Idle','Walk_Start','Walk','Walk_Stop','Run','Walk_To_Run','Run_To_Walk','Run_Stop','Strafe_Left','Strafe_Right','Stealth','Turn_Left_90','Turn_Right_90','Turn_Left_180','Turn_Right_180','Walk_Turn_Left_90','Walk_Turn_Right_90','Walk_Turn_Left_180','Walk_Turn_Right_180'])
+HACE=[]
 C=Counter(q['prioridad'] for _,q in F);SC=Counter(q['prioridad'] for _,q in F if q['sin_captura']);PQ=Counter((q['para'],q['prioridad']) for _,q in F)
-T=[('Tanda 1. Que el mundo le pegue','Stagger_Back Knockdown_Back Down_Back_Idle GetUp_Back GetUp_Front Hit_Front Hit_Back Hit_Left Hit_Add Death_Back Death_Front','Sin esto no hay enemigos posibles, sirve igual para NPC y protagonista, no necesita objetos ni decisiones, y la mayoría de las caídas tiene captura real.'),
-('Tanda 2. Estados de terror','Idle_Alert Idle_Look_Around Scared_Idle Scared_Walk Scared_Run Injured_Idle Injured_Walk Limp_Run Cower_Enter Cower_Idle Breath_Calm Breath_Heavy Look_Yaw_Pitch','Es lo que hace que parezca un survival horror y no una demo de caminar. Casi todo tiene captura buena.'),
-('Tanda 3. Jugable como protagonista','Crouch_Idle Crouch_Enter Stealth_Start Crouch_Aim_Idle Dodge_Back Dodge_Left Pistol_Draw Shotgun_Draw Pistol_Aim_Offset Shotgun_Aim_Offset Heal Flashlight_Idle Flashlight_Walk','Completa lo que se usa todo el tiempo con el control en la mano.'),
-('Tanda 4. Usar el escenario','Door_Open_Push Door_Open_Pull Door_Locked PickUp_Low PickUp_Table Button_Press Lever_Pull Stairs_Up Stairs_Down','Conviene cuando estén las medidas de tus puertas y escalones: si cambian, hay que rehacerlos.'),
-('Tanda 5. NPC con vida y agarres','Talk_A Listen Point Head_Yes_No Grab_Arm_Start Grab_Arm_Struggle Grab_Arm_Escape Push_Off','Los agarres van después de tener al robot 02 con su movimiento corregido, porque se animan de a dos.'),
-('Con la cara','Blink Eyes_Look Face_Fear Face_Pain','Apenas exista el esqueleto facial. No depende de las otras tandas.')]
+T=[('Tanda 1. Jugable como protagonista','Crouch_Idle Crouch_Enter Stealth_Start Crouch_Aim_Idle Dodge_Back Dodge_Left Pistol_Draw Shotgun_Draw Pistol_Aim_Offset Shotgun_Aim_Offset Heal Flashlight_Idle Flashlight_Walk','Completa lo que se usa todo el tiempo con el control en la mano.'),
+('Tanda 2. Usar el escenario','Door_Open_Push Door_Open_Pull Door_Locked PickUp_Low PickUp_Table Button_Press Lever_Pull Stairs_Up Stairs_Down','Conviene cuando estén las medidas de tus puertas y escalones: si cambian, hay que rehacerlos.'),
+('Tanda 3. NPC con vida y agarres','Talk_A Listen Point Head_Yes_No Grab_Arm_Start Grab_Arm_Struggle Grab_Arm_Escape Push_Off','Los agarres van después de tener al robot 02 con su movimiento corregido, porque se animan de a dos.')]
 n1={q['clip'] for _,q in F if q['prioridad']==1};tt=[c for _,l,_ in T for c in l.split()];assert set(tt)==n1 and len(tt)==len(n1),(n1-set(tt),set(tt)-n1)
 DEC=['¿Habla con voz, o solo con texto? De eso depende hacer las formas de la boca.','¿Los enemigos son solo los robots, o también hay personas o criaturas? Cambia los agarres, las muertes y a quién se le anima la otra mitad.','¿Va a pelear cuerpo a cuerpo? Si no, se sacan ocho movimientos de la lista.','¿Puede saltar y trepar libremente, o solo en lugares marcados? Con lugares marcados hace falta bastante menos.']
 json.dump(dict(totales=dict(tiene=TIENE,en_marcha=HACE,faltan=len(F),por_prioridad=C,sin_captura=sum(SC.values()),sin_captura_por_prioridad=SC),tandas=[dict(nombre=a,clips=b.split(),por_que=c) for a,b,c in T],decisiones=DEC,grupos=G),open(O+'movimientos.json','w'),indent=1,ensure_ascii=False)
@@ -217,7 +218,7 @@ def fu(q):
     return t+(f'. {q["nota"][0].upper()+q["nota"][1:]}' if q['nota'] else '')
 sc1=[q['clip'] for _,q in F if q['sin_captura'] and q['prioridad']==1]
 L=[f'# Movimientos que le faltan al humano 01\n',f'Pensado para un survival horror, con ella como NPC y también lista para ser protagonista.\n',
-f'- **Ya tiene:** 47 movimientos sin arma y 193 con pistola y escopeta, con retroceder, disparar y recargar en movimiento, arrancar a correr y salir desde cualquier pie.',f'- **Faltan:** {len(F)}. De esos, {C[1]} son imprescindibles, {C[2]} importantes y {C[3]} pueden esperar. Algunas filas son un par, como izquierda y derecha, así que los clips van a ser más.',f'- **Sin captura gratuita:** {sum(SC.values())}, {SC[1]} de ellos imprescindibles. Son sobre todo la cara, las puertas, curarse y las capas. Esos van animados a mano.\n',
+f'- **Ya tiene:** 84 movimientos sin arma y 193 con pistola y escopeta, más 15 capas y 26 animaciones de la cara. Lo último que se sumó: golpes, caídas, muertes, estados de terror y expresión.',f'- **Faltan:** {len(F)}. De esos, {C[1]} son imprescindibles, {C[2]} importantes y {C[3]} pueden esperar. Algunas filas son un par, como izquierda y derecha, así que los clips van a ser más.',f'- **Sin captura gratuita:** {sum(SC.values())}, {SC[1]} de ellos imprescindibles. Son sobre todo el resto de la cara, las puertas, curarse y sacar las armas. Esos van animados a mano.\n',
 'Las 28 acciones viejas del repo (guardia, golpes, empujón) no cuentan: están hechas con fórmulas, que es lo que rechazaste.\n',
 '## Por dónde empezar\n']
 for a,b,c in T: L+= [f'**{a}** ({len(b.split())}). {c}',f'{", ".join("`"+x+"`" for x in b.split())}\n']
@@ -225,7 +226,7 @@ L+=['Los importantes van después, en el mismo orden de grupos.\n','## Lo que te
 L+=['\n## La lista completa\n','**P** es la prioridad: 1 imprescindible, 2 importante, 3 más adelante. **↻** es un bucle y **→** tiene recorrido propio. El asterisco marca una toma que existe en la biblioteca y que todavía no miré. Las demás las vi dibujadas en su esqueleto; ninguna está probada en ella. UAL es una biblioteca animada a mano, no es captura.\n']
 for x in G:
     L+=[f'### {x["grupo"]}\n']+([x['intro']+'\n'] if x['intro'] else [])+['| Movimiento | Para | P | De dónde sale |','|---|---|---|---|']
-    for q in sorted(x['filas'],key=lambda q:q['prioridad']): L.append(f'| `{q["clip"]}`{" ↻" if q["bucle"] else ""}{" →" if q["recorrido"] else ""}<br>{q["que"]} | {q["para"]} | {q["prioridad"]} | {fu(q)}{". Necesita "+{"objeto":"el objeto","enemigo":"el robot","escenario":"el escenario","cara":"la cara armada","otro personaje":"otro personaje"}[q["necesita"]] if q["necesita"] else ""} |')
+    for q in sorted(x['filas'],key=lambda q:q['prioridad']): L.append(f'| `{q["clip"]}`{" ↻" if q["bucle"] else ""}{" →" if q["recorrido"] else ""}<br>{q["que"]} | {q["para"]} | {q["prioridad"]} | {fu(q)}{". Necesita "+{"objeto":"el objeto","enemigo":"el robot","escenario":"el escenario","cara":"las formas de la cara, que ya están","otro personaje":"otro personaje"}[q["necesita"]] if q["necesita"] else ""} |')
     L.append('')
 L+=['## Tomas que conviene evitar\n','- **CMU 90_16, 90_12 y 85_15:** figuran como caídas, pero son acrobacias.','- **CMU 111_06, 111_12 y 111_21:** levantarse, acostarse y rodar. Tienen saltos de más de 60 cm entre dos cuadros.','- **CMU 19_04, 41_07, 62_25 y 104_55:** tienen saltos de 40 a 68 cm entre dos cuadros.','- **Sujetos 77 y 139, y 91 y 105:** son las mismas tomas repetidas con otro nombre. Por ejemplo, 77_05 figura como linterna y 139_05 como sacar un arma, y son iguales.\n',
 '## Cómo se revisó\n',f'Medí {len([m for m in M if "error" not in M[m]])} tomas de CMU (duración, altura de cadera, velocidad, ruido y saltos) y miré {len(VI)} dibujadas en palitos. De 100STYLE y de UAL comprobé que los archivos existen, sin abrirlos. En `movimientos.json` está cada movimiento con su empalme, lo que necesita y las medidas de sus tomas. CMU y 100STYLE piden crédito; UAL no.\n']
