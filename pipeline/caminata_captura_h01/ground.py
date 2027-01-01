@@ -11,5 +11,5 @@ for s in('Left','Right'):
     for i0,ff,ho,ln in ev[s[0]]:
         k_=[(i0+ff+q)%n for q in range(ho-ff) if i0+ff+q<n-1]
         if len(k_)>5: c=P[k_][:,v[:,2]<.02].mean(1);st.append(float(np.linalg.norm(c[-1,:2]-c[0,:2])*1000))
-    out[s]=dict(min_z_mm=float(z.min()*1000),max_slip_mm_per_frame_on_contact=float(sl.max()),drift_flat_foot_mm=st,min_swing_clear_mm=None)
+    out[s]=dict(top=[(int(i),round(float(sl[i]),1)) for i in np.argsort(-sl)[:6]],p95=float(np.percentile(sl[sl>0],95)),min_z_mm=float(z.min()*1000),max_slip_mm_per_frame_on_contact=float(sl.max()),drift_flat_foot_mm=st,min_swing_clear_mm=None)
 print(json.dumps(out,indent=1))

@@ -1,0 +1,32 @@
+{
+ "Walk": {
+  "duracion_s": 2.1667,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.001,
+  "diferencia_max_mm": 1.719
+ },
+ "Run": {
+  "duracion_s": 0.75,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.001,
+  "diferencia_max_mm": 2.263
+ },
+ "Strafe_Left": {
+  "duracion_s": 1.0167,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.0,
+  "diferencia_max_mm": 1.215
+ },
+ "Strafe_Right": {
+  "duracion_s": 1.0167,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.001,
+  "diferencia_max_mm": 0.977
+ },
+ "Stealth": {
+  "duracion_s": 1.2,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.001,
+  "diferencia_max_mm": 1.06
+ }
+}

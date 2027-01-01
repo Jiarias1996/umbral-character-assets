@@ -4,19 +4,21 @@ import sys,json,os;sys.path.insert(0,'/home/claude/scripts')
 from rcommon import *;import numpy as np
 from mathutils import Matrix
 who,blend,nz,out,spec=sys.argv[1:6];S=json.loads(spec);d=np.load(nz);os.makedirs(out,exist_ok=True);L=len(d['G'])-1
+TV=np.array(d['TV']) if 'TV' in d else np.array([0,-float(d['travel']),0]);RTV=(np.array(d['ref_TV']) if 'ref_TV' in d else np.array([0,-float(d['ref_travel']),0]))*.97;SIDE=abs(TV[0])>abs(TV[1])
 bpy.ops.wm.open_mainfile(filepath=blend);W,H=S.get('w',600),S.get('h',960);sc=studio(W,H,S.get('samples',14),exposure=.1)
 ob=[o for o in bpy.data.objects if o.type=='ARMATURE'][0];me=[o for o in bpy.data.objects if o.type=='MESH'][0]
 def mat(n,c,r=.55,m=0):
     x=bpy.data.materials.new(n);x.use_nodes=True;b=x.node_tree.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*c,1);b.inputs['Roughness'].default_value=r;b.inputs['Metallic'].default_value=m;return x
 # --- station floor: steel plates every 0.6 m, yellow metre marks ---
 def box(l,s,m):
+    if SIDE: l=(l[1],-l[0],l[2]);s=(s[1],s[0],s[2])
     bpy.ops.mesh.primitive_cube_add(size=1,location=l);o=bpy.context.object;o.scale=s;o.data.materials.append(m);return o
 mf=mat('floor',(.16,.18,.2),.5,.25);md=mat('joint',(.035,.04,.045),.7);my=mat('mark',(.75,.5,.06),.6);mw=mat('wall',(.20,.25,.28),.6,.2);mr=mat('rib',(.11,.14,.16),.6,.2)
 box((0,-4,-.05),(30,40,.1),mf)
 for i in range(60): box((0,10-i*.6,.0008),(30,.012,.0016),md)
 for x in(-1.8,-.6,.6,1.8): box((x,-4,.0008),(.012,40,.0016),md)
 for i in range(34): box((.95,8-i,.0012),(.26,.05,.0024),my);box((-.95,8-i,.0012),(.26,.05,.0024),my)
-if S['view'] in('side','feet'):
+if S['view'] in(('front','feet','q','upper') if SIDE else ('side','feet')):
     box((-3.2,-4,1.5),(.1,40,3.4),mw)
     for i in range(20): box((-3.1,10-i*1.6,1.5),(.16,.22,3.4),mr)
 CL=mat('L',(.85,.33,.08),.5);CR=mat('R',(.07,.33,.72),.5);CT=mat('T',(.62,.6,.56),.55)
@@ -48,8 +50,8 @@ def place(o,c,R,s): o.matrix_world=Matrix.Translation(Vector(c))@Matrix(R.tolist
 upd=None
 if who!='C': me.hide_render=True;me.hide_viewport=True
 if who=='C':
-    ob.animation_data.action=bpy.data.actions['MC_Walk'];trav=float(d['travel'])
-    def upd(f): sc.frame_set(f%L);ob.location=(0,-(f//L)*trav,0)
+    ob.animation_data.action=bpy.data.actions[S.get('action','MC_Walk')];trav=float(d['travel'])
+    def upd(f): sc.frame_set(f%L);ob.location=tuple((f//L)*TV)
 elif who=='B':
     N=[str(x) for x in d['names']];I={n:i for i,n in enumerate(N)};RB=ob.data.bones;trav=float(d['travel']);parts=[]
     ch=[('Hips','Spine'),('Spine','Chest'),('Chest','UpperChest'),('UpperChest','Neck'),('Neck','Head')]
@@ -65,12 +67,12 @@ elif who=='B':
         o=ell(mm(n));balls.append((o,n,.009 if rad(n)<.01 else .027))
     heel={s:obj(s+'heel',taper(.014,.011),mm(s)) for s in('Left','Right')};tl={n:np.array(RB[n].tail_local)-np.array(RB[n].head_local) for n in tails};RR={n:np.array(RB[n].matrix_local.to_3x3()) for n in N}
     def upd(f):
-        g=d['G'][f%L];h=d['H'][f%L]+[0,-(f//L)*trav,0]
+        g=d['G'][f%L];h=d['H'][f%L]+(f//L)*TV
         for o,a,b in parts: aim(o,h[I[a]],h[I[b]] if b else h[I[a]]+g[I[a]]@RR[a].T@tl[a])
         for o,n,r in balls: place(o,h[I[n]],np.eye(3),(r,r,r))
         for s in heel: F=s+'Foot';aim(heel[s],h[I[F]],h[I[F]]+g[I[F]]@RR[F].T@np.array([0,.075,-.075]))
 else:
-    k=.97;trav=float(d['ref_travel'])*k;J=lambda n,f:d['ref_'+n][f%L]*k+np.array([0,-(f//L)*trav,0]);R=lambda n,f:d['refR_'+n][f%L]
+    k=.97;trav=float(d['ref_travel'])*k;J=lambda n,f:d['ref_'+n][f%L]*k+(f//L)*RTV;R=lambda n,f:d['refR_'+n][f%L]
     seg=[]
     for s,m in(('L',CL),('R',CR)):
         for a,b,r0,r1 in(('ua','fa',.047,.037),('fa','hand',.037,.026),('th','sh',.078,.05),('sh','ft',.052,.034),('ft','toe',.036,.033),('toe','toeend',.033,.022)): seg.append((obj(s+a,taper(r0,r1),m),s+a,s+b))
@@ -82,15 +84,16 @@ else:
         place(E['abd'],(hp+Rh@np.array([0,0,.09])+J('sp2',f))/2,Rh,(.128,.092,.14));place(E['tho'],tc,Rt,(.152,.108,.19));place(E['sh'],st+Rt@[0,.005,.005],Rt,(.185,.07,.062))
         place(E['head'],J('head',f)+Rd@[0,-.012,.085],Rd,(.074,.095,.118))
         for s in'LR': v=J(s+'hand',f)-J(s+'fa',f);v/=np.linalg.norm(v);q=np.array((Vector(v)).to_track_quat('Y','Z').to_matrix());place(HH[s],J(s+'hand',f)+v*.06,q,(.026,.075,.038))
-v=S['view'];spd=trav/L
-CF=dict(front=(8,5.6,.90,92),back=(188,5.6,.90,92),side=(90,5.6,.90,90),feet=(90,3.2,.27,95),q=(38,5.6,.9,82),upper=(25,3.6,1.18,80))[v]
+v=S['view'];tv=RTV if who=='A' else TV
+CF=dict(front=(8,5.6,.90,92),back=(188,5.6,.90,92),side=(90,5.6,.90,90),feet=((8 if SIDE else 90),3.2,.27,95),q=(38,5.6,.9,82),upper=(25,3.6,1.18,80))[v]
 c=cam(CF[0],CF[1],CF[2],CF[3],3.5 if v!='feet' else 5);c.data.sensor_fit='VERTICAL';c.data.sensor_height=36;sc.camera=c
 rig=bpy.data.objects.new('rig',None);bpy.context.collection.objects.link(rig);c.parent=rig
 sgn=-1 if v=='back' else 1
 area((2.2,-3*sgn,3.2),(0,0,1),260,1.6,(1,.94,.86),rig);area((-2.6,2.2*sgn,2.6),(0,0,1),240,1.4,(.6,.82,1),rig);area((1.5,-2.5*sgn,1.0),(0,0,.9),60,2,(.8,.9,1),rig)
-x0=float((d['ref_hips'][:,0].mean()*.97) if who=='A' else d['H'][:,list(d['names']).index('Hips'),0].mean());y0=float(d['ref_hips'][:,1].mean()*.97+trav/2) if who=='A' else float(d['H'][:,list(d['names']).index('Hips'),1].mean()+trav/2)
+P0=d['ref_hips']*.97 if who=='A' else d['H'][:,list(d['names']).index('Hips')]
+c0=(P0[:L]-np.arange(L)[:,None]/L*tv).mean(0)
 for i,f in enumerate(S['frames']):
     fn=f"{out}/{f:05d}.png"
     if os.path.exists(fn): continue
-    upd(f);rig.location=(x0,y0-spd*f,0);sc.render.filepath=fn;bpy.ops.render.render(write_still=True)
+    upd(f);rig.location=(c0[0]+tv[0]*f/L,c0[1]+tv[1]*f/L,0);sc.render.filepath=fn;bpy.ops.render.render(write_still=True)
 print('DONE',who,v,len(S['frames']))

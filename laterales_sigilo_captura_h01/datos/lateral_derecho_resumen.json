@@ -1,0 +1,212 @@
+{
+ "pelvis rotación": {
+  "rango_captura": [
+   -13.3,
+   -8.6
+  ],
+  "rango_umbral": [
+   -13.7,
+   -9.1
+  ],
+  "diferencia_media": 0.5,
+  "diferencia_max": 0.8,
+  "cuadro_max": 0,
+  "correlacion": 0.998
+ },
+ "pelvis oblicuidad": {
+  "rango_captura": [
+   -4.6,
+   -0.5
+  ],
+  "rango_umbral": [
+   -3.1,
+   0.7
+  ],
+  "diferencia_media": 1.5,
+  "diferencia_max": 1.6,
+  "cuadro_max": 8,
+  "correlacion": 0.998
+ },
+ "tórax rotación": {
+  "rango_captura": [
+   -11.1,
+   -7.8
+  ],
+  "rango_umbral": [
+   -11.9,
+   -8.7
+  ],
+  "diferencia_media": 0.9,
+  "diferencia_max": 1.7,
+  "cuadro_max": 99,
+  "correlacion": 0.947
+ },
+ "cadera izq": {
+  "rango_captura": [
+   2.2,
+   15.8
+  ],
+  "rango_umbral": [
+   6.1,
+   17.7
+  ],
+  "diferencia_media": 3.7,
+  "diferencia_max": 11.7,
+  "cuadro_max": 62,
+  "correlacion": 0.519
+ },
+ "rodilla izq": {
+  "rango_captura": [
+   21.4,
+   44.5
+  ],
+  "rango_umbral": [
+   22.4,
+   44.1
+  ],
+  "diferencia_media": 5.0,
+  "diferencia_max": 15.3,
+  "cuadro_max": 61,
+  "correlacion": 0.642
+ },
+ "pie izq": {
+  "rango_captura": [
+   -10.6,
+   2.2
+  ],
+  "rango_umbral": [
+   -8.6,
+   0.5
+  ],
+  "diferencia_media": 1.0,
+  "diferencia_max": 2.0,
+  "cuadro_max": 68,
+  "correlacion": 0.99
+ },
+ "hombro izq": {
+  "rango_captura": [
+   -11.4,
+   -9.3
+  ],
+  "rango_umbral": [
+   -13.2,
+   -11.4
+  ],
+  "diferencia_media": 1.6,
+  "diferencia_max": 2.3,
+  "cuadro_max": 4,
+  "correlacion": 0.682
+ },
+ "separación brazo izq": {
+  "rango_captura": [
+   -0.5,
+   7.8
+  ],
+  "rango_umbral": [
+   9.8,
+   12.0
+  ],
+  "diferencia_media": 8.0,
+  "diferencia_max": 11.9,
+  "cuadro_max": 114,
+  "correlacion": -0.135
+ },
+ "codo izq": {
+  "rango_captura": [
+   32.5,
+   37.5
+  ],
+  "rango_umbral": [
+   32.4,
+   37.4
+  ],
+  "diferencia_media": 0.1,
+  "diferencia_max": 0.7,
+  "cuadro_max": 2,
+  "correlacion": 0.994
+ },
+ "cadera der": {
+  "rango_captura": [
+   4.0,
+   16.2
+  ],
+  "rango_umbral": [
+   1.9,
+   14.2
+  ],
+  "diferencia_media": 2.8,
+  "diferencia_max": 4.6,
+  "cuadro_max": 0,
+  "correlacion": 0.777
+ },
+ "rodilla der": {
+  "rango_captura": [
+   22.5,
+   41.8
+  ],
+  "rango_umbral": [
+   18.2,
+   35.9
+  ],
+  "diferencia_media": 5.1,
+  "diferencia_max": 8.3,
+  "cuadro_max": 0,
+  "correlacion": 0.677
+ },
+ "pie der": {
+  "rango_captura": [
+   -18.0,
+   8.1
+  ],
+  "rango_umbral": [
+   -16.4,
+   3.1
+  ],
+  "diferencia_media": 1.3,
+  "diferencia_max": 5.1,
+  "cuadro_max": 119,
+  "correlacion": 0.981
+ },
+ "hombro der": {
+  "rango_captura": [
+   -11.2,
+   -8.1
+  ],
+  "rango_umbral": [
+   -9.7,
+   -5.6
+  ],
+  "diferencia_media": 2.0,
+  "diferencia_max": 2.6,
+  "cuadro_max": 66,
+  "correlacion": 0.965
+ },
+ "separación brazo der": {
+  "rango_captura": [
+   2.1,
+   7.0
+  ],
+  "rango_umbral": [
+   12.8,
+   18.9
+  ],
+  "diferencia_media": 11.2,
+  "diferencia_max": 13.2,
+  "cuadro_max": 68,
+  "correlacion": 0.837
+ },
+ "codo der": {
+  "rango_captura": [
+   30.7,
+   34.7
+  ],
+  "rango_umbral": [
+   30.9,
+   34.6
+  ],
+  "diferencia_media": 0.0,
+  "diferencia_max": 0.3,
+  "cuadro_max": 1,
+  "correlacion": 0.996
+ }
+}

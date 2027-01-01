@@ -1,13 +1,13 @@
 import sys;sys.path.insert(0,'/home/claude/scripts')
 from src import *
 from scipy.signal import butter,filtfilt
-def level(S):
+def level(S,ax=1):
     """remove the floor tilt of the capture volume: fit a plane slope to the lowest toe heights along the walk"""
     pts=[]
     for s in'LR':
         t=S.J[s+'toe'];sp=np.linalg.norm(np.gradient(t,axis=0),axis=1)*S.fps
         pts+= [t[i] for i in np.where(sp<.25)[0]]
-    p=np.array(pts);k=np.polyfit(p[:,1],p[:,2],1);a=-np.arctan(k[0]);c,q=np.cos(a),np.sin(a);X=np.array([[1,0,0],[0,c,-q],[0,q,c]]);o=np.array([0,0,k[1]])
+    p=np.array(pts);k=np.polyfit(p[:,ax],p[:,2],1);a=-np.arctan(k[0]);c,q=np.cos(a),np.sin(a);X=np.array([[1,0,0],[0,c,-q],[0,q,c]]) if ax==1 else np.array([[c,0,-q],[0,1,0],[q,0,c]]);o=np.array([0,0,k[1]])
     for d in S.J: S.J[d]=np.einsum('ij,nj->ni',X,S.J[d]-o)
     for d in S.R: S.R[d]=X@S.R[d]
     return np.degrees(a)

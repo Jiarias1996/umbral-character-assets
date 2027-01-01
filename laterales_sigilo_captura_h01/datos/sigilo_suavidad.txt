@@ -1,0 +1,17 @@
+Hips           w    28 acc     514@96 p95    459   src w    28 acc     513 p95    460
+UpperChest     w    20 acc     412@83 p95    304   src w    20 acc     412 p95    308
+Head           w    17 acc     602@81 p95    462   src w    16 acc     602 p95    465
+LeftUpperLeg   w   177 acc    3277@98 p95   1620   src w   170 acc    1948 p95   1514
+LeftLowerLeg   w   304 acc    3333@143 p95   2635   src w   315 acc    3042 p95   2717
+LeftFoot       w   375 acc    9368@108 p95   6082   src w   396 acc    9859 p95   6583
+RightUpperLeg  w   165 acc    3146@24 p95   1730   src w   158 acc    2289 p95   1683
+RightLowerLeg  w   293 acc    3810@72 p95   3252   src w   321 acc    4750 p95   3705
+RightFoot      w   392 acc    9849@36 p95   6455   src w   412 acc   10359 p95   7009
+LeftUpperArm   w    39 acc     640@85 p95    598   src w    28 acc     561 p95    399
+LeftLowerArm   w    44 acc     688@85 p95    618   src w    33 acc     634 p95    533
+RightUpperArm  w    47 acc     655@57 p95    547   src w    31 acc     557 p95    447
+RightLowerArm  w    48 acc     696@98 p95    614   src w    43 acc     708 p95    469
+LeftHand       w    85 acc    1396@90 p95   1046
+RightHand      w    49 acc    1403@31 p95    760
+LeftToes       w   552 acc   13091@107 p95   8621
+RightToes      w   586 acc   13010@34 p95   8815

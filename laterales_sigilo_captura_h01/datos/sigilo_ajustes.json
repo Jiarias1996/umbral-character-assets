@@ -1,0 +1,115 @@
+{
+ "src": "/home/claude/mocap/cmu/136_09.bvh",
+ "a": 800,
+ "b": 1100,
+ "f0": 86,
+ "L": 144,
+ "hz": 9,
+ "aux": {
+  "src": "/home/claude/mocap/100style/Crouched_FW.bvh",
+  "a": 610,
+  "b": 810
+ },
+ "trunk": {
+  "hips": 8,
+  "tho": 38,
+  "neck": 24,
+  "head": 11
+ },
+ "arm": {
+  "cla_dep": 9,
+  "cla_pro": 0,
+  "pron": 14,
+  "wflex": 6,
+  "wdev": 0,
+  "clear": "/home/claude/work/k136_arm.npz"
+ },
+ "leg": {
+  "hscale": 0.9,
+  "pitch_up": 0.8,
+  "pitch_dn": 0.95,
+  "vthr": 0.45,
+  "reach": 0.997,
+  "edges": 1,
+  "knee_bias": 0,
+  "width": 0.16,
+  "toe_land": 1,
+  "swing_free": 1,
+  "to_free": 5,
+  "min_clear": 0.01,
+  "ease_sig": 3,
+  "ease_it": 1,
+  "ease_in": 2,
+  "ease_out": 3,
+  "knee_sigma": 4,
+  "knee_smooth_it": 2,
+  "flat_ease": [
+   8,
+   16,
+   10,
+   20
+  ]
+ },
+ "hand": {
+  "L": {
+   "Thumb": [
+    9,
+    16,
+    19
+   ],
+   "Index": [
+    26,
+    34,
+    17
+   ],
+   "Middle": [
+    31,
+    39,
+    20
+   ],
+   "Ring": [
+    35,
+    42,
+    22
+   ],
+   "Little": [
+    37,
+    44,
+    24
+   ]
+  },
+  "R": {
+   "Thumb": [
+    7,
+    18,
+    21
+   ],
+   "Index": [
+    29,
+    37,
+    19
+   ],
+   "Middle": [
+    35,
+    42,
+    22
+   ],
+   "Ring": [
+    38,
+    44,
+    24
+   ],
+   "Little": [
+    40,
+    46,
+    25
+   ]
+  }
+ },
+ "cyc_heading": 1,
+ "trunk_w": [
+  0.7,
+  0.9,
+  1.0
+ ]
+}

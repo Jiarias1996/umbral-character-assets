@@ -19,7 +19,12 @@ def sl(A,B,w):   # A->B fraction w, per frame
 def frame(y,x):  # columns x,y,z orthonormal, y exact
     y=unit(y);x=unit(x-(x*y).sum(-1,keepdims=True)*y);return np.stack([x,y,np.cross(x,y)],-1)
 # ---------------- source ----------------
-S=Src(cfg['src'],cfg.get('a'),cfg.get('b'));tilt=level(S);smooth(S,cfg.get('hz',9));fps=S.fps;f0,L=cfg['f0'],cfg['L'];n=L+1
+SIDE=cfg.get('dir')=='side';AX=0 if SIDE else 1;f0,L=cfg['f0'],cfg['L'];n=L+1
+def side_heading(path,a,b,f,l):   # facing direction = perpendicular to the travel of the chosen cycle
+    q=Src(path,a,b,heading=np.array([0,-1,0.]));d_=q.J['hips'][f+l]-q.J['hips'][f];lt=(q.J['Lth']-q.J['Rth'])[f:f+l].mean(0);return np.array([d_[1],-d_[0],0])*(1 if d_@lt>0 else -1)
+def cyc_heading(path,a,b,f,l): q=Src(path,a,b,heading=np.array([0,-1,0.]));return q.J['hips'][f+l]-q.J['hips'][f]
+hdg=side_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if SIDE else cyc_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if cfg.get('cyc_heading') else None
+S=Src(cfg['src'],cfg.get('a'),cfg.get('b'),heading=hdg);tilt=level(S,AX);smooth(S,cfg.get('hz',9));fps=S.fps
 E=int(.35*fps)
 if 'toes' not in cfg: pass
 J,R=S.J,S.R
@@ -43,7 +48,7 @@ tr=cfg.get('trunk',dict(hips=0,tho=2,neck=4,head=2))
 hipsR,mh=depitch(hipsR,tr['hips']);tho,mt=depitch(tho,tr['tho'])
 neckR,_=depitch(R['neck1'] if S.kind=='cmu' else R['neck'],tr['neck']);headR,_=depitch(R['head'],tr['head'])
 T['Hips']=hipsR@RR[I['Hips']]
-for b,w in(('Spine',.30),('Chest',.68),('UpperChest',1.0)): T[b]=sl(hipsR,tho,np.full(len(tho),w))@RR[I[b]]
+for b,w in zip(('Spine','Chest','UpperChest'),cfg.get('trunk_w',(.30,.68,1.0))): T[b]=sl(hipsR,tho,np.full(len(tho),w))@RR[I[b]]
 T['Neck']=neckR@RR[I['Neck']];T['Head']=headR@RR[I['Head']]
 # ---- arms ----
 SRC={}
@@ -53,6 +58,8 @@ for s in'LR':
 # ---------------- helper: secondary capture (100STYLE) phase-matched, for the joints CMU did not record ----------------
 def heel_strikes(JJ,fp):
     from scipy.signal import find_peaks
+    if SIDE:   # side step: feet farthest apart = phase 0, feet together = phase .5
+        q=(JJ['Lft']-JJ['Rft'])[:,0];return {'L':find_peaks(q,distance=int(.35*fp),prominence=.12)[0],'R':find_peaks(-q,distance=int(.35*fp),prominence=.12)[0]}
     return {s:find_peaks(-(JJ[s+'ft']-JJ['hips'])[:,1],distance=int(.6*fp),prominence=.12)[0] for s in'LR'}
 HS0=heel_strikes(J,fps)
 def phase(ev,t):   # continuous gait phase, L strike = integer, R strike = .5
@@ -60,7 +67,7 @@ def phase(ev,t):   # continuous gait phase, L strike = integer, R strike = .5
     return np.interp(t,x,ph)+np.where(t<x[0],(t-x[0])/(x[1]-x[0])*.5,0)+np.where(t>x[-1],(t-x[-1])/(x[-1]-x[-2])*.5,0)
 AUX=None
 if cfg.get('aux'):
-    A=Src(cfg['aux']['src'],cfg['aux']['a'],cfg['aux']['b']);smooth(A,6);ea=heel_strikes(A.J,A.fps);pa=phase(ea,np.arange(A.n));lo=ea['L'][0];q0=pa[lo]
+    A=Src(cfg['aux']['src'],cfg['aux']['a'],cfg['aux']['b'],heading=side_heading(cfg['aux']['src'],cfg['aux']['a'],cfg['aux']['b'],0,cfg['aux']['b']-cfg['aux']['a']-1) if SIDE else None);smooth(A,6);ea=heel_strikes(A.J,A.fps);pa=phase(ea,np.arange(A.n));lo=ea['L'][0];q0=pa[lo]
     AUX={}
     grid=np.linspace(0,1,101)
     for s in'LR':
@@ -122,19 +129,22 @@ Q={s:close(FOOT[s]['Q']) for s in'LR'};kh={s:KH[s][idx]+w[:,None]*(KH[s][idx[0]]
 toeb={s:FOOT[s]['toe'][idx]+w*(FOOT[s]['toe'][idx[0]]-FOOT[s]['toe'][idx[-1]]) for s in'LR'}
 def cpos(p,keepy=True):
     p=p[idx].copy();d=p[-1]-p[0]
-    if keepy: d=d*[1,0,1]
+    if keepy: d=d*([0,1,1] if SIDE else [1,0,1])
     p=p-w[:,None]*d;ramp=w[:,None]*(p[-1]-p[0]);return seam(p-ramp)+ramp
-hp=cpos((J['Lth']+J['Rth'])/2);O=np.array([hp[:,0].mean(),hp[0,1],0]);travel=(hp[0,1]-hp[-1,1])*scv[1]
+hp=cpos((J['Lth']+J['Rth'])/2);O=np.array([hp[0,0],hp[:,1].mean(),0]) if SIDE else np.array([hp[:,0].mean(),hp[0,1],0]);TV=np.zeros(3);TV[AX]=(hp[-1,AX]-hp[0,AX])*scv[AX];travel=abs(TV[AX])
 hip_s=(hp-O)*scv*np.array([1,1,cfg['leg'].get('bob',1.0)]) if 'bob' not in cfg['leg'] else np.c_[((hp-O)*scv)[:,:2],((hp-O)[:,2].mean()+((hp-O)[:,2]-(hp-O)[:,2].mean())*cfg['leg']['bob'])*sc]
 ank={s:(cpos(J[s+'ft'])-O)*scv for s in'LR'}
 # the stride of both feet must equal the pelvis travel in the loop
-for s in'LR': d=(ank[s][0,1]-ank[s][-1,1])-travel;ank[s][:,1]+=w*d
+for s in'LR': d=(ank[s][0,AX]-ank[s][-1,AX])+TV[AX];ank[s][:,AX]+=w*d
 # ---------------- target foot geometry ----------------
 def sole(F):
     k=(W[:,I[F+'Foot']]+W[:,I[F+'Toes']]>.5)&(V[:,2]<.05);v=V[k];wt=W[k][:,I[F+'Toes']]>.5;P=[];tt=[]
     for y in np.arange(v[:,1].min(),v[:,1].max(),.012):
         q=(v[:,1]>=y)&(v[:,1]<y+.012)
         if q.sum(): i=np.where(q)[0][v[q,2].argmin()];P.append([hd(F+'Foot')[0],v[i,1],v[i,2]]);tt.append(v[i,1]<hd(F+'Toes')[1])
+        if q.sum() and cfg['leg'].get('edges'):   # inner and outer border of the sole, for side steps and rolled feet
+            z0=v[q,2].min()
+            for e_ in(v[q&(v[:,2]<z0+.012),0].min(),v[q&(v[:,2]<z0+.012),0].max()): P.append([e_,v[i,1],z0]);tt.append(v[i,1]<hd(F+'Toes')[1])
     return np.array(P),np.array(tt)
 OUT={};EV={}
 width=cfg['leg']['width'];mid=(hd('LeftUpperLeg')[0]+hd('RightUpperLeg')[0])/2
@@ -145,12 +155,12 @@ for s in'LR':
     F=full[s];a=ank[s];P,tt=sole(F);A0=hd(F+'Foot');B0=hd(F+'Toes');q=Q[s];pit=np.degrees(np.arcsin(np.clip(-q[:,2,1],-1,1)))
     vy=np.gradient(a,axis=0)*fps;  # source ankle velocity (scaled)
     # stance = from heel strike (ankle forward speed collapses after the toe-up peak) to toe off (toe tip leaves)
-    tip=(cpos(J[s+'toe'])-O)*scv;tv=np.linalg.norm(np.gradient(np.r_[tip[:L],tip[:1]+[0,-travel,0]],axis=0),axis=1)*fps;av=np.linalg.norm(vy,axis=1)
+    tip=(cpos(J[s+'toe'])-O)*scv;tv=np.linalg.norm(np.gradient(np.r_[tip[:L],tip[:1]+TV],axis=0),axis=1)*fps;av=np.linalg.norm(vy,axis=1)
     st=np.minimum(av,tv)<cfg['leg'].get('vthr',.55);rr=[r for r in runs(st) if r[1]>cfg['leg'].get('min_stance',.35)*fps];EV[s]=[]
     posR=q.copy();toe=np.zeros(n);pos=np.full((n,3),np.nan)
     stance=[]
     for(i0,ln) in rr:
-        k=(i0+np.arange(ln))%L;p=pit[k];ff=next((i for i in range(ln) if p[i]<2.5),0);ho=ln-1
+        k=(i0+np.arange(ln))%L;p=pit[k];ff=next((i for i in range(ln) if (abs(p[i]) if cfg['leg'].get('toe_land') else p[i])<2.5),0);ho=ln-1
         while ho>0 and p[ho]<-4.0: ho-=1
         EV[s].append((i0,ff,ho,ln));stance.append((i0,ln,ff,ho))
     OUT[s]=dict(st=stance,A0=A0,B0=B0,P=P,tt=tt,pit=pit)
@@ -159,7 +169,7 @@ def smoothstep(x): x=np.clip(x,0,1);return x*x*(3-2*x)
 for s in'LR':
     o=OUT[s];F=full[s];q=Q[s];flatw=np.zeros(L)
     for i0,ln,ff,ho in o['st']:
-        for k in range(-2,ln+2):
+        for k in (range(-12,ln+14) if cfg['leg'].get('toe_land') else range(-2,ln+2)):
             fe=cfg['leg'].get('flat_ease',[5,10,6,12]);u=min(smoothstep((k-ff+fe[0])/fe[1]),smoothstep((ho+fe[2]-k)/fe[3]));flatw[(i0+k)%L]=max(flatw[(i0+k)%L],u)
     flatw=np.r_[flatw,flatw[0]];y=np.degrees(np.arctan2(-q[:,0,1],q[:,1,1]));y=np.unwrap(y,period=360)
     lev=rz(y*cfg['leg'].get('toeout_gain',1.0)+cfg['leg'].get('toeout_add',0)*(1 if s=='L' else -1))
@@ -194,26 +204,26 @@ for s in'LR':
         # rolling without slipping: the lowest sole points (soft weights) are fixed on the floor
         for k in range(1,ln):
             m=(pts[k][:,2]+pts[k-1][:,2])/2;ww=np.exp(-(m-m.min())/.0015);ww/=ww.sum();d=(ww[:,None]*(pts[k-1]-pts[k])).sum(0);rel[k]=rel[k-1]+[d[0],d[1],0]
-        m0=(ff+ho)//2;wrap=np.array([0,-travel,0])*((i0+m0)//L);anc=a[(i0+m0)%L]+wrap;rel=rel-rel[min(m0,ln-1)]
+        m0=(ff+ho)//2;wrap=TV*((i0+m0)//L);anc=a[(i0+m0)%L]+wrap;rel=rel-rel[min(m0,ln-1)]
         tr_=np.c_[anc[0]+rel[:,0],anc[1]+rel[:,1],z];ends.append((i0,ln,tr_))
     o['ends']=ends;o['a']=a
 # lateral placement: captured step-to-step variation kept, mean step width set for this body
 sepx=OUT['L']['c']-OUT['R']['c'];ctr=(OUT['L']['c']+OUT['R']['c'])/2
 for s in'LR':
-    o=OUT[s];dx=(mid+(1 if s=='L' else -1)*width/2)-o['c'];a=o['a'];a[:,0]+=dx
+    o=OUT[s];dx=(1 if s=='L' else -1)*cfg['leg'].get('side_add',0) if SIDE else (mid+(1 if s=='L' else -1)*width/2)-o['c'];a=o['a'];a[:,0]+=dx
     for _,_,t in o['ends']: t[:,0]+=dx
-    full_=np.zeros((L,3));a2=lambda i:a[i%L]+np.array([0,-travel,0])*(i//L)
+    full_=np.zeros((L,3));a2=lambda i:a[i%L]+TV*(i//L)
     E_=o['ends'];m=len(E_)
     for j,(i0,ln,t) in enumerate(E_):
-        for k in range(ln): full_[(i0+k)%L]=t[k]-np.array([0,-travel,0])*((i0+k)//L)
-        i1,ln1,t1=E_[(j+1)%m];nx=i1+(L if (j+1)==m else 0);t1=t1+(np.array([0,-travel,0]) if (j+1)==m else 0)
+        for k in range(ln): full_[(i0+k)%L]=t[k]-TV*((i0+k)//L)
+        i1,ln1,t1=E_[(j+1)%m];nx=i1+(L if (j+1)==m else 0);t1=t1+(TV if (j+1)==m else 0)
         s0=i0+ln-1;s1=nx;D=s1-s0
         # swing: captured path + Hermite blend of the residual at both ends (position and velocity continuous)
         e0=t[-1]-a2(s0);e1=t1[0]-a2(s1);v0=(t[-1]-t[-3])/2-(a2(s0)-a2(s0-2))/2;v1=(t1[2]-t1[0])/2-(a2(s1+2)-a2(s1))/2
         for k in range(1,D):
             x=k/D;h00=2*x**3-3*x**2+1;h10=x**3-2*x**2+x;h01=-2*x**3+3*x**2;h11=x**3-x**2
-            full_[(s0+k)%L]=a2(s0+k)+h00*e0+h10*D*v0+h01*e1+h11*D*v1-np.array([0,-travel,0])*((s0+k)//L)
-    o['ank']=np.r_[full_,full_[:1]+[0,-travel,0]]
+            full_[(s0+k)%L]=a2(s0+k)+h00*e0+h10*D*v0+h01*e1+h11*D*v1-TV*((s0+k)//L)
+    o['ank']=np.r_[full_,full_[:1]+TV]
     # floor clearance in swing
     cl=np.array([solepts(o,i)[:,2].min()+o['ank'][i,2] for i in range(n)]);o['clear']=cl
     # the sole keeps a real clearance in swing (toe ~1.5 cm off the floor at mid swing), eased from toe-off and into contact
@@ -274,7 +284,7 @@ if cfg['leg'].get('swing_free'):
         # landing and toe-off: ease the velocity change over a few frames (the planted part of the stance is not touched)
         sg_=cfg['leg'].get('ease_sig',4);core=np.zeros(L);e0_,e1_=cfg['leg'].get('ease_in',4),cfg['leg'].get('ease_out',4)
         for i0,ln,ff,ho in OUT[s]['st']: core[(i0+np.arange(e0_,ln-e1_))%L]=1
-        core=gf(core,2,mode='wrap');ramp=np.outer(np.arange(n)/L,[0,-travel,0]);B_=(A-ramp)[:L]
+        core=gf(core,2,mode='wrap');ramp=np.outer(np.arange(n)/L,TV);B_=(A-ramp)[:L]
         for _ in range(cfg['leg'].get('ease_it',3)): B_=gf(B_,sg_,axis=0,mode='wrap')*(1-core[:,None])+B_*core[:,None]
         A=np.r_[B_,B_[:1]]+ramp;cl=np.array([solepts(OUT[s],i)[:,2].min()+A[i,2] for i in range(n)]);A[:,2]+=np.maximum(-cl,0);OUT[s]['ank']=A
 pel_h={s:pel+np.einsum('nij,j->ni',DR,hipoff[s]) for s in'LR'}
@@ -295,7 +305,7 @@ for s in'LR':
             prev=prev@rel@m;T[b]=prev;pb=b
 for b in('WeaponSocket_L','WeaponSocket_R'): p=N[par[I[b]]];T[b]=T[p]@(RR[I[p]].T@RR[I[b]])
 # ---------------- FK -> heads ----------------
-T['Root']=np.tile(RR[I['Root']],(n,1,1));rootp=np.c_[np.zeros(n),-np.arange(n)/L*travel,np.zeros(n)]
+T['Root']=np.tile(RR[I['Root']],(n,1,1));rootp=np.outer(np.arange(n)/L,TV)
 G=np.stack([T[b] for b in N],1);HD=np.zeros((n,len(N),3))
 hc=(hd('LeftUpperLeg')+hd('RightUpperLeg'))/2
 for i,b in enumerate(N):
@@ -307,15 +317,15 @@ for s in'LR': print(s,'IK err mm',np.abs(HD[:,I[full[s]+'Foot']]-OUT[s]['ank']).
 print('tilt',tilt,'scale',sc,'travel',travel,'v',travel/L*fps,'dz',best,'drop',need.min(),'mean hips/tho',mh.round(1),mt.round(1))
 # source, loop-closed and shifted, for the comparison figure
 SJ={k:J[k][idx]-O for k in J};
-_ts=hp[0,1]-hp[-1,1]
+_ts=np.array([0,0,0.]);_ts[AX]=hp[-1,AX]-hp[0,AX]
 def cj(p):
-    p=p[idx]-O;d=p[-1]-p[0]-np.array([0,-_ts,0]);return p-w[:,None]*d
-np.savez(sys.argv[2],**{'ref_'+k:cj(J[k]) for k in J},**{'refR_'+k:close(R[k]) for k in('hips','sp3','head','Lft','Rft','Lhand','Rhand')},ref_travel=_ts,names=N,G=G,H=HD,fps=fps,travel=travel,scale=sc,**{'src_'+k:v for k,v in SJ.items()},**{'srcR_'+k:R[k][idx] for k in R},ev=json.dumps({s:[[int(x) for x in e] for e in EV[s]] for s in'LR'}),hl=HS0['L']-f0,hr=HS0['R']-f0)
+    p=p[idx]-O;d=p[-1]-p[0]-_ts;return p-w[:,None]*d
+np.savez(sys.argv[2],**{'ref_'+k:cj(J[k]) for k in J},**{'refR_'+k:close(R[k]) for k in('hips','sp3','head','Lft','Rft','Lhand','Rhand')},ref_travel=abs(_ts[AX]),TV=TV,ref_TV=_ts,names=N,G=G,H=HD,fps=fps,travel=travel,scale=sc,**{'src_'+k:v for k,v in SJ.items()},**{'srcR_'+k:R[k][idx] for k in R},ev=json.dumps({s:[[int(x) for x in e] for e in EV[s]] for s in'LR'}),hl=HS0['L']-f0,hr=HS0['R']-f0)
 if 'dbg' in cfg or len(sys.argv)>3:
     for s in'LR':
         F=full[s];a,b,c=HD[:,I[F+'UpperLeg']],HD[:,I[F+'LowerLeg']],HD[:,I[F+'Foot']];k=ang(b-a,c-b);rs=np.linalg.norm(c-a,axis=1)/(LT[F]+LS[F]);hs=(J[s+'ft']-J[s+'th'])[idx];r0=np.linalg.norm(hs,axis=1)/leg_s
         print(s,'f:kneeS/kneeT reachS/T dyS*sc/dyT dzS/dzT')
         for f in range(0,min(n,132),6): print(f"{f}:{kn_src[s][f]:.0f}/{k[f]:.0f} {r0[f]:.2f}/{rs[f]:.2f} {hs[f,1]*sc:.2f}/{(c-a)[f,1]:.2f} {hs[f,2]*sc:.2f}/{(c-a)[f,2]:.2f}",end=' | ')
         print()
-    print('leg',leg_s,leg_t,'src thigh/shank',np.median(np.linalg.norm(J['Lsh']-J['Lth'],axis=1)),np.median(np.linalg.norm(J['Lft']-J['Lsh'],axis=1)),LT,LS,'src hipH',J['Lth'][:,2].mean(),'ank',np.median(J['Lft'][FOOT['L']['flat'],2]))
+    sys.exit();print('leg',leg_s,leg_t,'src thigh/shank',np.median(np.linalg.norm(J['Lsh']-J['Lth'],axis=1)),np.median(np.linalg.norm(J['Lft']-J['Lsh'],axis=1)),LT,LS,'src hipH',J['Lth'][:,2].mean(),'ank',np.median(J['Lft'][FOOT['L']['flat'],2]))
     for s in'LR': print(s,'sole',[(round(float(p[1]-OUT[s]['A0'][1]),3),round(float(p[2]),3)) for p in OUT[s]['P']],'pitch@HS',[round(float(OUT[s]['pitch'][(e[0])%L]),1) for e in EV[s]],'max',OUT[s]['pitch'].max().round(1),OUT[s]['pitch'].min().round(1),'yaw',FOOT[s]['yaw'])

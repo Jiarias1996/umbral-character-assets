@@ -18,3 +18,7 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 ## Carrera
 
 `render_run.py` y `video_run.py` arman los cuadros y el video de `carrera_captura_h01`. El resto del proceso es el mismo de la caminata.
+
+## Laterales y sigilo
+
+`dirscan.py` mide los ciclos por dirección de avance, `one.sh` hace el proceso completo de un movimiento (`sl`, `sr`, `k136`; sus ajustes están en `laterales_sigilo_captura_h01/datos`), `glbcheck.py` reproduce el GLB sin Blender y `render_ls.py` con `video_ls.py` arman los videos.
