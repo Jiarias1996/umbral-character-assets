@@ -51,11 +51,14 @@ if S.get('threads'): sc.render.threads_mode='FIXED';sc.render.threads=S['threads
 upd=None
 if S.get('prop'):   # weapon in the hand, moved by the WeaponSocket_R bone; the pose comes straight from the npz
     import props2
-    PR=props2.make(S['prop']);NN=[str(x) for x in d['names']];wi=NN.index('WeaponSocket_R');AR=np.array(ob.matrix_world)
+    PR=props2.make(S['prop']) if S['prop']!='none' else [];EX={q:props2.make(q)[0] for q in('cargador','cartucho')};[setattr(o,'hide_render',True) for o in EX.values()];NN=[str(x) for x in d['names']];wi=NN.index('WeaponSocket_R');AR=np.array(ob.matrix_world)
     for o in PR: o.hide_render=who=='A'
     def prop(f):
         M=np.eye(4);M[:3,:3]=d['G'][f,wi];M[:3,3]=d['H'][f,wi]
-        for i,o in enumerate(PR): o.matrix_world=Matrix(M.tolist())@Matrix.Translation((0,float(d['slide'][f]) if i==1 and S['prop']=='shotgun' else 0,0))
+        for i,o in enumerate(PR): o.matrix_world=Matrix(M.tolist())@Matrix.Translation((0,float(d['slide'][f]) if i==1 else 0,0))
+        for q,o in EX.items():
+            o.hide_render=who=='A' or not('obj' in d.files and str(d['obj'][f])==q)
+            if not o.hide_render: m=np.eye(4);m[:3,:3]=d['objR'][f];m[:3,3]=d['objP'][f];o.matrix_world=Matrix(m.tolist())
 if who!='C': me.hide_render=True;me.hide_viewport=True
 if who=='C' and S.get('prop'):
     ob.animation_data_clear();BN=ob.data.bones;rest={b.name:np.array(b.matrix_local) for b in BN};par={b.name:b.parent.name if b.parent else None for b in BN}

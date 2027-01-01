@@ -1,0 +1,172 @@
+{
+ "hueso_del_arma": "WeaponSocket_R",
+ "ejes": "+Y canon, +Z arriba, origen en la empunadura",
+ "acciones": {
+  "Shotgun_Aim_Pump": {
+   "duracion_s": 0.55,
+   "corredera_atras_s": 0.233,
+   "nota": "El guardamano corre hasta 9,5 cm hacia atras siguiendo la mano izquierda",
+   "guardamano_m_60fps": [
+    -0.0,
+    -0.0,
+    -0.0001,
+    -0.0019,
+    -0.006,
+    -0.012,
+    -0.0198,
+    -0.0293,
+    -0.0405,
+    -0.0528,
+    -0.0653,
+    -0.0769,
+    -0.0858,
+    -0.092,
+    -0.095,
+    -0.0941,
+    -0.089,
+    -0.0804,
+    -0.0691,
+    -0.0557,
+    -0.0414,
+    -0.0273,
+    -0.0145,
+    -0.0047,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  "Shotgun_Aim_Fire": {
+   "duracion_s": 0.45,
+   "disparo_s": 0.0
+  },
+  "Pistol_Aim_Fire": {
+   "duracion_s": 0.5,
+   "disparo_s": 0.0,
+   "corredera_m_60fps": [
+    -0.0,
+    -0.0279,
+    -0.038,
+    -0.038,
+    -0.0228,
+    -0.0076,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  "Pistol_Aim_Reload": {
+   "duracion_s": 1.667,
+   "suelta_cargador_s": 0.15,
+   "cargador_entra_s": 0.892,
+   "cargador_en_la_mano": {
+    "hueso": "WeaponSocket_L",
+    "visible_desde_s": 0.5,
+    "visible_hasta_s": 0.892,
+    "matriz_en_el_hueso": [
+     [
+      -0.0,
+      0.2402,
+      0.9707,
+      0.0951
+     ],
+     [
+      0.9471,
+      0.3116,
+      -0.0771,
+      0.0041
+     ],
+     [
+      -0.321,
+      0.9194,
+      -0.2275,
+      0.0135
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "nota": "No tira de la corredera: la recarga es con bala en recamara"
+  },
+  "Shotgun_Aim_Load": {
+   "duracion_s": 1.7,
+   "cartucho_en_la_mano": {
+    "hueso": "WeaponSocket_L",
+    "visible_desde_s": 0.667,
+    "visible_hasta_s": 1.325,
+    "matriz_en_el_hueso": [
+     [
+      0.0,
+      -0.0,
+      1.0,
+      0.0249
+     ],
+     [
+      0.5665,
+      0.824,
+      0.0,
+      0.0256
+     ],
+     [
+      -0.824,
+      0.5665,
+      -0.0,
+      0.0077
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "nota": "Un cartucho por repeticion"
+  },
+  "Pistol_Raise": {
+   "duracion_s": 0.5
+  },
+  "Pistol_Lower": {
+   "duracion_s": 0.5166666666666667
+  },
+  "Shotgun_Raise": {
+   "duracion_s": 0.45
+  },
+  "Shotgun_Lower": {
+   "duracion_s": 0.55
+  }
+ }
+}

@@ -1,0 +1,1 @@
+cd /home/claude/work;P="/home/claude/bpyenv/bin/python -I"; for k in c0702 r0907 sl sr k136 j55 j57 t17 t19 w17 w19 u1l u1r v4l v4r id; do $P ../scripts/polish.py $k.npz P/$k.npz > /tmp/pl_$k.txt & done; $P ../scripts/polish.py ss.npz P/ss.npz '{"cyc":0,"hold":[60,120]}' >/tmp/pl_ss.txt; wait

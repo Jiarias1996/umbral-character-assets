@@ -42,3 +42,7 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 ## Armas
 
 `arma.py` lleva los diecinueve movimientos a pistola y escopeta (ajustes en `armas.json`), `arma_actions.py` arma levantar, bajar, disparar, bombear y recargar, `armshot.py` da láminas rápidas, `armcol.py`, `armjoin.py` y `armcmp.py` miden choques, empalmes, suavidad y parecido con la persona armada, `deliver3.py`, `glbcheck_armas.py` y `glbjoin_armas.py` arman y verifican los GLB, `props2.py` hace las armas de prueba, y `seqarm.py`, `render_am.py`, `video_am.py` y `sheet_am.py` arman el video y la lámina.
+
+## Pulido
+
+`pulido_fuentes.sh` y `pulido_clips.sh` rehacen todo: `polish.py` ajusta las rodillas de cada toma contra la captura, `spread.py` separa las piernas, `finish.py` suaviza el pie en el aire, `armclear4.py` con `armpost2.py` despejan los brazos, y después corren `compose.py`, `trans.py`, `turns.py` y `turns180.py`. `qa.py`, `slip.py` y `legcol.py` comparan antes y después. `seqpol.py`, `render_pol.py` y `video_pol.py` arman el video.

@@ -1,0 +1,39 @@
+Shotgun_Aim_Turn_Right_90.npz arma-cabeza 7@106 | culata a 63..65 mm
+Shotgun_Aim_Fire.npz arma-cabeza 7@26 | culata a 61..66 mm
+Shotgun_Low_Run_Stop.npz antebrazo L-cuerpo 10@31 | culata a -106..207 mm
+Shotgun_Low_Walk_Start.npz  | culata a 86..93 mm
+Shotgun_Aim_Walk.npz arma-cabeza 6@97 | culata a 64..66 mm
+Shotgun_Aim_Idle.npz arma-cabeza 4@286 | culata a 65..65 mm
+Shotgun_Low_Run_To_Walk.npz antebrazo L-cuerpo 11@63 | culata a -112..209 mm
+Shotgun_Aim_Walk_Start.npz arma-cabeza 7@199 | culata a 63..65 mm
+Shotgun_Low_Walk_Stop.npz  | culata a 88..93 mm
+Shotgun_Aim_Load.npz  | culata a 57..65 mm
+Shotgun_Low_Stealth.npz  | culata a -90..-84 mm
+Shotgun_Aim_Walk_Stop.npz arma-cabeza 14@198 | culata a 65..67 mm
+Shotgun_Low_Walk_To_Run.npz  | culata a -98..196 mm
+Shotgun_Aim_Pump.npz arma-cabeza 11@56 | culata a 59..66 mm
+Shotgun_Low_Strafe_Left.npz  | culata a 87..90 mm
+Shotgun_Aim_Walk_Turn_Left_180.npz arma-cabeza 11@279 | culata a 62..66 mm
+Shotgun_Low_Walk_Turn_Left_180.npz  | culata a 89..93 mm
+Shotgun_Aim_Stealth.npz  | culata a 55..55 mm
+Shotgun_Low_Strafe_Right.npz  | culata a 89..92 mm
+Shotgun_Aim_Walk_Turn_Left_90.npz arma-cabeza 7@140 | culata a 64..66 mm
+Shotgun_Low_Walk_Turn_Left_90.npz  | culata a 88..95 mm
+Shotgun_Aim_Strafe_Left.npz arma-cabeza 7@105 | culata a 65..65 mm
+Shotgun_Low_Turn_Left_180.npz  | culata a 88..92 mm
+Shotgun_Low_Walk_Turn_Right_180.npz  | culata a 89..93 mm
+Shotgun_Aim_Walk_Turn_Right_180.npz arma-cabeza 12@299 | culata a 63..67 mm
+Shotgun_Aim_Strafe_Right.npz arma-cabeza 9@105 | culata a 65..65 mm
+Shotgun_Low_Turn_Left_90.npz  | culata a 90..92 mm
+Shotgun_Low_Walk_Turn_Right_90.npz  | culata a 89..93 mm
+Shotgun_Aim_Walk_Turn_Right_90.npz arma-cabeza 7@98 | culata a 64..66 mm
+Shotgun_Aim_Turn_Left_180.npz arma-cabeza 7@120 | culata a 62..65 mm
+Shotgun_Low_Turn_Right_180.npz  | culata a 91..96 mm
+Shotgun_Lower.npz  | culata a 65..105 mm
+Shotgun_Low_Idle.npz  | culata a 90..94 mm
+Shotgun_Aim_Turn_Left_90.npz arma-cabeza 15@24 | culata a 64..65 mm
+Shotgun_Low_Turn_Right_90.npz  | culata a 90..92 mm
+Shotgun_Raise.npz arma-cabeza 4@46 | culata a 65..104 mm
+Shotgun_Low_Run.npz  | culata a 155..209 mm
+Shotgun_Aim_Turn_Right_180.npz arma-cabeza 13@146 | culata a 63..65 mm
+Shotgun_Low_Walk.npz  | culata a 89..94 mm

@@ -29,6 +29,9 @@ OPEN=F_(Thumb=[5,5,5,0,10],Index=[18,20,12],Middle=[22,24,14],Ring=[24,26,16],Li
 def zero(o,n,k=10):
     """exact stance at both ends"""
     return smooth(np.arange(n+1)/k)*smooth((n-np.arange(n+1))/k)
+def inhand(o,kind,f_ref,pos,vis,n,Rl=np.eye(3)):
+    """an object held by the left hand: placed in the weapon at frame f_ref and carried by the hand on the frames vis"""
+    HR,hp=o['hL'];R,p=o['W'];M=R[f_ref]@Rl;q=p[f_ref]+R[f_ref]@np.array(pos,float);A=HR[f_ref].T@M;b=HR[f_ref].T@(q-hp[f_ref]);return dict(obj=kind,objR=HR@A,objP=hp+np.einsum('nij,j->ni',HR,b),objV=(np.arange(n+1)>=vis[0])&(np.arange(n+1)<=vis[1]))
 def make(nm):
     ext={}
     if nm in('Pistol_Raise','Pistol_Lower','Shotgun_Raise','Shotgun_Lower'):
@@ -47,18 +50,26 @@ def make(nm):
         # left hand: points in the weapon frame near the weapon, in the trunk frame at the belt
         R,p=o['W'];A0=o['left'][1];wp=lambda q:p+np.einsum('nij,j->ni',R,np.array(q,float));belt=b.H[:,I['Hips']]+np.einsum('nij,j->ni',b.G[:,I['Hips']]@RR[I['Hips']].T,[.17,-.17,.11]);port0,port1=wp([-.01,.07,-.055]),wp([0,.115,-.03])
         K=[(0,wp(o['left'][0])),(12,wp(o['left'][0])),(30,wp([-.06,.20,-.10])),(61,belt),(75,belt),(90,belt+np.einsum('nij,j->ni',Z,[.05,-.19,.10])),(105,wp([-.06,.09,-.15])),(118,port0),(132,port1),(146,wp([-.05,.20,-.06])),(160,wp(o['left'][0])),(168,wp(o['left'][0]))]
-        kt=[x[0] for x in K];W=np.stack([PchipInterpolator(kt,np.eye(len(K))[i])(t) for i in range(len(K))],1);pos=gf(sum(W[:,i:i+1]*K[i][1] for i in range(len(K))),3,axis=0,mode='nearest');ez=zero(o,n,10)[:,None];pos=pos*ez+wp(o['left'][0])*(1-ez)
+        kt=[x[0] for x in K];W=np.stack([PchipInterpolator(kt,np.eye(len(K))[i])(t) for i in range(len(K))],1);W=W/W.sum(1,keepdims=True);pos=gf(sum(W[:,i:i+1]*K[i][1] for i in range(len(K))),3,axis=0,mode='nearest');ez=zero(o,n,10)[:,None];pos=pos*ez+wp(o['left'][0])*(1-ez)
         grip=R@A0;pb=b.G[:,I['Hips']]@RR[I['Hips']].T@lhand_w([-.75,.55,.1],[-.1,-.35,-.9]);pp=R@lhand([.0,.0,1],[.55,.8,.1]);w1=smooth((t-14)/40)*(1-smooth((t-78)/32));w2=smooth((t-78)/32)*(1-smooth((t-132)/26));Q=sl(sl(grip,pb,w1),pp,w2);o['hL']=handof('L',Q,pos);o['free']=1.
         g=smooth((t-10)/14)*(1-smooth((t-148)/12));cl=smooth((t-58)/10)*(1-smooth((t-126)/8));o['fL']={k:np.atleast_2d(FORE[k])*(1-g)[:,None]+(np.atleast_2d(OPEN[k])*(1-cl)[:,None]+np.atleast_2d(HOLD[k])*cl[:,None])*g[:,None] for k in FORE}
-        pl=np.einsum('nij,j->ni',Z,unit(np.array([.9,.0,-.45])));o['pL']=unit(o['pL']*(1-m)[:,None]+pl*m[:,None]);o['Head']=o['Head']@ex(np.c_[14*m,0*m,-6*m]);o['Neck']=o['Neck']@ex(np.c_[5*m,0*m,0*m]);ww=smooth((t-30)/14)*(1-smooth((t-112)/14));o['fR']=fing(TRIG,GR,smooth(t/12)*smooth((168-t)/12));return b,o,ext
+        pl=np.einsum('nij,j->ni',Z,unit(np.array([.9,.0,-.45])));o['pL']=unit(o['pL']*(1-m)[:,None]+pl*m[:,None]);o['Head']=o['Head']@ex(np.c_[14*m,0*m,-6*m]);o['Neck']=o['Neck']@ex(np.c_[5*m,0*m,0*m]);ext.update(inhand(o,'cartucho',int(118*n/168),[-.004,.098,-.034],(int(66*n/168),int(131*n/168)),n));o['fR']=fing(TRIG,GR,smooth(t/12)*smooth((168-t)/12));return b,o,ext
     if nm in('Pistol_Aim_Fire','Pistol_Aim_Reload'):
         u=ual('Pistol_Shoot' if 'Fire' in nm else 'Pistol_Reload');n=u['n'];n=60 if 'Fire' in nm else n;b=Mixed(n);o=stance(b,'Pistol_Aim');e=zero(o,n,3 if 'Fire' in nm else 12);c=lambda a:a[:n+1];Z=Rz(b.lt);k=.9 if 'Reload' in nm else .8;h=lambda r:Z@ex(lg(c(r))*e[:,None]*(.72 if 'Fire' in nm else 1.))@tr(Z)
         HL,pL0=lefthand(o);R,p=o['W'];l0=pL0-p;dR=h(u['dR']);p2=p+np.einsum('nij,nj->ni',Z,c(u['dp'])*e[:,None])*k;o['W']=(dR@R,p2)
-        if 'Reload' in nm:
-            r=np.einsum('nij,nj->ni',Z,c(u['rel'])*e[:,None])*.92;o['hL']=(h(u['dL'])@HL,p2+np.einsum('nij,nj->ni',dR,l0+r));o['free']=1.;a=np.linalg.norm(c(u['rel']),axis=1);g=np.clip(a/.12,0,1)*e;t=np.arange(n+1);cl=np.maximum(smooth((t-50)/14)*(1-smooth((t-92)/8)),smooth((t-104)/10)*(1-smooth((t-142)/10)));o['fL']={k:np.atleast_2d(SUP[k])*(1-g)[:,None]+(np.atleast_2d(OPEN[k])*(1-cl)[:,None]+np.atleast_2d(HOLD[k])*cl[:,None])*g[:,None] for k in SUP}
+        if 'Reload' in nm:   # the gun moves as in the library; the left hand is keyed: magazine out, belt, magazine in, grip
+            t=np.arange(n+1);R,p=o['W'];A0=R.transpose(0,2,1)@HL;wp=lambda q:p+np.einsum('nij,j->ni',R,np.array(q,float));dn=np.array([0,-.242,-.97]);mw=np.array([0,-.036,-.088]);Hb=b.G[:,I['Hips']]@RR[I['Hips']].T;belt=b.H[:,I['Hips']]+np.einsum('nij,j->ni',Hb,[.17,-.17,.11]);g0=np.einsum('nji,nj->ni',R,pL0-(o['W'][1]*0+p2-np.einsum('nij,nj->ni',Z,c(u['dp'])*e[:,None])*k))*0
+            loc=np.einsum('nji,nj->ni',tr(dR)@R,l0);grip=p2+np.einsum('nij,nj->ni',dR,l0);rk=np.array([-.004,-.012,.106]);gH=dR@HL
+            K=[(0,grip),(12,grip),(30,wp([-.07,.02,-.15])),(54,belt),(64,belt),(80,belt*.35+wp(mw+dn*.16)*.65),(93,wp(mw+dn*.085)),(104,wp(mw)),(111,wp(mw)),(122,wp(mw+dn*.045+[-.035,0,0])),(148,grip),(n,grip)]
+            kt=[x[0] for x in K];W=np.stack([PchipInterpolator(kt,np.eye(len(K))[i_])(t) for i_ in range(len(K))],1);W=W/W.sum(1,keepdims=True);pos=gf(sum(W[:,i_:i_+1]*K[i_][1] for i_ in range(len(K))),2.2,axis=0,mode='nearest');ez=zero(o,n,10)[:,None];pos=pos*ez+grip*(1-ez)
+            pb=Hb@lhand_w([-.75,.55,.1],[-.1,-.35,-.9]);pm=handof('L',R@lhand([0,.24,.97],[.93,.30,-.1]),pos)[0];ps=handof('L',R@lhand([.35,0,-1],[.93,.25,.2]),pos)[0]
+            bb=handof('L',pb,pos)[0];s1=smooth((t-14)/34);s2=smooth((t-62)/30);s4=smooth((t-113)/32);Q=sl(sl(sl(gH,bb,s1),pm,s2),gH,s4);soc=pos
+            off=np.einsum('nij,j->ni',Q,SOCK['L'][1]*0)+0;hp_=handof('L',Q@SOCK['L'][0].T,pos)[1];wg=np.maximum(1-smooth((t-10)/16),smooth((t-116)/30))[:,None];o['hL']=(Q,hp_*(1-wg)+pos*wg);o['free']=1.
+            g=smooth((t-10)/12)*(1-smooth((t-124)/22));cl=smooth((t-52)/10)*(1-smooth((t-109)/8));o['fL']={k_:np.atleast_2d(SUP[k_])*(1-g)[:,None]+(np.atleast_2d(OPEN[k_])*(1-cl)[:,None]+np.atleast_2d(HOLD[k_])*cl[:,None])*g[:,None] for k_ in SUP}
+            ext.update(inhand(o,'cargador',107,[0,0,0],(60,107),n));ext['sin_corredera']=1
             m=smooth(t/30)*smooth((n-t)/30);o['Head']=o['Head']@ex(np.c_[11*m,0*m,-3*m]);o['fR']=fing(TRIG,GR,smooth(t/12)*smooth((n-t)/12));pl=np.einsum('nij,j->ni',Z,unit(np.array([.85,.35,-.4])));o['pL']=unit(o['pL']*(1-m)[:,None]+pl*m[:,None])
         else:
-            back=np.maximum(-np.einsum('nij,ni->nj',Z,p2-p)[:,1]*-1,0);o['hL']=None
+            o['hL']=None;ext['slide']=-.038*np.interp(np.arange(n+1),[0,1,4,6,11],[0,.6,1,1,0])
         return b,o,ext
 def lhand_w(palm,fing_): return lhand(palm,fing_)
 ACT=['Pistol_Raise','Pistol_Lower','Pistol_Aim_Fire','Pistol_Aim_Reload','Shotgun_Raise','Shotgun_Lower','Shotgun_Aim_Fire','Shotgun_Aim_Pump','Shotgun_Aim_Load']

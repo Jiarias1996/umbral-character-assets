@@ -1,0 +1,270 @@
+{
+ "Shotgun_Aim_Idle -> Shotgun_Aim_Fire": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Fire -> Shotgun_Aim_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Idle -> Shotgun_Aim_Idle": {
+  "mm": 0.0,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Idle -> Shotgun_Aim_Load": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Load -> Shotgun_Aim_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Idle -> Shotgun_Aim_Pump": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Pump -> Shotgun_Aim_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Stealth -> Shotgun_Aim_Stealth": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Strafe_Left -> Shotgun_Aim_Strafe_Left": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Strafe_Right -> Shotgun_Aim_Strafe_Right": {
+  "mm": 0.0,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Idle -> Shotgun_Aim_Turn_Left_180": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Turn_Left_180 -> Shotgun_Aim_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Idle -> Shotgun_Aim_Turn_Left_90": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Turn_Left_90 -> Shotgun_Aim_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Idle -> Shotgun_Aim_Turn_Right_180": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Turn_Right_180 -> Shotgun_Aim_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Idle -> Shotgun_Aim_Turn_Right_90": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Turn_Right_90 -> Shotgun_Aim_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk -> Shotgun_Aim_Walk": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Idle -> Shotgun_Aim_Walk_Start": {
+  "mm": 0.0,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk_Start -> Shotgun_Aim_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk -> Shotgun_Aim_Walk_Stop": {
+  "mm": 0.015,
+  "grados": 0.002
+ },
+ "Shotgun_Aim_Walk_Stop -> Shotgun_Aim_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk -> Shotgun_Aim_Walk_Turn_Left_180": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk_Turn_Left_180 -> Shotgun_Aim_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk -> Shotgun_Aim_Walk_Turn_Left_90": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk_Turn_Left_90 -> Shotgun_Aim_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk -> Shotgun_Aim_Walk_Turn_Right_180": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk_Turn_Right_180 -> Shotgun_Aim_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk -> Shotgun_Aim_Walk_Turn_Right_90": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Walk_Turn_Right_90 -> Shotgun_Aim_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Idle -> Shotgun_Low_Idle": {
+  "mm": 0.0,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Run -> Shotgun_Low_Run": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Run -> Shotgun_Low_Run_Stop": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Run_Stop -> Shotgun_Low_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Run -> Shotgun_Low_Run_To_Walk": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Run_To_Walk -> Shotgun_Low_Walk": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Stealth -> Shotgun_Low_Stealth": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Strafe_Left -> Shotgun_Low_Strafe_Left": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Strafe_Right -> Shotgun_Low_Strafe_Right": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Idle -> Shotgun_Low_Turn_Left_180": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Turn_Left_180 -> Shotgun_Low_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Idle -> Shotgun_Low_Turn_Left_90": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Turn_Left_90 -> Shotgun_Low_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Idle -> Shotgun_Low_Turn_Right_180": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Turn_Right_180 -> Shotgun_Low_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Idle -> Shotgun_Low_Turn_Right_90": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Turn_Right_90 -> Shotgun_Low_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk -> Shotgun_Low_Walk": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Idle -> Shotgun_Low_Walk_Start": {
+  "mm": 0.0,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk_Start -> Shotgun_Low_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk -> Shotgun_Low_Walk_Stop": {
+  "mm": 0.015,
+  "grados": 0.002
+ },
+ "Shotgun_Low_Walk_Stop -> Shotgun_Low_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk -> Shotgun_Low_Walk_To_Run": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk_To_Run -> Shotgun_Low_Run": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk -> Shotgun_Low_Walk_Turn_Left_180": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk_Turn_Left_180 -> Shotgun_Low_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk -> Shotgun_Low_Walk_Turn_Left_90": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk_Turn_Left_90 -> Shotgun_Low_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk -> Shotgun_Low_Walk_Turn_Right_180": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk_Turn_Right_180 -> Shotgun_Low_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk -> Shotgun_Low_Walk_Turn_Right_90": {
+  "mm": 0.002,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Walk_Turn_Right_90 -> Shotgun_Low_Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Aim_Idle -> Shotgun_Lower": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Lower -> Shotgun_Low_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Low_Idle -> Shotgun_Raise": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Shotgun_Raise -> Shotgun_Aim_Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ }
+}

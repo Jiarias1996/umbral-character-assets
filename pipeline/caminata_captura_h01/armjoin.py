@@ -1,6 +1,6 @@
 """joins between armed clips and smoothness of each one against its unarmed source. armjoin.py"""
 import sys;sys.path.insert(0,'/home/claude/scripts');from arma import *;from arma_actions import ACT
-D='/home/claude/work/arm/';L={};ang=lambda A,B:np.degrees(Ro.from_matrix((tr(A)@B).reshape(-1,3,3)).magnitude())
+import os;D=os.environ.get('ARMD','/home/claude/work/arm/');L={};ang=lambda A,B:np.degrees(Ro.from_matrix((tr(A)@B).reshape(-1,3,3)).magnitude())
 def g(k):
     if k not in L: d=np.load(D+k+'.npz');L[k]=(d['G'],d['H'],float(d['yaw'][-1]-d['yaw'][0]) if 'yaw' in d.files else 0.,np.asarray(d['TV']) if 'TV' in d.files else 0)
     return L[k]

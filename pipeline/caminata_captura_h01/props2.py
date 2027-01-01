@@ -22,6 +22,12 @@ def make(kind,parts=False):
         me=bpy.data.meshes.new(n);bm=bmesh.new();fn(bm);bmesh.ops.recalc_face_normals(bm,faces=bm.faces);bmesh.ops.translate(bm,verts=bm.verts,vec=(0,DY[kind],DZ[kind]));bm.to_mesh(me);bm.free()
         for m in(steel,poly,mag): me.materials.append(m)
         o=bpy.data.objects.new('PROP_'+n,me);bpy.context.scene.collection.objects.link(o);out.append(o);return o
+    if kind=='cargador':   # the magazine as it sits in the pistol
+        def m(bm): box(bm,(-.0095,-.023,-.094),(.0095,.016,.012),0,.002,-14,(0,0,.018));box(bm,(-.0135,-.027,-.100),(.0135,.021,-.090),1,.002,-14,(0,0,.018))
+        DZ[kind],DY[kind]=DZ['pistol'],0.;obj('cargador',m);return out
+    if kind=='cartucho':
+        def m(bm): cyl(bm,-.032,-.016,.0104,2);cyl(bm,-.016,.033,.0100,1)
+        DZ[kind],DY[kind]=0.,0.;obj('cartucho',m);return out
     if kind=='pistol':
         def b(bm):
             box(bm,(-.0145,-.026,-.088),(.0145,.022,.018),1,.005,-14,(0,0,.018));box(bm,(-.0125,-.03,.016),(.0125,.118,.032),1,.002);box(bm,(-.0035,.022,-.016),(.0035,.064,-.011),1,.001);box(bm,(-.0035,.06,-.014),(.0035,.066,.018),1,.001);box(bm,(-.003,.033,-.008),(.003,.038,.016),0,.0008,12,(0,.035,.016))

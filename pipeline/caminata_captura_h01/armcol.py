@@ -26,7 +26,7 @@ tor=ix(lambda n:n in('Hips','Spine','Chest','UpperChest','LeftShoulder','RightSh
 body_m=W[:,tor+leg].sum(1)>.8;head_m=W[:,hed].sum(1)>.8;S={f'{a} {s[0]}':W[:,ix(lambda n:n.startswith(s) and any(q in n for q in k))].sum(1)>.9 for s in('Left','Right') for a,k in(('antebrazo',('LowerArm',)),('mano',('Hand','Thumb','Index','Middle','Ring','Little')))}
 K=int(sys.argv[1])
 for c in sys.argv[2:]:
-    d=np.load(f'/home/claude/work/arm/{c}.npz');n=len(d['G']);kind='S' if 'Shotgun' in c else 'P';out={};gap=[]
+    d=np.load((c if c.endswith('.npz') else f'/home/claude/work/arm/{c}.npz'));n=len(d['G']);kind='S' if 'Shotgun' in c else 'P';out={};gap=[]
     for f in np.linspace(0,n-1 if K==1 else n-2,K).astype(int):
         A=np.einsum('bij,bkj->bik',d['G'][f],RR);t=d['H'][f]-np.einsum('bij,bj->bi',A,RH);P=np.einsum('vij,vj->vi',np.einsum('vb,bij->vij',W,A),V)+W@t;tree=lambda m:BVHTree.FromPolygons([tuple(p) for p in P],[tuple(x) for x in tri[m[tri].all(1)]]);tb,th=tree(body_m),tree(head_m);R,p=d['G'][f,I['WeaponSocket_R']],d['H'][f,I['WeaponSocket_R']];w=WP[kind]@R.T+p
         def dep(tr,Q,mx=.09):

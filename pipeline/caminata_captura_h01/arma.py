@@ -6,7 +6,7 @@ import sys,json,os;sys.path.insert(0,'/home/claude/scripts')
 import numpy as np
 from scipy.spatial.transform import Rotation as Ro
 from scipy.ndimage import gaussian_filter1d as gf
-W_='/home/claude/work/';rig=np.load(W_+'rig.npz');N=[str(x) for x in rig['names']];I={n:i for i,n in enumerate(N)};par=rig['par'];RH=rig['head'];RR=rig['R']
+W_=os.environ.get('W_','/home/claude/work/');rig=np.load(W_+'rig.npz');N=[str(x) for x in rig['names']];I={n:i for i,n in enumerate(N)};par=rig['par'];RH=rig['head'];RR=rig['R']
 unit=lambda v:v/np.linalg.norm(v,axis=-1,keepdims=True);tr=lambda A:np.swapaxes(A,-1,-2)
 def smooth(x): x=np.clip(x,0,1);return x*x*x*(x*(6*x-15)+10)
 def E(seq,a): return Ro.from_euler(seq,a,degrees=True).as_matrix()

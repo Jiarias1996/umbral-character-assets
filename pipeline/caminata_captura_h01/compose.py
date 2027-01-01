@@ -7,7 +7,7 @@ import numpy as np
 from scipy.spatial.transform import Rotation as Ro
 from scipy.interpolate import PchipInterpolator
 from scipy.ndimage import gaussian_filter1d as gf
-W_='/home/claude/work/';rig=np.load(W_+'rig.npz');N=[str(x) for x in rig['names']];I={n:i for i,n in enumerate(N)};par=rig['par'];RH=rig['head'];RR=rig['R']
+import os;W_=os.environ.get('W_','/home/claude/work/');rig=np.load(W_+'rig.npz');N=[str(x) for x in rig['names']];I={n:i for i,n in enumerate(N)};par=rig['par'];RH=rig['head'];RR=rig['R']
 full={'L':'Left','R':'Right'};unit=lambda v:v/np.linalg.norm(v,axis=-1,keepdims=True)
 LT={s:np.linalg.norm(RH[I[F+'LowerLeg']]-RH[I[F+'UpperLeg']]) for s,F in full.items()};LS={s:np.linalg.norm(RH[I[F+'Foot']]-RH[I[F+'LowerLeg']]) for s,F in full.items()};hc=(RH[I['LeftUpperLeg']]+RH[I['RightUpperLeg']])/2
 def smoothstep(x): x=np.clip(x,0,1);return x*x*x*(x*(6*x-15)+10)
