@@ -38,3 +38,7 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 ## Medias vueltas
 
 `uturnscan.py` busca las medias vueltas en toda la biblioteca, `uturnplot.py` y `ustick.py` muestran apoyos, rumbo y poses, `retarget.py` las adapta (ajustes en `u1l.json`, `u1r.json`, `v4l.json` y `v4r.json`), `turns180.py` arma los cuatro clips, `turnchk.py`, `turncmp.py` (con `180`) y `uknee.py` los miden, y `seq4.py`, `render_ut.py` y `video_ut.py` arman el video.
+
+## Armas
+
+`arma.py` lleva los diecinueve movimientos a pistola y escopeta (ajustes en `armas.json`), `arma_actions.py` arma levantar, bajar, disparar, bombear y recargar, `armshot.py` da láminas rápidas, `armcol.py`, `armjoin.py` y `armcmp.py` miden choques, empalmes, suavidad y parecido con la persona armada, `deliver3.py`, `glbcheck_armas.py` y `glbjoin_armas.py` arman y verifican los GLB, `props2.py` hace las armas de prueba, y `seqarm.py`, `render_am.py`, `video_am.py` y `sheet_am.py` arman el video y la lámina.

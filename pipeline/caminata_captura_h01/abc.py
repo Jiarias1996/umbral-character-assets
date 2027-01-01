@@ -47,9 +47,24 @@ def ell(m):
 def aim(o,a,b):
     a,b=Vector(a),Vector(b);y=b-a;setlen(o,y.length);o.matrix_world=Matrix.Translation(a)@y.to_track_quat('Y','Z').to_matrix().to_4x4()
 def place(o,c,R,s): o.matrix_world=Matrix.Translation(Vector(c))@Matrix(R.tolist()).to_4x4()@Matrix.Diagonal((*s,1))
+if S.get('threads'): sc.render.threads_mode='FIXED';sc.render.threads=S['threads']
 upd=None
+if S.get('prop'):   # weapon in the hand, moved by the WeaponSocket_R bone; the pose comes straight from the npz
+    import props2
+    PR=props2.make(S['prop']);NN=[str(x) for x in d['names']];wi=NN.index('WeaponSocket_R');AR=np.array(ob.matrix_world)
+    for o in PR: o.hide_render=who=='A'
+    def prop(f):
+        M=np.eye(4);M[:3,:3]=d['G'][f,wi];M[:3,3]=d['H'][f,wi]
+        for i,o in enumerate(PR): o.matrix_world=Matrix(M.tolist())@Matrix.Translation((0,float(d['slide'][f]) if i==1 and S['prop']=='shotgun' else 0,0))
 if who!='C': me.hide_render=True;me.hide_viewport=True
-if who=='C':
+if who=='C' and S.get('prop'):
+    ob.animation_data_clear();BN=ob.data.bones;rest={b.name:np.array(b.matrix_local) for b in BN};par={b.name:b.parent.name if b.parent else None for b in BN}
+    def upd(f):
+        M={}
+        for i,n in enumerate(NN): m=np.eye(4);m[:3,:3]=d['G'][f,i];m[:3,3]=d['H'][f,i];M[n]=m
+        for n in NN: p=par[n];pb=ob.pose.bones[n];pb.rotation_mode='QUATERNION';pb.matrix_basis=Matrix((np.linalg.inv(rest[n])@M[n] if p is None else np.linalg.inv(np.linalg.inv(rest[p])@rest[n])@np.linalg.inv(M[p])@M[n]).tolist())
+        prop(f)
+elif who=='C':
     ob.animation_data.action=bpy.data.actions[S.get('action','MC_Walk')];trav=float(d['travel'])
     def upd(f): sc.frame_set(f%L);ob.location=tuple((f//L)*TV)
 elif who=='B':
@@ -70,6 +85,7 @@ elif who=='B':
         g=d['G'][f%L];h=d['H'][f%L]+(f//L)*TV
         for o,a,b in parts: aim(o,h[I[a]],h[I[b]] if b else h[I[a]]+g[I[a]]@RR[a].T@tl[a])
         for o,n,r in balls: place(o,h[I[n]],np.eye(3),(r,r,r))
+        if S.get('prop'): prop(f%L)
         for s in heel: F=s+'Foot';aim(heel[s],h[I[F]],h[I[F]]+g[I[F]]@RR[F].T@np.array([0,.075,-.075]))
 else:
     k=1.0 if 'cam' in d else .97;trav=float(d['ref_travel'])*k;J=lambda n,f:d['ref_'+n][f%L]*k+(f//L)*RTV;R=lambda n,f:d['refR_'+n][f%L]
@@ -85,7 +101,7 @@ else:
         place(E['head'],J('head',f)+Rd@[0,-.012,.085],Rd,(.074,.095,.118))
         for s in'LR': v=J(s+'hand',f)-J(s+'fa',f);v/=np.linalg.norm(v);q=np.array((Vector(v)).to_track_quat('Y','Z').to_matrix());place(HH[s],J(s+'hand',f)+v*.06,q,(.026,.075,.038))
 v=S['view'];tv=RTV if who=='A' else TV
-CF=dict(front=(8,5.6,.90,92),back=(188,5.6,.90,92),side=(90,5.6,.90,90),feet=((8 if SIDE else 90),3.2,.27,95),q=(38,5.6,.9,82),upper=(25,3.6,1.18,80))[v]
+CF=dict(front=(8,5.6,.90,92),back=(188,5.6,.90,92),side=(90,5.6,.90,90),feet=((8 if SIDE else 90),3.2,.27,95),q=(38,5.6,.9,82),upper=(25,3.6,1.18,80),gunl=(50,3.9,1.12,80),gunr=(-32,3.9,1.12,80))[v]
 c=cam(CF[0],CF[1],CF[2],CF[3],3.5 if v!='feet' else 5);c.data.sensor_fit='VERTICAL';c.data.sensor_height=36;sc.camera=c
 rig=bpy.data.objects.new('rig',None);bpy.context.collection.objects.link(rig);c.parent=rig
 sgn=-1 if v=='back' else 1

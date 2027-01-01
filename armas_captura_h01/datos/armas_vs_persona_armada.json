@@ -1,0 +1,50 @@
+{
+ "persona armada (100STYLE Swat_FW)": {
+  "arma_con_hombros_corr": 0.99,
+  "hombros_con_pelvis_corr": 0.61,
+  "vaiven_arma_grados": 16.7,
+  "cabeceo_arma_grados": 2.6,
+  "rebote_mano_delantera": 0.15,
+  "rebote_mano_trasera": 0.83
+ },
+ "Shotgun_Low_Walk": {
+  "arma_con_hombros_corr": 1.0,
+  "hombros_con_pelvis_corr": 0.96,
+  "vaiven_arma_grados": 6.6,
+  "cabeceo_arma_grados": 3.3,
+  "rebote_mano_delantera": 0.73,
+  "rebote_mano_trasera": 1.12
+ },
+ "Shotgun_Aim_Walk": {
+  "arma_con_hombros_corr": 0.99,
+  "hombros_con_pelvis_corr": 0.63,
+  "vaiven_arma_grados": 1.9,
+  "cabeceo_arma_grados": 0.7,
+  "rebote_mano_delantera": 0.9,
+  "rebote_mano_trasera": 1.0
+ },
+ "Pistol_Aim_Walk": {
+  "arma_con_hombros_corr": 1.0,
+  "hombros_con_pelvis_corr": 0.67,
+  "vaiven_arma_grados": 1.9,
+  "cabeceo_arma_grados": 0.2,
+  "rebote_mano_delantera": 0.63,
+  "rebote_mano_trasera": 0.64
+ },
+ "Shotgun_Low_Stealth": {
+  "arma_con_hombros_corr": 1.0,
+  "hombros_con_pelvis_corr": 1.0,
+  "vaiven_arma_grados": 5.3,
+  "cabeceo_arma_grados": 1.5,
+  "rebote_mano_delantera": 0.33,
+  "rebote_mano_trasera": 0.71
+ },
+ "Shotgun_Low_Run": {
+  "arma_con_hombros_corr": 0.99,
+  "hombros_con_pelvis_corr": 1.0,
+  "vaiven_arma_grados": 8.7,
+  "cabeceo_arma_grados": 5.6,
+  "rebote_mano_delantera": 0.75,
+  "rebote_mano_trasera": 1.12
+ }
+}

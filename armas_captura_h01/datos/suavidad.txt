@@ -1,0 +1,15 @@
+132
+empalmes; peor posicion y giro:
+(0.019496677071406676, 0.0018044197608860538, 'Pistol_Low_Walk', 'Pistol_Low_Walk_Stop')
+(0.01606030913781087, 0.0016190362090242301, 'Shotgun_Low_Walk', 'Shotgun_Low_Walk_Stop')
+(0.01606030913781087, 0.0016190362090242301, 'Shotgun_Aim_Walk', 'Shotgun_Aim_Walk_Stop')
+(0.019496677071406676, 0.0018044197608860538, 'Pistol_Low_Walk', 'Pistol_Low_Walk_Stop')
+Pistol_Aim_Fire                      acel    41220 gr/s2 en   0 RightUpperArm  vel max   469 gr/s  fuente sin arma 0
+Pistol_Aim_Reload                    acel    10591 gr/s2 en   4 LeftUpperArm   vel max   518 gr/s  fuente sin arma 0
+Pistol_Lower                         acel    18288 gr/s2 en  55 LeftLowerArm   vel max   697 gr/s  fuente sin arma 0
+Pistol_Raise                         acel    19310 gr/s2 en   4 LeftLowerArm   vel max   735 gr/s  fuente sin arma 0
+Shotgun_Aim_Fire                     acel     5530 gr/s2 en  11 LeftLowerArm   vel max    91 gr/s  fuente sin arma 0
+Shotgun_Aim_Load                     acel    15014 gr/s2 en 119 LeftLowerArm   vel max   930 gr/s  fuente sin arma 0
+Shotgun_Aim_Pump                     acel    12933 gr/s2 en  46 LeftLowerArm   vel max   233 gr/s  fuente sin arma 0
+Shotgun_Lower                        acel     3399 gr/s2 en   7 LeftUpperArm   vel max   252 gr/s  fuente sin arma 0
+Shotgun_Raise                        acel     6356 gr/s2 en   6 LeftLowerArm   vel max   426 gr/s  fuente sin arma 0

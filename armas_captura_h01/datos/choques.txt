@@ -1,0 +1,77 @@
+Pistol_Aim_Fire  
+Pistol_Aim_Idle  
+Pistol_Aim_Reload  
+Pistol_Aim_Stealth  
+Pistol_Aim_Strafe_Left  
+Pistol_Aim_Strafe_Right  
+Pistol_Aim_Turn_Left_180  
+Pistol_Aim_Turn_Left_90  
+Pistol_Aim_Turn_Right_180  
+Pistol_Aim_Turn_Right_90  
+Pistol_Aim_Walk  
+Pistol_Aim_Walk_Start  
+Pistol_Aim_Walk_Stop  
+Pistol_Aim_Walk_Turn_Left_180  
+Pistol_Aim_Walk_Turn_Left_90  
+Pistol_Aim_Walk_Turn_Right_180  
+Pistol_Aim_Walk_Turn_Right_90  
+Pistol_Low_Idle  
+Pistol_Low_Run  
+Pistol_Low_Run_Stop  
+Pistol_Low_Run_To_Walk  
+Pistol_Low_Stealth  
+Pistol_Low_Strafe_Left  
+Pistol_Low_Strafe_Right  
+Pistol_Low_Turn_Left_180  
+Pistol_Low_Turn_Left_90  
+Pistol_Low_Turn_Right_180  
+Pistol_Low_Turn_Right_90  
+Pistol_Low_Walk  
+Pistol_Low_Walk_Start  
+Pistol_Low_Walk_Stop  
+Pistol_Low_Walk_To_Run  
+Pistol_Low_Walk_Turn_Left_180  
+Pistol_Low_Walk_Turn_Left_90  
+Pistol_Low_Walk_Turn_Right_180  
+Pistol_Low_Walk_Turn_Right_90  
+Pistol_Lower antebrazo L-cuerpo 4@45 
+Pistol_Raise  
+Shotgun_Aim_Fire  | culata a 57..60 mm
+Shotgun_Aim_Idle  | culata a 57..58 mm
+Shotgun_Aim_Load  | culata a 57..61 mm
+Shotgun_Aim_Pump  | culata a 56..63 mm
+Shotgun_Aim_Stealth  | culata a 53..53 mm
+Shotgun_Aim_Strafe_Left  | culata a 58..58 mm
+Shotgun_Aim_Strafe_Right  | culata a 57..58 mm
+Shotgun_Aim_Turn_Left_180  | culata a 56..58 mm
+Shotgun_Aim_Turn_Left_90  | culata a 57..58 mm
+Shotgun_Aim_Turn_Right_180  | culata a 56..58 mm
+Shotgun_Aim_Turn_Right_90  | culata a 57..58 mm
+Shotgun_Aim_Walk  | culata a 57..58 mm
+Shotgun_Aim_Walk_Start  | culata a 56..58 mm
+Shotgun_Aim_Walk_Stop  | culata a 58..59 mm
+Shotgun_Aim_Walk_Turn_Left_180  | culata a 56..58 mm
+Shotgun_Aim_Walk_Turn_Left_90  | culata a 57..58 mm
+Shotgun_Aim_Walk_Turn_Right_180  | culata a 57..59 mm
+Shotgun_Aim_Walk_Turn_Right_90  | culata a 57..58 mm
+Shotgun_Low_Idle  | culata a 84..88 mm
+Shotgun_Low_Run  | culata a 155..209 mm
+Shotgun_Low_Run_Stop antebrazo L-cuerpo 11@31 | culata a -103..208 mm
+Shotgun_Low_Run_To_Walk antebrazo L-cuerpo 12@31 | culata a -107..211 mm
+Shotgun_Low_Stealth  | culata a -90..-84 mm
+Shotgun_Low_Strafe_Left  | culata a 81..84 mm
+Shotgun_Low_Strafe_Right  | culata a 84..87 mm
+Shotgun_Low_Turn_Left_180  | culata a 82..87 mm
+Shotgun_Low_Turn_Left_90  | culata a 84..87 mm
+Shotgun_Low_Turn_Right_180 arma-cuerpo 4@73 | culata a 85..90 mm
+Shotgun_Low_Turn_Right_90  | culata a 84..87 mm
+Shotgun_Low_Walk  | culata a 82..90 mm
+Shotgun_Low_Walk_Start  | culata a 81..88 mm
+Shotgun_Low_Walk_Stop  | culata a 82..88 mm
+Shotgun_Low_Walk_To_Run  | culata a -94..194 mm
+Shotgun_Low_Walk_Turn_Left_180  | culata a 83..88 mm
+Shotgun_Low_Walk_Turn_Left_90 arma-cuerpo 4@175 | culata a 83..88 mm
+Shotgun_Low_Walk_Turn_Right_180  | culata a 83..88 mm
+Shotgun_Low_Walk_Turn_Right_90  | culata a 83..88 mm
+Shotgun_Lower  | culata a -89..103 mm
+Shotgun_Raise  | culata a 58..100 mm
