@@ -26,3 +26,7 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 ## Quieto, arranque y frenada
 
 `startscan.py` e `idlescan.py` buscan las tomas, `compose.py` arma los tres clips y sus empalmes (ajustes en `quieto_arranque_frenada_h01/datos`), `composechk.py` y `glbjoin.py` los miden, y `seq.py`, `render_sq.py` y `video_sq.py` arman el video.
+
+## De caminar a correr, de correr a caminar y frenada
+
+`transcan.py` busca las tomas, `stick3.py` las muestra en su esqueleto, `retarget.py` las adapta sin repetirlas (`open`, `mirror`, `gait_mix`, `vel_span`, `toe_h`; ajustes en `j55.json` y `j57.json`), `trans.py` arma los tres clips, `armpost.py` despeja los brazos, `transchk.py` mide los empalmes, y `seq2.py`, `render_wr.py` y `video_wr.py` arman el video.

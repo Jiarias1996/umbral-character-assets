@@ -29,6 +29,7 @@ def ground0(S):   # standing still: only the floor height can be measured
     for d in S.J: S.J[d]=S.J[d]-[0,0,z]
     return 0.0
 hdg=side_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if SIDE else cyc_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if cfg.get('cyc_heading') else face_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if cfg.get('facing') else None
+if cfg.get('open'): hdg=cyc_heading(cfg['src'],cfg.get('a'),cfg.get('b'),cfg['open_heading'][0],cfg['open_heading'][1]-cfg['open_heading'][0])
 S=Src(cfg['src'],cfg.get('a'),cfg.get('b'),heading=hdg);tilt=level(S,AX) if not cfg.get('still') else ground0(S);smooth(S,cfg.get('hz',9));fps=S.fps
 if cfg.get('floor_fix'):
     # the captured skeleton floats a few cm over/under the floor while a foot is planted (rigid bones fitted to markers):
@@ -37,9 +38,18 @@ if cfg.get('floor_fix'):
     _num=np.zeros(S.n);_den=np.full(S.n,1e-3)
     for _s in'LR':
         _t=S.J[_s+'toe'];_a=S.J[_s+'ft'];_v=np.linalg.norm(np.gradient(_t,axis=0),axis=1)*fps;_va=np.linalg.norm(np.gradient(_a,axis=0),axis=1)*fps
-        _q=(_v<.04)&(_va<.04);_z0=np.median(_t[_q,2]);_w=np.clip(1-_v/cfg.get('floor_v',.35),0,1)**2*np.clip((.07-(_t[:,2]-_z0))/.03,0,1);_num+=_w*(_t[:,2]-_z0);_den+=_w
+        _q=(_v<.04)&(_va<.04);_q=_q if _q.sum()>4 else (_v+_va)<=np.sort(_v+_va)[14];_z0=np.median(_t[_q,2]);_w=np.clip(1-_v/cfg.get('floor_v',.35),0,1)**2*np.clip((.07-(_t[:,2]-_z0))/.03,0,1);_num+=_w*(_t[:,2]-_z0);_den+=_w
     _c=_g1(_num,cfg['floor_fix'])/_g1(_den,cfg['floor_fix']);print('floor error cm',round(float(_c.min()*100),1),round(float(_c.max()*100),1))
     for _d in S.J: S.J[_d]=S.J[_d]-np.c_[np.zeros(S.n),np.zeros(S.n),_c]
+if cfg.get('mirror'):   # the same take seen in a mirror: left and right limbs trade places
+    _M=np.array([-1,1,1.]);_sw=lambda k:{'L':'R','R':'L'}.get(k[0],k[0])+k[1:]
+    S.J={_sw(k):v*_M for k,v in S.J.items()};S.R={_sw(k):v*_M[None,:,None]*_M[None,None,:] for k,v in S.R.items()}
+if cfg.get('open'):
+    # a change of gait does not repeat: play the take forwards and backwards, so that the loop steps below leave it untouched
+    # (only the first half is used)
+    for _D in(S.J,S.R):
+        for _d in _D: _x=_D[_d][f0:f0+n];_D[_d]=np.concatenate([_x,_x[::-1][1:]])
+    f0,L=0,2*L;n=L+1;S.n=n
 E=int(.35*fps)
 if 'toes' not in cfg: pass
 J,R=S.J,S.R
@@ -57,11 +67,13 @@ T={}  # target global rotations
 # ---- trunk: rotation of each captured segment relative to its own T pose, applied on our rest pose ----
 def off(name): return rx(cfg.get('pitch',{}).get(name,0.0))
 hipsR=R['hips'];tho=R['sp3']
+_rv=list(cfg['ref_vals']) if 'ref_vals' in cfg else None;_rp=[]
 def depitch(Rm,keep):   # remove the constant sagittal/lateral offset of the subject's neutral, keep the movement
-    f=Ro.from_matrix(Rm).mean().as_euler('ZYX',degrees=True);return Rm@Ro.from_euler('ZYX',[0,f[1],f[2]-keep],degrees=True).inv().as_matrix(),f
+    f=Ro.from_matrix(Rm[slice(*cfg['ref'])] if 'ref' in cfg else Rm).mean().as_euler('ZYX',degrees=True);f=np.array(_rv.pop(0)) if _rv else f;_rp.append([round(float(x),2) for x in f]);return Rm@Ro.from_euler('ZYX',[0,f[1],f[2]-keep],degrees=True).inv().as_matrix(),f
 tr=cfg.get('trunk',dict(hips=0,tho=2,neck=4,head=2))
 hipsR,mh=depitch(hipsR,tr['hips']);tho,mt=depitch(tho,tr['tho'])
 neckR,_=depitch(R['neck1'] if S.kind=='cmu' else R['neck'],tr['neck']);headR,_=depitch(R['head'],tr['head'])
+if 'ref' in cfg: print('ref_vals',json.dumps(_rp))
 T['Hips']=hipsR@RR[I['Hips']]
 for b,w in zip(('Spine','Chest','UpperChest'),cfg.get('trunk_w',(.30,.68,1.0))): T[b]=sl(hipsR,tho,np.full(len(tho),w))@RR[I[b]]
 T['Neck']=neckR@RR[I['Neck']];T['Head']=headR@RR[I['Head']]
@@ -172,12 +184,17 @@ def runs(m):   # cyclic runs of a boolean loop signal
     m=m[:L]
     if m.all(): return [(0,L)]
     st=[i for i in range(L) if m[i] and not m[i-1]];return [(i,next(k for k in range(1,L+1) if not m[(i+k)%L])) for i in st]
+vthr_=cfg['leg'].get('vthr',.55)
+HV=np.linalg.norm(np.gradient(hp,axis=0)[:,:2],axis=1)*fps;GAIT=np.zeros(n)   # 0 = standing or walking, 1 = running
+if cfg.get('gait_mix'): _l,_h=cfg['gait_mix'];GAIT=np.clip((gf(HV,10)-_l)/(_h-_l),0,1);GAIT=GAIT*GAIT*(3-2*GAIT);vthr_=(vthr_+(cfg['leg']['vthr_run']-vthr_)*GAIT)
 for s in'LR':
     F=full[s];a=ank[s];P,tt=sole(F);A0=hd(F+'Foot');B0=hd(F+'Toes');q=Q[s];pit=np.degrees(np.arcsin(np.clip(-q[:,2,1],-1,1)))
     vy=np.gradient(a,axis=0)*fps;  # source ankle velocity (scaled)
     # stance = from heel strike (ankle forward speed collapses after the toe-up peak) to toe off (toe tip leaves)
     tip=(cpos(J[s+'toe'])-O)*scv;tv=np.linalg.norm(np.gradient(np.r_[tip[:L],tip[:1]+TV],axis=0),axis=1)*fps;av=np.linalg.norm(vy,axis=1)
-    st=np.minimum(av,tv)<cfg['leg'].get('vthr',.55);rr=[r for r in runs(st) if r[1]>cfg['leg'].get('min_stance',.35)*fps];EV[s]=[]
+    st=np.minimum(av,tv)<vthr_;
+    if 'toe_h' in cfg['leg']: st=st&(tip[:,2]-np.median(tip[FOOT[s]['flat'][idx],2])<cfg['leg']['toe_h'])   # a toe that is already in the air is not a stance
+    rr=[r for r in runs(st) if r[1]>cfg['leg'].get('min_stance',.35)*fps];EV[s]=[]
     posR=q.copy();toe=np.zeros(n);pos=np.full((n,3),np.nan)
     stance=[]
     for(i0,ln) in rr:
@@ -243,6 +260,8 @@ for s in'LR':
         e0=t[-1]-a2(s0);e1=t1[0]-a2(s1);v0=(t[-1]-t[-3])/2-(a2(s0)-a2(s0-2))/2;v1=(t1[2]-t1[0])/2-(a2(s1+2)-a2(s1))/2
         for k in range(1,D):
             x=k/D;h00=2*x**3-3*x**2+1;h10=x**3-2*x**2+x;h01=-2*x**3+3*x**2;h11=x**3-x**2
+            Dv=min(D,cfg['leg'].get('vel_span',D))   # the speed difference at toe-off and landing dies out within vel_span frames
+            if Dv<D: y_=min(k/Dv,1);h10=(y_*(1-y_)**2)*Dv/D;y_=min((D-k)/Dv,1);h11=-(y_*(1-y_)**2)*Dv/D
             full_[(s0+k)%L]=a2(s0+k)+h00*e0+h10*D*v0+h01*e1+h11*D*v1-TV*((s0+k)//L)
     o['ank']=np.r_[full_,full_[:1]+TV]
     # floor clearance in swing
@@ -316,14 +335,15 @@ for s in'LR':
     T[F+'UpperLeg']=frame(k-H,hx);T[F+'LowerLeg']=frame(A-k,hx);T[F+'KneeHelper']=sl(T[F+'UpperLeg'],T[F+'LowerLeg'],np.full(n,.5))
     T[F+'Foot']=OUT[s]['R']@RR[I[F+'Foot']];T[F+'Toes']=OUT[s]['R']@rx(-OUT[s]['toe'])@RR[I[F+'Toes']]
 # ---------------- fingers: relaxed cascade, slightly different per hand ----------------
-H_=cfg['hand']
+H_=cfg['hand'];H2_=cfg.get('hand_run')
 for s in'LR':
     F=full[s];pr=F+'Hand'
     for fi,(nm,c) in enumerate(H_[s].items()):
         prev=T[pr];pb=pr
+        if H2_: c=[x+(y-x)*GAIT for x,y in zip(c,H2_[s][nm])]
         for b,ang_ in zip((nm+x for x in(('Metacarpal','Proximal','Distal') if nm=='Thumb' else('Proximal','Intermediate','Distal'))),c):
             b=F+b;rel=RR[I[pb]].T@RR[I[b]];ab=H_.get('spread',{}).get(nm,0)*(1 if s=='L' else -1)
-            m=Ro.from_euler('xz',[-ang_,ab if b.endswith('Proximal') else 0],degrees=True).as_matrix() if nm!='Thumb' else Ro.from_euler('xyz',[-ang_,0,0],degrees=True).as_matrix()
+            m=(Ro.from_euler('xz',[-ang_,ab if b.endswith('Proximal') else 0],degrees=True).as_matrix() if nm!='Thumb' else Ro.from_euler('xyz',[-ang_,0,0],degrees=True).as_matrix()) if not H2_ else rx(-ang_)
             prev=prev@rel@m;T[b]=prev;pb=b
 for b in('WeaponSocket_L','WeaponSocket_R'): p=N[par[I[b]]];T[b]=T[p]@(RR[I[p]].T@RR[I[b]])
 # ---------------- FK -> heads ----------------

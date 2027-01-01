@@ -1,0 +1,68 @@
+{
+ "Idle": {
+  "duracion_s": 6.3667,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.0,
+  "diferencia_max_mm": 0.156
+ },
+ "Walk_Start": {
+  "duracion_s": 2.6667,
+  "huesos": 61,
+  "salto_al_repetir_mm": null,
+  "diferencia_max_mm": 3.733
+ },
+ "Walk": {
+  "duracion_s": 2.1667,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.001,
+  "diferencia_max_mm": 1.719
+ },
+ "Walk_Stop": {
+  "duracion_s": 3.3167,
+  "huesos": 61,
+  "salto_al_repetir_mm": null,
+  "diferencia_max_mm": 1.642
+ },
+ "Walk_To_Run": {
+  "duracion_s": 1.1667,
+  "huesos": 61,
+  "salto_al_repetir_mm": null,
+  "diferencia_max_mm": 4.825
+ },
+ "Run": {
+  "duracion_s": 0.75,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.001,
+  "diferencia_max_mm": 2.263
+ },
+ "Run_To_Walk": {
+  "duracion_s": 2.1333,
+  "huesos": 61,
+  "salto_al_repetir_mm": null,
+  "diferencia_max_mm": 3.966
+ },
+ "Run_Stop": {
+  "duracion_s": 2.1,
+  "huesos": 61,
+  "salto_al_repetir_mm": null,
+  "diferencia_max_mm": 4.041
+ },
+ "Strafe_Left": {
+  "duracion_s": 1.0167,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.0,
+  "diferencia_max_mm": 1.215
+ },
+ "Strafe_Right": {
+  "duracion_s": 1.0167,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.001,
+  "diferencia_max_mm": 0.977
+ },
+ "Stealth": {
+  "duracion_s": 1.2,
+  "huesos": 61,
+  "salto_al_repetir_mm": 0.001,
+  "diferencia_max_mm": 1.06
+ }
+}
