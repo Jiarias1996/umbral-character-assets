@@ -1,0 +1,16 @@
+quieto->quieto: posición máx 0.00 mm, giro máx 0.00° RightLittleIntermediate, salto de velocidad máx 0.012 m/s RightLowerLeg
+quieto->arranque: posición máx 0.00 mm, giro máx 0.00° LeftThumbDistal, salto de velocidad máx 0.013 m/s RightLowerLeg
+arranque->caminata: posición máx 0.00 mm, giro máx 0.00° RightLowerLeg, salto de velocidad máx 0.147 m/s LeftLowerLeg
+caminata->frenada: posición máx 0.02 mm, giro máx 0.00° RightLowerArm, salto de velocidad máx 0.145 m/s LeftLowerLeg
+frenada->quieto: posición máx 0.00 mm, giro máx 0.00° RightUpperLeg, salto de velocidad máx 0.012 m/s RightLowerLeg
+Idle              acel Hips:1@720 UpperChest:2@87 Head:3@87 LeftHand:2@743 RightHand:2@234 LeftLowerLeg:4@86 RightLowerLeg:4@97 LeftFoot:0@0 RightFoot:0@745
+Walk_Start        acel Hips:5@105 UpperChest:6@59 Head:6@59 LeftHand:11@279 RightHand:9@264 LeftLowerLeg:36@186 RightLowerLeg:53@104 LeftFoot:32@252 RightFoot:26@312
+Walk_Stop         acel Hips:9@329 UpperChest:7@175 Head:8@175 LeftHand:13@8 RightHand:15@75 LeftLowerLeg:47@138 RightLowerLeg:30@78 LeftFoot:40@57 RightFoot:32@130
+captura adaptada  acel Hips:10@702 UpperChest:8@702 Head:8@547 LeftHand:11@357 RightHand:11@446 LeftLowerLeg:80@510 RightLowerLeg:78@139 LeftFoot:29@428 RightFoot:29@356
+caminata          acel Hips:6@9 UpperChest:7@9 Head:7@9 LeftHand:17@200 RightHand:13@205 LeftLowerLeg:35@11 RightLowerLeg:29@135 LeftFoot:37@63 RightFoot:32@128
+  Idle Left: desliza máx 0.1 mm en [91, 92, 90, 93], piso mín -0.0 mm en 285
+  Idle Right: desliza máx 0.1 mm en [92, 91, 93, 90], piso mín 0.4 mm en 760
+  Walk_Start Left: desliza máx 1.8 mm en [57, 56, 124, 122], piso mín -0.8 mm en 320
+  Walk_Start Right: desliza máx 0.6 mm en [260, 203, 115, 113], piso mín -0.4 mm en 96
+  Walk_Stop Left: desliza máx 0.8 mm en [212, 213, 139, 17], piso mín -1.6 mm en 7
+  Walk_Stop Right: desliza máx 4.1 mm en [251, 250, 249, 281], piso mín -2.2 mm en 68

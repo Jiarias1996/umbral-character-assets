@@ -22,3 +22,7 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 ## Laterales y sigilo
 
 `dirscan.py` mide los ciclos por dirección de avance, `one.sh` hace el proceso completo de un movimiento (`sl`, `sr`, `k136`; sus ajustes están en `laterales_sigilo_captura_h01/datos`), `glbcheck.py` reproduce el GLB sin Blender y `render_ls.py` con `video_ls.py` arman los videos.
+
+## Quieto, arranque y frenada
+
+`startscan.py` e `idlescan.py` buscan las tomas, `compose.py` arma los tres clips y sus empalmes (ajustes en `quieto_arranque_frenada_h01/datos`), `composechk.py` y `glbjoin.py` los miden, y `seq.py`, `render_sq.py` y `video_sq.py` arman el video.

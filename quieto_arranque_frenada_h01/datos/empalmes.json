@@ -1,0 +1,22 @@
+{
+ "Idle -> Idle": {
+  "mm": 0.0,
+  "grados": 0.0
+ },
+ "Idle -> Walk_Start": {
+  "mm": 0.0,
+  "grados": 0.0
+ },
+ "Walk_Start -> Walk": {
+  "mm": 0.001,
+  "grados": 0.0
+ },
+ "Walk -> Walk_Stop": {
+  "mm": 0.02,
+  "grados": 0.002
+ },
+ "Walk_Stop -> Idle": {
+  "mm": 0.001,
+  "grados": 0.0
+ }
+}

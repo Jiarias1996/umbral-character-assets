@@ -23,8 +23,23 @@ SIDE=cfg.get('dir')=='side';AX=0 if SIDE else 1;f0,L=cfg['f0'],cfg['L'];n=L+1
 def side_heading(path,a,b,f,l):   # facing direction = perpendicular to the travel of the chosen cycle
     q=Src(path,a,b,heading=np.array([0,-1,0.]));d_=q.J['hips'][f+l]-q.J['hips'][f];lt=(q.J['Lth']-q.J['Rth'])[f:f+l].mean(0);return np.array([d_[1],-d_[0],0])*(1 if d_@lt>0 else -1)
 def cyc_heading(path,a,b,f,l): q=Src(path,a,b,heading=np.array([0,-1,0.]));return q.J['hips'][f+l]-q.J['hips'][f]
-hdg=side_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if SIDE else cyc_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if cfg.get('cyc_heading') else None
-S=Src(cfg['src'],cfg.get('a'),cfg.get('b'),heading=hdg);tilt=level(S,AX);smooth(S,cfg.get('hz',9));fps=S.fps
+def face_heading(path,a,b,f,l): q=Src(path,a,b,heading=np.array([0,-1,0.]));lt=(q.J['Lth']-q.J['Rth'])[f:f+l].mean(0);return np.array([lt[1],-lt[0],0])
+def ground0(S):   # standing still: only the floor height can be measured
+    z=np.median(np.r_[S.J['Ltoe'][:,2],S.J['Rtoe'][:,2]])
+    for d in S.J: S.J[d]=S.J[d]-[0,0,z]
+    return 0.0
+hdg=side_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if SIDE else cyc_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if cfg.get('cyc_heading') else face_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if cfg.get('facing') else None
+S=Src(cfg['src'],cfg.get('a'),cfg.get('b'),heading=hdg);tilt=level(S,AX) if not cfg.get('still') else ground0(S);smooth(S,cfg.get('hz',9));fps=S.fps
+if cfg.get('floor_fix'):
+    # the captured skeleton floats a few cm over/under the floor while a foot is planted (rigid bones fitted to markers):
+    # measure it on the planted foot and move the whole body vertically by that amount
+    from scipy.ndimage import gaussian_filter1d as _g1
+    _num=np.zeros(S.n);_den=np.full(S.n,1e-3)
+    for _s in'LR':
+        _t=S.J[_s+'toe'];_a=S.J[_s+'ft'];_v=np.linalg.norm(np.gradient(_t,axis=0),axis=1)*fps;_va=np.linalg.norm(np.gradient(_a,axis=0),axis=1)*fps
+        _q=(_v<.04)&(_va<.04);_z0=np.median(_t[_q,2]);_w=np.clip(1-_v/cfg.get('floor_v',.35),0,1)**2*np.clip((.07-(_t[:,2]-_z0))/.03,0,1);_num+=_w*(_t[:,2]-_z0);_den+=_w
+    _c=_g1(_num,cfg['floor_fix'])/_g1(_den,cfg['floor_fix']);print('floor error cm',round(float(_c.min()*100),1),round(float(_c.max()*100),1))
+    for _d in S.J: S.J[_d]=S.J[_d]-np.c_[np.zeros(S.n),np.zeros(S.n),_c]
 E=int(.35*fps)
 if 'toes' not in cfg: pass
 J,R=S.J,S.R
@@ -61,7 +76,7 @@ def heel_strikes(JJ,fp):
     if SIDE:   # side step: feet farthest apart = phase 0, feet together = phase .5
         q=(JJ['Lft']-JJ['Rft'])[:,0];return {'L':find_peaks(q,distance=int(.35*fp),prominence=.12)[0],'R':find_peaks(-q,distance=int(.35*fp),prominence=.12)[0]}
     return {s:find_peaks(-(JJ[s+'ft']-JJ['hips'])[:,1],distance=int(.6*fp),prominence=.12)[0] for s in'LR'}
-HS0=heel_strikes(J,fps)
+HS0=heel_strikes(J,fps) if not cfg.get('still') else {'L':np.array([0,L]),'R':np.array([L//2])}
 def phase(ev,t):   # continuous gait phase, L strike = integer, R strike = .5
     pts=sorted([(x,0) for x in ev['L']]+[(x,1) for x in ev['R']]);x=[p[0] for p in pts];ph=[pts[0][1]*.5+.5*i for i in range(len(pts))]
     return np.interp(t,x,ph)+np.where(t<x[0],(t-x[0])/(x[1]-x[0])*.5,0)+np.where(t>x[-1],(t-x[-1])/(x[-1]-x[-2])*.5,0)
@@ -76,8 +91,12 @@ if cfg.get('aux'):
         for q in(v,hv):
             c=np.stack([np.interp(grid,pa-q0,q[:,i]) for i in range(3)],1);d=np.linspace(0,1,101)[:,None]*(c[-1]-c[0]);c=c-d;out.append(c-c.mean(0))
         AUX[s]=out
-ph=phase(HS0,np.arange(S.n))
-def aux(s,k): return np.stack([np.interp(ph%1,np.linspace(0,1,101),AUX[s][k][:,i]) for i in range(3)],1) if AUX else np.zeros((S.n,3))
+ph=phase(HS0,np.arange(S.n)) if AUX else np.zeros(S.n)
+ENV=np.ones(S.n)
+if cfg.get('aux_env'):   # starts and stops: the phase-matched shoulder/wrist motion fades with walking speed
+    from scipy.ndimage import gaussian_filter1d as _g
+    _v=_g(np.linalg.norm(np.gradient(J['hips'],axis=0)[:,:2],axis=1)*fps,.15*fps);ENV=np.clip((_v-.1)/(.8*np.percentile(_v,85)-.1),0,1);ENV=ENV*ENV*(3-2*ENV)
+def aux(s,k): return ENV[:,None]*np.stack([np.interp(ph%1,np.linspace(0,1,101),AUX[s][k][:,i]) for i in range(3)],1) if AUX else np.zeros((S.n,3))
 AR=cfg['arm']
 for s in'LR':
     F=full[s];sg=1 if s=='L' else -1;c=SRC[s]
@@ -150,7 +169,9 @@ OUT={};EV={}
 width=cfg['leg']['width'];mid=(hd('LeftUpperLeg')[0]+hd('RightUpperLeg')[0])/2
 cyc=lambda a:np.mod(a,L)
 def runs(m):   # cyclic runs of a boolean loop signal
-    m=m[:L];st=[i for i in range(L) if m[i] and not m[i-1]];return [(i,next(k for k in range(1,L+1) if not m[(i+k)%L])) for i in st]
+    m=m[:L]
+    if m.all(): return [(0,L)]
+    st=[i for i in range(L) if m[i] and not m[i-1]];return [(i,next(k for k in range(1,L+1) if not m[(i+k)%L])) for i in st]
 for s in'LR':
     F=full[s];a=ank[s];P,tt=sole(F);A0=hd(F+'Foot');B0=hd(F+'Toes');q=Q[s];pit=np.degrees(np.arcsin(np.clip(-q[:,2,1],-1,1)))
     vy=np.gradient(a,axis=0)*fps;  # source ankle velocity (scaled)
@@ -242,7 +263,7 @@ def knees(dz):
     for s in'LR':
         H=c+np.einsum('nij,j->ni',DR,hipoff[s]);d=np.linalg.norm(OUT[s]['ank']-H,axis=1);a_,b_=LT[full[s]],LS[full[s]];K[s]=(d/(a_+b_),np.degrees(np.pi-np.arccos(np.clip((a_*a_+b_*b_-d*d)/(2*a_*b_),-1,1))),H)
     return K
-kbias=cfg['leg'].get('knee_bias',0);best=min(np.arange(-.12,.12,.002),key=lambda dz:sum(np.mean((np.maximum(K[1],0)-np.maximum(kn_src[s]+kbias,2))**2)+cfg['leg'].get('wreach',300)*np.mean(np.maximum(K[0]-.999,0)*100) for s,K in knees(dz).items()))+cfg['leg'].get('hip_dz',0)
+kbias=cfg['leg'].get('knee_bias',0);best=min(np.arange(-.12,cfg['leg'].get('dz_max',.12),.002),key=lambda dz:sum(np.mean((np.maximum(K[1],0)-np.maximum(kn_src[s]+kbias,2))**2)+cfg['leg'].get('wreach',300)*np.mean(np.maximum(K[0]-.999,0)*100) for s,K in knees(dz).items()))+cfg['leg'].get('hip_dz',0)
 K=knees(best);pel=hip_s.copy();pel[:,0]+=mid;pel[:,2]+=best
 # soft drop where a leg would over-extend
 mx=cfg['leg'].get('reach',.9955);need=np.zeros(n)
@@ -274,6 +295,7 @@ for _ in range(cfg['leg'].get('knee_smooth_it',6)):
         H=pel+np.einsum('nij,j->ni',DR,hipoff[s]);v=(OUT[s]['ank']-H)[:L];D=np.linalg.norm(v,axis=1);a_,b_=LT[full[s]],LS[full[s]]
         kn=np.pi-np.arccos(np.clip((a_*a_+b_*b_-D*D)/(2*a_*b_),-1,1));ks=gf(kn,cfg['leg'].get('knee_sigma',9),mode='wrap');Dt=np.sqrt(a_*a_+b_*b_+2*a_*b_*np.cos(ks));dz+=wt[s]*(Dt-D)/np.maximum(-v[:,2]/D,.5)
     dz=gf(dz,2.5,mode='wrap');pel[:,2]+=np.r_[dz,dz[0]]
+if cfg['leg'].get('pz_smooth'): _z=gf(pel[:L,2],cfg['leg']['pz_smooth'],mode='wrap');pel[:,2]=np.r_[_z,_z[0]]
 if cfg['leg'].get('swing_free'):
     for s in'LR':
         H=pel+np.einsum('nij,j->ni',DR,hipoff[s]);v=OUT[s]['ank']-H;D=np.linalg.norm(v,axis=1);l=(LT[full[s]]+LS[full[s]]);hi=l*.9985;lo=l*cfg['leg'].get('soft_lo',.965);x=(D-lo)/(hi-lo);D2=np.where(D>lo,lo+(hi-lo)*(1-np.exp(-np.maximum(x,0))),D)

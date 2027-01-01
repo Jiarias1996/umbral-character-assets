@@ -72,7 +72,7 @@ elif who=='B':
         for o,n,r in balls: place(o,h[I[n]],np.eye(3),(r,r,r))
         for s in heel: F=s+'Foot';aim(heel[s],h[I[F]],h[I[F]]+g[I[F]]@RR[F].T@np.array([0,.075,-.075]))
 else:
-    k=.97;trav=float(d['ref_travel'])*k;J=lambda n,f:d['ref_'+n][f%L]*k+(f//L)*RTV;R=lambda n,f:d['refR_'+n][f%L]
+    k=1.0 if 'cam' in d else .97;trav=float(d['ref_travel'])*k;J=lambda n,f:d['ref_'+n][f%L]*k+(f//L)*RTV;R=lambda n,f:d['refR_'+n][f%L]
     seg=[]
     for s,m in(('L',CL),('R',CR)):
         for a,b,r0,r1 in(('ua','fa',.047,.037),('fa','hand',.037,.026),('th','sh',.078,.05),('sh','ft',.052,.034),('ft','toe',.036,.033),('toe','toeend',.033,.022)): seg.append((obj(s+a,taper(r0,r1),m),s+a,s+b))
@@ -95,5 +95,5 @@ c0=(P0[:L]-np.arange(L)[:,None]/L*tv).mean(0)
 for i,f in enumerate(S['frames']):
     fn=f"{out}/{f:05d}.png"
     if os.path.exists(fn): continue
-    upd(f);rig.location=(c0[0]+tv[0]*f/L,c0[1]+tv[1]*f/L,0);sc.render.filepath=fn;bpy.ops.render.render(write_still=True)
+    upd(f);rig.location=tuple(d['camA' if who=='A' else 'cam'][f]) if 'cam' in d else (c0[0]+tv[0]*f/L,c0[1]+tv[1]*f/L,0);sc.render.filepath=fn;bpy.ops.render.render(write_still=True)
 print('DONE',who,v,len(S['frames']))
