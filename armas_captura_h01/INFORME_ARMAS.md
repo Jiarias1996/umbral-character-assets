@@ -69,7 +69,7 @@ El vaivén quedó menor que el de la persona, que camina agazapada y exagera el 
 
 ## 6. Archivos
 
-- `videos/humano01_armas_ABC.mp4`: la escopeta junto a la persona armada, después una secuencia con cada arma desde tres cámaras a la vez, la recarga de cerca y los laterales y el sigilo.
+- `videos/humano01_armas_ABC.mp4`, 45 segundos: la escopeta junto a la persona armada, después una secuencia con cada arma desde tres cámaras a la vez, la recarga de cerca y los laterales y el sigilo.
 - `glb/humano_01_pistola.glb`, `glb/humano_01_escopeta.glb` y sus `.blend`. No reemplazan al archivo de diecinueve movimientos sin arma.
 - `img/poses_armas.png`: lámina de poses.
 - `datos/` y `referencias/`: mediciones, ajustes, eventos y capturas.
