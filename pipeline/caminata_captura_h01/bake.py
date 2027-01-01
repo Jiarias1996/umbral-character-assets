@@ -1,7 +1,10 @@
 """write a retargeted npz as an action on the rig. args: blend_in npz action step blend_out"""
 import bpy,sys,numpy as np
 from mathutils import Matrix
-bi,nz,act,step,bo=sys.argv[-5:];step=int(step);bpy.ops.wm.open_mainfile(filepath=bi);d=np.load(nz);N=[str(x) for x in d['names']];G=d['G'][::step];H=d['H'][::step]
+bi,nz,act,step,bo=sys.argv[-5:];step=int(step);bpy.ops.wm.open_mainfile(filepath=bi);d=np.load(nz);N=[str(x) for x in d['names']];G=d['G'];H=d['H'];L_=len(G)-1
+if L_%step:   # odd cycle: resample evenly so the last key is exactly the first pose of the next cycle
+    t=np.linspace(0,L_,round(L_/step)+1);i0=np.minimum(t.astype(int),L_-1);w_=t-i0;g=G[i0]*(1-w_)[:,None,None,None]+G[i0+1]*w_[:,None,None,None];U,_,Vt=np.linalg.svd(g);G=U@Vt;H=H[i0]*(1-w_)[:,None,None]+H[i0+1]*w_[:,None,None]
+else: G=G[::step];H=H[::step]
 ob=[o for o in bpy.data.objects if o.type=='ARMATURE'][0];sc=bpy.context.scene;sc.render.fps=int(round(float(d['fps'])/step))
 if act in bpy.data.actions: bpy.data.actions.remove(bpy.data.actions[act])
 ob.animation_data_create()

@@ -1,0 +1,12 @@
+{
+ "Walk": {
+  "duracion_s": 2.1667,
+  "salto_al_repetir_mm": 0.0,
+  "diferencia_max_mm": 1.4681
+ },
+ "Run": {
+  "duracion_s": 0.75,
+  "salto_al_repetir_mm": 0.0,
+  "diferencia_max_mm": 2.0651
+ }
+}

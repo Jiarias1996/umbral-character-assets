@@ -3,6 +3,19 @@ import bpy,numpy as np,sys
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
 d=np.load(sys.argv[1]);r=np.load(sys.argv[3] if len(sys.argv)>3 else '/home/claude/work/rig.npz');N=[str(x) for x in r['names']];V=r['v'];W=r['W'];W=W/np.maximum(W.sum(1,keepdims=True),1e-9);tri=r['tri'];RR=r['R'];RH=r['head']
+
+_dirs=[Vector(x).normalized() for x in((1,.13,.07),(-1,.11,-.05),(.09,1,.12),(-.07,-1,.1),(.05,.08,1))]
+def inside(tr,p):
+    """robust inside test: parity of ray crossings in five directions, majority vote"""
+    v=0
+    for d_ in _dirs:
+        o=Vector(p);n_=0
+        for _ in range(24):
+            h=tr.ray_cast(o,d_,3.0)
+            if h[0] is None: break
+            n_+=1;o=h[0]+d_*1e-4
+        v+=n_%2
+    return v>=3
 def ix(f): return [i for i,n in enumerate(N) if f(n)]
 side=lambda s:{'hand':ix(lambda n:n.startswith(s) and any(k in n for k in('Hand','Thumb','Index','Middle','Ring','Little'))),'fore':ix(lambda n:n.startswith(s+'LowerArm')),'up':ix(lambda n:n.startswith(s+'UpperArm') or n.startswith(s+'Elbow'))}
 legs={s:ix(lambda n:n.startswith(s) and any(k in n for k in('Leg','Foot','Toes','Knee'))) for s in('Left','Right')}
@@ -20,7 +33,7 @@ for f in fr:
         m=0;n=0
         for i in np.where(sel)[0]:
             l,nn,_,dist=tr.find_nearest(Vector(P[i]),mx)
-            if l is not None and (Vector(P[i])-l).dot(nn)<0 and dist>.003: m=max(m,dist);n+=1
+            if l is not None and (Vector(P[i])-l).dot(nn)<0 and dist>.003 and inside(tr,P[i]): m=max(m,dist);n+=1
         return m,n
     for s in('Left','Right'):
         S=side(s)

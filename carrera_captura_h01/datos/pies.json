@@ -1,0 +1,16 @@
+{
+ "Left": {
+  "min_z_mm": -3.4759983898791367,
+  "max_slip_mm_per_frame_on_contact": 1.3001992707229535,
+  "drift_flat_foot_mm": [],
+  "min_swing_clear_mm": null
+ },
+ "Right": {
+  "min_z_mm": -2.6124136210384474,
+  "max_slip_mm_per_frame_on_contact": 1.9466941246051814,
+  "drift_flat_foot_mm": [
+   1.335961823602329
+  ],
+  "min_swing_clear_mm": null
+ }
+}

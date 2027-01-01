@@ -86,8 +86,8 @@ for s in'LR':
     M=Fx@Ab;u=u@M.T;h=h@M.T;f=f@M.T
     # frame-by-frame clearance for this body's wide hips: a little abduction plus a little external humeral rotation
     if AR.get('clear'):
-        al=np.load(AR['clear'])[s][(np.arange(S.n)-f0)%L];k=AR.get('clear_rot',.35);B1=ry(-sg*al*(1-k*.5));ap=lambda v:np.einsum('nij,nj->ni',B1,v)
-        u,h,f=ap(u),ap(h),ap(f);Rh=Ro.from_rotvec(np.radians(sg*al*k)[:,None]*unit(-u)).as_matrix();h=np.einsum('nij,nj->ni',Rh,h);f=np.einsum('nij,nj->ni',Rh,f)
+        cz=np.load(AR['clear']);ii=(np.arange(S.n)-f0)%L;al=cz[s][ii];two='r'+s in cz;k=0 if two else AR.get('clear_rot',.35);rot=cz['r'+s][ii] if two else al*k;B1=ry(-sg*al*(1-k*.5));ap=lambda v:np.einsum('nij,nj->ni',B1,v)
+        u,h,f=ap(u),ap(h),ap(f);Rh=Ro.from_rotvec(np.radians(sg*rot)[:,None]*unit(-u)).as_matrix();h=np.einsum('nij,nj->ni',Rh,h);f=np.einsum('nij,nj->ni',Rh,f)
     T[F+'UpperArm']=frame(wd(u),wd(h));T[F+'LowerArm']=frame(wd(f),wd(h))
     hv=aux(s,1)*AR.get('wrist_gain',1.0)
     fr=T[F+'LowerArm'];RL=RR[I[F+'LowerArm']].T@RR[I[F+'Hand']]   # rest relation forearm->hand
@@ -103,7 +103,7 @@ def yawof(Rm): d=-Rm[:,:,1];return np.degrees(np.arctan2(d[:,0],-d[:,1]))
 FOOT={};KH={}
 for s in'LR':
     F=full[s];u=J[s+'sh']-J[s+'th'];f=J[s+'ft']-J[s+'sh'];KH[s]=hinge(R[s+'th'],u,f,-1)
-    Rf=R[s+'ft'];sa=np.linalg.norm(np.gradient(J[s+'ft'],axis=0),axis=1)*fps;sp=np.linalg.norm(np.gradient(J[s+'toe'],axis=0),axis=1)*fps;flat=(sa<.12)&(sp<.12)
+    Rf=R[s+'ft'];sa=np.linalg.norm(np.gradient(J[s+'ft'],axis=0),axis=1)*fps;sp=np.linalg.norm(np.gradient(J[s+'toe'],axis=0),axis=1)*fps;fth=cfg.get('flat_thr',.12);flat=(sa<fth)&(sp<fth)
     Rm=Ro.from_matrix(Rf[flat]).mean().as_matrix();d=(J[s+'toe']-J[s+'ft'])[flat].mean(0);yaw=np.degrees(np.arctan2(d[0],-d[1]))
     Cal=Rm.T@rz(yaw)                          # source-foot local -> level foot frame
     Q=Rf@Cal;FOOT[s]=dict(Q=Q,yaw=yaw,flat=flat,pitch=np.degrees(np.arcsin(np.clip(-Q[:,2,1],-1,1))))  # + = toe up
@@ -125,7 +125,7 @@ def cpos(p,keepy=True):
     if keepy: d=d*[1,0,1]
     p=p-w[:,None]*d;ramp=w[:,None]*(p[-1]-p[0]);return seam(p-ramp)+ramp
 hp=cpos((J['Lth']+J['Rth'])/2);O=np.array([hp[:,0].mean(),hp[0,1],0]);travel=(hp[0,1]-hp[-1,1])*scv[1]
-hip_s=(hp-O)*scv
+hip_s=(hp-O)*scv*np.array([1,1,cfg['leg'].get('bob',1.0)]) if 'bob' not in cfg['leg'] else np.c_[((hp-O)*scv)[:,:2],((hp-O)[:,2].mean()+((hp-O)[:,2]-(hp-O)[:,2].mean())*cfg['leg']['bob'])*sc]
 ank={s:(cpos(J[s+'ft'])-O)*scv for s in'LR'}
 # the stride of both feet must equal the pelvis travel in the loop
 for s in'LR': d=(ank[s][0,1]-ank[s][-1,1])-travel;ank[s][:,1]+=w*d
@@ -146,11 +146,11 @@ for s in'LR':
     vy=np.gradient(a,axis=0)*fps;  # source ankle velocity (scaled)
     # stance = from heel strike (ankle forward speed collapses after the toe-up peak) to toe off (toe tip leaves)
     tip=(cpos(J[s+'toe'])-O)*scv;tv=np.linalg.norm(np.gradient(np.r_[tip[:L],tip[:1]+[0,-travel,0]],axis=0),axis=1)*fps;av=np.linalg.norm(vy,axis=1)
-    st=np.minimum(av,tv)<cfg['leg'].get('vthr',.55);rr=[r for r in runs(st) if r[1]>.35*fps];EV[s]=[]
+    st=np.minimum(av,tv)<cfg['leg'].get('vthr',.55);rr=[r for r in runs(st) if r[1]>cfg['leg'].get('min_stance',.35)*fps];EV[s]=[]
     posR=q.copy();toe=np.zeros(n);pos=np.full((n,3),np.nan)
     stance=[]
     for(i0,ln) in rr:
-        k=(i0+np.arange(ln))%L;p=pit[k];ff=next(i for i in range(ln) if p[i]<2.5);ho=ln-1
+        k=(i0+np.arange(ln))%L;p=pit[k];ff=next((i for i in range(ln) if p[i]<2.5),0);ho=ln-1
         while ho>0 and p[ho]<-4.0: ho-=1
         EV[s].append((i0,ff,ho,ln));stance.append((i0,ln,ff,ho))
     OUT[s]=dict(st=stance,A0=A0,B0=B0,P=P,tt=tt,pit=pit)
@@ -160,7 +160,7 @@ for s in'LR':
     o=OUT[s];F=full[s];q=Q[s];flatw=np.zeros(L)
     for i0,ln,ff,ho in o['st']:
         for k in range(-2,ln+2):
-            u=min(smoothstep((k-ff+5)/10),smoothstep((ho+6-k)/12));flatw[(i0+k)%L]=max(flatw[(i0+k)%L],u)
+            fe=cfg['leg'].get('flat_ease',[5,10,6,12]);u=min(smoothstep((k-ff+fe[0])/fe[1]),smoothstep((ho+fe[2]-k)/fe[3]));flatw[(i0+k)%L]=max(flatw[(i0+k)%L],u)
     flatw=np.r_[flatw,flatw[0]];y=np.degrees(np.arctan2(-q[:,0,1],q[:,1,1]));y=np.unwrap(y,period=360)
     lev=rz(y*cfg['leg'].get('toeout_gain',1.0)+cfg['leg'].get('toeout_add',0)*(1 if s=='L' else -1))
     qg=lev@np.einsum('nji,njk->nik',rz(y),q);o['R']=sl(qg,lev,flatw)
@@ -168,7 +168,7 @@ for s in'LR':
     p=np.degrees(np.arcsin(np.clip(-o['R'][:,2,1],-1,1)));gp,gn=cfg['leg'].get('pitch_up',1.0),cfg['leg'].get('pitch_dn',1.0)
     mixp=.5+.5*np.tanh(p/9);gmix=gn+(gp-gn)*mixp;late=np.zeros(L)
     for i0,ln,ff,ho in o['st']:
-        kx=[(ff+ho)//2,ho-4,ho+12,ln+2,ln+14];kv=[0,.35,1,.35,0];c_=PchipInterpolator(kx,kv)
+        kx=[(ff+ho)//2,ho-4,ho+12,ln+2,ln+14];kv=[0,.35,1,.35,0];kx=[int(q) for q in np.maximum.accumulate(np.array(kx)+np.arange(5)*0)];kx=[kx[0]]+[max(kx[i],kx[0]+i) for i in range(1,5)];kx=sorted(set(kx));kv=kv[:len(kx)];c_=PchipInterpolator(kx,kv)
         for k in range(kx[0],kx[-1]+1): late[(i0+k)%L]=float(c_(k))
     late=np.r_[late,late[0]];o['R']=o['R']@rx(-((gmix-1)*p-cfg['leg'].get('heel_lift',0)*late))
     p=np.degrees(np.arcsin(np.clip(-o['R'][:,2,1],-1,1)))
@@ -194,7 +194,7 @@ for s in'LR':
         # rolling without slipping: the lowest sole points (soft weights) are fixed on the floor
         for k in range(1,ln):
             m=(pts[k][:,2]+pts[k-1][:,2])/2;ww=np.exp(-(m-m.min())/.0015);ww/=ww.sum();d=(ww[:,None]*(pts[k-1]-pts[k])).sum(0);rel[k]=rel[k-1]+[d[0],d[1],0]
-        m0=(ff+ho)//2;wrap=np.array([0,-travel,0])*((i0+m0)//L);anc=a[(i0+m0)%L]+wrap;rel=rel-rel[m0]
+        m0=(ff+ho)//2;wrap=np.array([0,-travel,0])*((i0+m0)//L);anc=a[(i0+m0)%L]+wrap;rel=rel-rel[min(m0,ln-1)]
         tr_=np.c_[anc[0]+rel[:,0],anc[1]+rel[:,1],z];ends.append((i0,ln,tr_))
     o['ends']=ends;o['a']=a
 # lateral placement: captured step-to-step variation kept, mean step width set for this body
@@ -237,7 +237,12 @@ K=knees(best);pel=hip_s.copy();pel[:,0]+=mid;pel[:,2]+=best
 # soft drop where a leg would over-extend
 mx=cfg['leg'].get('reach',.9955);need=np.zeros(n)
 for s in'LR':
-    H=K[s][2];A=OUT[s]['ank'];l=(LT[full[s]]+LS[full[s]])*mx;hor=np.linalg.norm((A-H)[:,:2],axis=1);zmax=A[:,2]+np.sqrt(np.maximum(l*l-hor*hor,1e-6));need=np.minimum(need,zmax-H[:,2])
+    H=K[s][2];A=OUT[s]['ank'];l=(LT[full[s]]+LS[full[s]])*mx;hor=np.linalg.norm((A-H)[:,:2],axis=1);zmax=A[:,2]+np.sqrt(np.maximum(l*l-hor*hor,1e-6));nd_=zmax-H[:,2]
+    if cfg['leg'].get('swing_free'):   # in running only the planted foot may pull the pelvis down; a swinging foot adapts instead
+        m_=np.zeros(L)
+        for i0,ln,ff,ho in OUT[s]['st']: m_[(i0+np.arange(ln-cfg['leg'].get('to_free',3)))%L]=1
+        m_=np.r_[m_,m_[0]];nd_=np.where(m_>0,nd_,0)
+    need=np.minimum(need,nd_)
 from scipy.ndimage import minimum_filter1d
 nd=need[:L].copy();cur=np.zeros(L)
 for _ in range(12):
@@ -259,6 +264,19 @@ for _ in range(cfg['leg'].get('knee_smooth_it',6)):
         H=pel+np.einsum('nij,j->ni',DR,hipoff[s]);v=(OUT[s]['ank']-H)[:L];D=np.linalg.norm(v,axis=1);a_,b_=LT[full[s]],LS[full[s]]
         kn=np.pi-np.arccos(np.clip((a_*a_+b_*b_-D*D)/(2*a_*b_),-1,1));ks=gf(kn,cfg['leg'].get('knee_sigma',9),mode='wrap');Dt=np.sqrt(a_*a_+b_*b_+2*a_*b_*np.cos(ks));dz+=wt[s]*(Dt-D)/np.maximum(-v[:,2]/D,.5)
     dz=gf(dz,2.5,mode='wrap');pel[:,2]+=np.r_[dz,dz[0]]
+if cfg['leg'].get('swing_free'):
+    for s in'LR':
+        H=pel+np.einsum('nij,j->ni',DR,hipoff[s]);v=OUT[s]['ank']-H;D=np.linalg.norm(v,axis=1);l=(LT[full[s]]+LS[full[s]]);hi=l*.9985;lo=l*cfg['leg'].get('soft_lo',.965);x=(D-lo)/(hi-lo);D2=np.where(D>lo,lo+(hi-lo)*(1-np.exp(-np.maximum(x,0))),D)
+        st_=np.zeros(L)
+        for i0,ln,ff,ho in OUT[s]['st']: st_[(i0+np.arange(ln-3))%L]=1
+        st_=gf(st_,cfg['leg'].get('soft_sig',2.5),mode='wrap');st_=np.clip(st_*1.0,0,1);st_=np.r_[st_,st_[0]];D2=D2*(1-st_)+np.minimum(D,hi)*st_
+        A=H+v*(D2/D)[:,None]
+        # landing and toe-off: ease the velocity change over a few frames (the planted part of the stance is not touched)
+        sg_=cfg['leg'].get('ease_sig',4);core=np.zeros(L);e0_,e1_=cfg['leg'].get('ease_in',4),cfg['leg'].get('ease_out',4)
+        for i0,ln,ff,ho in OUT[s]['st']: core[(i0+np.arange(e0_,ln-e1_))%L]=1
+        core=gf(core,2,mode='wrap');ramp=np.outer(np.arange(n)/L,[0,-travel,0]);B_=(A-ramp)[:L]
+        for _ in range(cfg['leg'].get('ease_it',3)): B_=gf(B_,sg_,axis=0,mode='wrap')*(1-core[:,None])+B_*core[:,None]
+        A=np.r_[B_,B_[:1]]+ramp;cl=np.array([solepts(OUT[s],i)[:,2].min()+A[i,2] for i in range(n)]);A[:,2]+=np.maximum(-cl,0);OUT[s]['ank']=A
 pel_h={s:pel+np.einsum('nij,j->ni',DR,hipoff[s]) for s in'LR'}
 for s in'LR':
     F=full[s];H=pel_h[s];A=OUT[s]['ank'];a_,b_=LT[F],LS[F];d=A-H;D=np.linalg.norm(d,axis=1);D=np.minimum(D,(a_+b_)*.9995);e=unit(d);x=(a_*a_-b_*b_+D*D)/(2*D);hh=np.sqrt(np.maximum(a_*a_-x*x,0))
@@ -297,7 +315,7 @@ if 'dbg' in cfg or len(sys.argv)>3:
     for s in'LR':
         F=full[s];a,b,c=HD[:,I[F+'UpperLeg']],HD[:,I[F+'LowerLeg']],HD[:,I[F+'Foot']];k=ang(b-a,c-b);rs=np.linalg.norm(c-a,axis=1)/(LT[F]+LS[F]);hs=(J[s+'ft']-J[s+'th'])[idx];r0=np.linalg.norm(hs,axis=1)/leg_s
         print(s,'f:kneeS/kneeT reachS/T dyS*sc/dyT dzS/dzT')
-        for f in range(0,132,6): print(f"{f}:{kn_src[s][f]:.0f}/{k[f]:.0f} {r0[f]:.2f}/{rs[f]:.2f} {hs[f,1]*sc:.2f}/{(c-a)[f,1]:.2f} {hs[f,2]*sc:.2f}/{(c-a)[f,2]:.2f}",end=' | ')
+        for f in range(0,min(n,132),6): print(f"{f}:{kn_src[s][f]:.0f}/{k[f]:.0f} {r0[f]:.2f}/{rs[f]:.2f} {hs[f,1]*sc:.2f}/{(c-a)[f,1]:.2f} {hs[f,2]*sc:.2f}/{(c-a)[f,2]:.2f}",end=' | ')
         print()
     print('leg',leg_s,leg_t,'src thigh/shank',np.median(np.linalg.norm(J['Lsh']-J['Lth'],axis=1)),np.median(np.linalg.norm(J['Lft']-J['Lsh'],axis=1)),LT,LS,'src hipH',J['Lth'][:,2].mean(),'ank',np.median(J['Lft'][FOOT['L']['flat'],2]))
     for s in'LR': print(s,'sole',[(round(float(p[1]-OUT[s]['A0'][1]),3),round(float(p[2]),3)) for p in OUT[s]['P']],'pitch@HS',[round(float(OUT[s]['pitch'][(e[0])%L]),1) for e in EV[s]],'max',OUT[s]['pitch'].max().round(1),OUT[s]['pitch'].min().round(1),'yaw',FOOT[s]['yaw'])
