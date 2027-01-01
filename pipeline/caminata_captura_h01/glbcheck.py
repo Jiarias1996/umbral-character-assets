@@ -25,5 +25,5 @@ for c in sys.argv[3:]:
         b_=str(b_)
         if b_ not in nm: continue
         p=glob(nm[b_])[1];p=np.stack([p[:,0],-p[:,2],p[:,1]],1);e.append(np.linalg.norm(p-d['H'][:,j],axis=1).max());jump.append(np.linalg.norm(p[-1]-p[0]-TV))
-    out[k]=dict(duracion_s=round(float(dur),4),huesos=len(e),salto_al_repetir_mm=round(max(jump)*1000,3) if k not in('Walk_Start','Walk_Stop','Walk_To_Run','Run_To_Walk','Run_Stop') else None,diferencia_max_mm=round(max(e)*1000,3));print(k,out[k])
+    out[k]=dict(duracion_s=round(float(dur),4),huesos=len(e),salto_al_repetir_mm=round(max(jump)*1000,3) if k not in('Walk_Start','Walk_Stop','Walk_To_Run','Run_To_Walk','Run_Stop') and 'Turn' not in k else None,diferencia_max_mm=round(max(e)*1000,3));print(k,out[k])
 json.dump(out,open(sys.argv[2],'w'),indent=1)

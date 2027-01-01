@@ -30,3 +30,7 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 ## De caminar a correr, de correr a caminar y frenada
 
 `transcan.py` busca las tomas, `stick3.py` las muestra en su esqueleto, `retarget.py` las adapta sin repetirlas (`open`, `mirror`, `gait_mix`, `vel_span`, `toe_h`; ajustes en `j55.json` y `j57.json`), `trans.py` arma los tres clips, `armpost.py` despeja los brazos, `transchk.py` mide los empalmes, y `seq2.py`, `render_wr.py` y `video_wr.py` arman el video.
+
+## Giros
+
+`turnscan.py` muestra rumbo y apoyos de cada toma, `retarget.py` las adapta con cambio de rumbo (`turn`; ajustes en `t17.json`, `t19.json`, `w19.json` y `w17.json`), `turns.py` arma los cuatro clips con el recorrido y el rumbo en el hueso `Root`, `turnchk.py` y `turncmp.py` los miden, y `seq3.py`, `render_tn.py` y `video_tn.py` arman el video.

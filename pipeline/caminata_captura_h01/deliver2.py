@@ -10,7 +10,7 @@ ob=[o for o in bpy.data.objects if o.type=='ARMATURE'][0]
 for n in names:
     ip=bpy.data.actions[n].copy();ip.name=n+'_InPlace';ip.use_fake_user=True
     for f in ip.layers[0].strips[0].channelbags[0].fcurves:
-        if f.data_path=='pose.bones["Root"].location':
+        if f.data_path.startswith('pose.bones["Root"]'):   # neither path nor heading: the game moves and turns the character
             k=len(f.keyframe_points);v=[0.0]*(2*k);f.keyframe_points.foreach_get('co',v);v[1::2]=[v[1]]*k;f.keyframe_points.foreach_set('co',v);f.update()
 ob.animation_data.action=bpy.data.actions[names[0]];bpy.context.scene.frame_start=0
 for _ in range(10): bpy.data.orphans_purge()

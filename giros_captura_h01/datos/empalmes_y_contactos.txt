@@ -1,0 +1,20 @@
+Idle -> Turn_Left_90: 0.00 mm, 0.00°, salto de velocidad 0.037 m/s LeftLowerLeg
+Turn_Left_90 -> Idle: 0.00 mm, 0.00°, salto de velocidad 0.029 m/s LeftMiddleDistal
+Idle -> Turn_Right_90: 0.00 mm, 0.00°, salto de velocidad 0.036 m/s RightLowerLeg
+Turn_Right_90 -> Idle: 0.00 mm, 0.00°, salto de velocidad 0.012 m/s RightLowerLeg
+Walk -> Walk_Turn_Left_90: 0.00 mm, 0.00°, salto de velocidad 0.146 m/s LeftLowerLeg
+Walk_Turn_Left_90 -> Walk: 0.00 mm, 0.00°, salto de velocidad 0.145 m/s LeftLowerLeg
+Walk -> Walk_Turn_Right_90: 0.00 mm, 0.00°, salto de velocidad 0.145 m/s LeftLowerLeg
+Walk_Turn_Right_90 -> Walk: 0.00 mm, 0.00°, salto de velocidad 0.146 m/s LeftLowerLeg
+Turn_Left_90 acel Hips:3@39 UpperChest:3@36 Head:3@36 LeftHand:12@10 RightHand:6@107 LeftLowerLeg:20@75 RightLowerLeg:29@95 LeftFoot:17@48 RightFoot:15@105
+  Left: desliza máx 3.5 mm en [28, 29, 27, 30], punto más quieto 2.2 mm, piso mín -0.4 mm en 24
+  Right: desliza máx 3.4 mm en [110, 109, 108, 102], punto más quieto 2.7 mm, piso mín -0.1 mm en 91
+Turn_Right_90 acel Hips:3@34 UpperChest:2@10 Head:3@194 LeftHand:6@10 RightHand:4@19 LeftLowerLeg:20@175 RightLowerLeg:18@89 LeftFoot:14@127 RightFoot:12@38
+  Left: desliza máx 3.3 mm en [126, 127, 125, 124], punto más quieto 1.5 mm, piso mín -0.9 mm en 115
+  Right: desliza máx 2.5 mm en [26, 25, 27, 24], punto más quieto 1.2 mm, piso mín 0.2 mm en 14
+Walk_Turn_Left_90 acel Hips:7@10 UpperChest:8@9 Head:8@9 LeftHand:18@9 RightHand:15@15 LeftLowerLeg:43@12 RightLowerLeg:25@0 LeftFoot:33@211 RightFoot:28@147
+  Left: desliza máx 2.4 mm en [127, 128, 125, 126], punto más quieto 1.1 mm, piso mín -1.6 mm en 8
+  Right: desliza máx 1.4 mm en [163, 232, 164, 15], punto más quieto 1.1 mm, piso mín -2.2 mm en 70
+Walk_Turn_Right_90 acel Hips:13@15 UpperChest:13@15 Head:13@15 LeftHand:19@204 RightHand:20@15 LeftLowerLeg:65@148 RightLowerLeg:30@95 LeftFoot:47@197 RightFoot:34@131
+  Left: desliza máx 2.1 mm en [113, 109, 112, 119], punto más quieto 1.0 mm, piso mín -1.6 mm en 10
+  Right: desliza máx 1.5 mm en [216, 147, 146, 15], punto más quieto 1.3 mm, piso mín -2.2 mm en 70

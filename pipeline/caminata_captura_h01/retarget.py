@@ -29,7 +29,9 @@ def ground0(S):   # standing still: only the floor height can be measured
     for d in S.J: S.J[d]=S.J[d]-[0,0,z]
     return 0.0
 hdg=side_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if SIDE else cyc_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if cfg.get('cyc_heading') else face_heading(cfg['src'],cfg.get('a'),cfg.get('b'),f0,L) if cfg.get('facing') else None
-if cfg.get('open'): hdg=cyc_heading(cfg['src'],cfg.get('a'),cfg.get('b'),cfg['open_heading'][0],cfg['open_heading'][1]-cfg['open_heading'][0])
+TURN=bool(cfg.get('turn'))   # the heading changes during the take
+if cfg.get('open_face'): hdg=face_heading(cfg['src'],cfg.get('a'),cfg.get('b'),cfg['open_face'][0],cfg['open_face'][1]-cfg['open_face'][0])
+elif cfg.get('open'): hdg=cyc_heading(cfg['src'],cfg.get('a'),cfg.get('b'),cfg['open_heading'][0],cfg['open_heading'][1]-cfg['open_heading'][0])
 S=Src(cfg['src'],cfg.get('a'),cfg.get('b'),heading=hdg);tilt=level(S,AX) if not cfg.get('still') else ground0(S);smooth(S,cfg.get('hz',9));fps=S.fps
 if cfg.get('floor_fix'):
     # the captured skeleton floats a few cm over/under the floor while a foot is planted (rigid bones fitted to markers):
@@ -78,6 +80,8 @@ T['Hips']=hipsR@RR[I['Hips']]
 for b,w in zip(('Spine','Chest','UpperChest'),cfg.get('trunk_w',(.30,.68,1.0))): T[b]=sl(hipsR,tho,np.full(len(tho),w))@RR[I[b]]
 T['Neck']=neckR@RR[I['Neck']];T['Head']=headR@RR[I['Head']]
 # ---- arms ----
+def pelvis_fwd():   # horizontal forward direction of the pelvis
+    l_=J['Lth']-J['Rth'];l_=l_*[1,1,0];return unit(np.c_[l_[:,1],-l_[:,0],l_[:,0]*0])
 SRC={}
 for s in'LR':
     F=full[s];u=J[s+'fa']-J[s+'ua'];f=J[s+'hand']-J[s+'fa'];h=hinge(R[s+'ua'],u,f,1)
@@ -87,6 +91,7 @@ def heel_strikes(JJ,fp):
     from scipy.signal import find_peaks
     if SIDE:   # side step: feet farthest apart = phase 0, feet together = phase .5
         q=(JJ['Lft']-JJ['Rft'])[:,0];return {'L':find_peaks(q,distance=int(.35*fp),prominence=.12)[0],'R':find_peaks(-q,distance=int(.35*fp),prominence=.12)[0]}
+    if TURN and JJ is J: fw_=pelvis_fwd();return {s:find_peaks(((JJ[s+'ft']-JJ['hips'])*fw_).sum(1),distance=int(.6*fp),prominence=.12)[0] for s in'LR'}
     return {s:find_peaks(-(JJ[s+'ft']-JJ['hips'])[:,1],distance=int(.6*fp),prominence=.12)[0] for s in'LR'}
 HS0=heel_strikes(J,fps) if not cfg.get('still') else {'L':np.array([0,L]),'R':np.array([L//2])}
 def phase(ev,t):   # continuous gait phase, L strike = integer, R strike = .5
@@ -143,7 +148,9 @@ for s in'LR':
     F=full[s];u=J[s+'sh']-J[s+'th'];f=J[s+'ft']-J[s+'sh'];KH[s]=hinge(R[s+'th'],u,f,-1)
     Rf=R[s+'ft'];sa=np.linalg.norm(np.gradient(J[s+'ft'],axis=0),axis=1)*fps;sp=np.linalg.norm(np.gradient(J[s+'toe'],axis=0),axis=1)*fps;fth=cfg.get('flat_thr',.12);flat=(sa<fth)&(sp<fth)
     Rm=Ro.from_matrix(Rf[flat]).mean().as_matrix();d=(J[s+'toe']-J[s+'ft'])[flat].mean(0);yaw=np.degrees(np.arctan2(d[0],-d[1]))
-    Cal=Rm.T@rz(yaw)                          # source-foot local -> level foot frame
+    if TURN:
+        d_=J[s+'toe']-J[s+'ft'];yw=np.degrees(np.arctan2(d_[:,0],-d_[:,1]));Cal=Ro.from_matrix(np.einsum('nji,njk->nik',Rf[flat],rz(yw[flat]))).mean().as_matrix()
+    else: Cal=Rm.T@rz(yaw)                          # source-foot local -> level foot frame
     Q=Rf@Cal;FOOT[s]=dict(Q=Q,yaw=yaw,flat=flat,pitch=np.degrees(np.arcsin(np.clip(-Q[:,2,1],-1,1))))  # + = toe up
     # toe bend relative to the foot
     d1=J[s+'toe']-J[s+'ft'];d2=J[s+'toeend']-J[s+'toe'];t=np.degrees(np.arcsin(unit(d2)[:,2])-np.arcsin(unit(d1)[:,2]));FOOT[s]['toe']=t-np.median(t[flat])
@@ -249,7 +256,15 @@ for s in'LR':
 sepx=OUT['L']['c']-OUT['R']['c'];ctr=(OUT['L']['c']+OUT['R']['c'])/2
 for s in'LR':
     o=OUT[s];dx=(1 if s=='L' else -1)*cfg['leg'].get('side_add',0) if SIDE else (mid+(1 if s=='L' else -1)*width/2)-o['c'];a=o['a'];a[:,0]+=dx
-    for _,_,t in o['ends']: t[:,0]+=dx
+    if TURN:   # wider stance along the pelvis' own left-right axis: constant while a foot is planted, moving only in swing
+        a[:,0]-=dx;fw_=pelvis_fwd()[:L];lt_=np.c_[-fw_[:,1],fw_[:,0]];ad=(1 if s=='L' else -1)*cfg['leg'].get('side_add',0);lv=np.full((L,2),np.nan)
+        for i0,ln,ff,ho in o['st']: lv[(i0+np.arange(ln))%L]=lt_[(i0+(ff+ho)//2)%L]
+        k_=np.where(~np.isnan(lv[:,0]))[0]
+        for j_ in(0,1): lv[:,j_]=np.interp(np.arange(L),k_,lv[k_,j_],period=L)
+        sh_=lv*ad;a[:,:2]+=np.r_[sh_,sh_[:1]]
+        for (i0,ln,t) in o['ends']: t[:,:2]+=sh_[(i0+ln//2)%L]
+    else:
+        for _,_,t in o['ends']: t[:,0]+=dx
     full_=np.zeros((L,3));a2=lambda i:a[i%L]+TV*(i//L)
     E_=o['ends'];m=len(E_)
     for j,(i0,ln,t) in enumerate(E_):
@@ -331,7 +346,7 @@ if cfg['leg'].get('swing_free'):
 pel_h={s:pel+np.einsum('nij,j->ni',DR,hipoff[s]) for s in'LR'}
 for s in'LR':
     F=full[s];H=pel_h[s];A=OUT[s]['ank'];a_,b_=LT[F],LS[F];d=A-H;D=np.linalg.norm(d,axis=1);D=np.minimum(D,(a_+b_)*.9995);e=unit(d);x=(a_*a_-b_*b_+D*D)/(2*D);hh=np.sqrt(np.maximum(a_*a_-x*x,0))
-    hx=kh[s];hx=unit(hx-(hx*e).sum(1,keepdims=True)*e);fwd=np.cross(hx,e);fwd*=np.sign(-(fwd[:,1:2]));k=H+e*x[:,None]+fwd*hh[:,None]
+    hx=kh[s];hx=unit(hx-(hx*e).sum(1,keepdims=True)*e);fwd=np.cross(hx,e);fwd*=np.sign(-(fwd[:,1:2])) if not TURN else np.sign((fwd*pelvis_fwd()[idx]).sum(1,keepdims=True));k=H+e*x[:,None]+fwd*hh[:,None]
     T[F+'UpperLeg']=frame(k-H,hx);T[F+'LowerLeg']=frame(A-k,hx);T[F+'KneeHelper']=sl(T[F+'UpperLeg'],T[F+'LowerLeg'],np.full(n,.5))
     T[F+'Foot']=OUT[s]['R']@RR[I[F+'Foot']];T[F+'Toes']=OUT[s]['R']@rx(-OUT[s]['toe'])@RR[I[F+'Toes']]
 # ---------------- fingers: relaxed cascade, slightly different per hand ----------------

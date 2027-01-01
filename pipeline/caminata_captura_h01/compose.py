@@ -38,7 +38,7 @@ def solve(G,P,A):
     n=len(G);G=G.copy();P=ease_reach(G,P,A);DR=np.einsum('nij,kj->nik',G[:,I['Hips']],RR[I['Hips']]);over=0
     for s,F in full.items():
         Hp=P+np.einsum('nij,j->ni',DR,RH[I[F+'UpperLeg']]-hc);d=A[s]-Hp;D=np.linalg.norm(d,axis=1);a,b=LT[s],LS[s];over=max(over,(D/(a+b)).max());D=np.minimum(D,(a+b)*.9995);e=unit(d)
-        hx=G[:,I[F+'UpperLeg'],:,0];hx=unit(hx-(hx*e).sum(1,keepdims=True)*e);x=(a*a-b*b+D*D)/(2*D);h=np.sqrt(np.maximum(a*a-x*x,0));fw=np.cross(hx,e);fw*=np.sign(-fw[:,1:2]);k=Hp+e*x[:,None]+fw*h[:,None]
+        hx=G[:,I[F+'UpperLeg'],:,0];hx=unit(hx-(hx*e).sum(1,keepdims=True)*e);x=(a*a-b*b+D*D)/(2*D);h=np.sqrt(np.maximum(a*a-x*x,0));fw=np.cross(hx,e);fw*=np.sign((fw@np.array([0,0,0.])[:,None])+(fw*np.einsum('nij,j->ni',DR,[0,-1,0])).sum(1,keepdims=True));k=Hp+e*x[:,None]+fw*h[:,None]
         def fr(y): y=unit(y);return np.stack([hx,y,np.cross(hx,y)],-1)
         G[:,I[F+'UpperLeg']]=fr(k-Hp);G[:,I[F+'LowerLeg']]=fr(Hp+e*D[:,None]-k);G[:,I[F+'KneeHelper']]=slerp(G[:,I[F+'UpperLeg']],G[:,I[F+'LowerLeg']],.5)
     H=np.zeros((n,len(N),3))
