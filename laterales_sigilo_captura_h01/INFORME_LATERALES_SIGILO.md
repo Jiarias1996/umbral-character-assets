@@ -4,7 +4,7 @@ Fecha: 01/01/2027. Rama: `caminata-captura-real-h01`, carpeta `laterales_sigilo_
 
 ## 1. Capturas elegidas
 
-Medí 49 tomas de CMU sobre su esqueleto original: cuánto se parece el final del ciclo al principio, ruido de los marcadores, dirección del avance, rodillas y si los pies quedan quietos al apoyar.
+Medí 49 archivos de CMU (algunos son la misma toma con dos números) sobre su esqueleto original: cuánto se parece el final del ciclo al principio, ruido de los marcadores, dirección del avance, rodillas y si los pies quedan quietos al apoyar.
 
 | Movimiento | Captura | Por qué |
 |---|---|---|
