@@ -14,3 +14,7 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 ## Carrera
 
 `runscan.py` mide las corridas de CMU, `retarget.py r0907.json` las adapta (con fase de vuelo), `armclear3.py` despeja antebrazos girando el brazo hacia afuera antes que abriéndolo, `deliver2.py` arma el archivo con todos los clips y `loopchk.py` verifica el cierre del ciclo en el `.glb`. La caminata da exactamente el mismo resultado con esta versión de `retarget.py`.
+
+## Carrera
+
+`render_run.py` y `video_run.py` arman los cuadros y el video de `carrera_captura_h01`. El resto del proceso es el mismo de la caminata.
