@@ -1,0 +1,1 @@
+GROUND {"Idle": 1.7, "Run": 2.2, "Run_Start": 1.7, "Run_Stop": 1.7, "Walk": 3.1, "Walk_Start": 1.7, "Walk_Stop": 1.7}

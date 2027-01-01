@@ -1,0 +1,88 @@
+{
+ "Left": {
+  "armpit_x": 0.185,
+  "shoulder_old": [
+   0.15690000355243683,
+   0.030300000682473183,
+   1.344599962234497
+  ],
+  "shoulder_new": [
+   0.168,
+   0.052,
+   1.3367
+  ],
+  "shoulder_moved_mm": 25.6,
+  "elbow_old": [
+   0.44940000772476196,
+   0.051899999380111694,
+   1.347499966621399
+  ],
+  "elbow_new": [
+   0.4494,
+   0.0504,
+   1.347
+  ],
+  "elbow_moved_mm": 1.5,
+  "wrist_old": [
+   0.6794999837875366,
+   0.027400000020861626,
+   1.347000002861023
+  ],
+  "wrist_new": [
+   0.6795,
+   0.0368,
+   1.3486
+  ],
+  "wrist_moved_mm": 9.5,
+  "upperarm_len_old": 0.2933,
+  "upperarm_len_new": 0.2816,
+  "forearm_len_old": 0.2314,
+  "forearm_len_new": 0.2305
+ },
+ "Right": {
+  "armpit_x": 0.185,
+  "shoulder_old": [
+   -0.15690000355243683,
+   0.030300000682473183,
+   1.344599962234497
+  ],
+  "shoulder_new": [
+   -0.168,
+   0.052,
+   1.3367
+  ],
+  "shoulder_moved_mm": 25.6,
+  "elbow_old": [
+   -0.44940000772476196,
+   0.05270000174641609,
+   1.3461999893188477
+  ],
+  "elbow_new": [
+   -0.4494,
+   0.0504,
+   1.347
+  ],
+  "elbow_moved_mm": 2.5,
+  "wrist_old": [
+   -0.6794999837875366,
+   0.027000000700354576,
+   1.3494999408721924
+  ],
+  "wrist_new": [
+   -0.6795,
+   0.0368,
+   1.3486
+  ],
+  "wrist_moved_mm": 9.8,
+  "upperarm_len_old": 0.2933,
+  "upperarm_len_new": 0.2816,
+  "forearm_len_old": 0.2316,
+  "forearm_len_new": 0.2305
+ },
+ "rolls_after": {
+  "LeftUpperArm": 87.9,
+  "LeftLowerArm": 89.6,
+  "RightUpperArm": -87.9,
+  "RightLowerArm": -89.6
+ }
+}

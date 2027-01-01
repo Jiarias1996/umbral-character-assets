@@ -1,0 +1,63 @@
+{
+ "nota": "Prueba 4a: posiciones de los 58 huesos que deforman, Blender vs reproductor glTF independiente (gltf_eval.py), por cuadro",
+ "clips": {
+  "v3_Run": {
+   "cuadros": 20,
+   "huesos": 58,
+   "dif_max_mm": 0.0031,
+   "error_bind_ibm": 1.5704223579377353e-06
+  },
+  "v3_Walk": {
+   "cuadros": 31,
+   "huesos": 58,
+   "dif_max_mm": 0.0023,
+   "error_bind_ibm": 1.5704223579377353e-06
+  },
+  "v3_Idle": {
+   "cuadros": 241,
+   "huesos": 58,
+   "dif_max_mm": 0.0015,
+   "error_bind_ibm": 1.5704223579377353e-06
+  },
+  "v4_Run": {
+   "cuadros": 20,
+   "huesos": 58,
+   "dif_max_mm": 0.0031,
+   "error_bind_ibm": 1.5704223579377353e-06
+  },
+  "v4_Walk": {
+   "cuadros": 31,
+   "huesos": 58,
+   "dif_max_mm": 0.0023,
+   "error_bind_ibm": 1.5704223579377353e-06
+  },
+  "v4_Idle": {
+   "cuadros": 241,
+   "huesos": 58,
+   "dif_max_mm": 0.0015,
+   "error_bind_ibm": 1.5704223579377353e-06
+  }
+ },
+ "capas_v3": {
+  "constraints": 0,
+  "drivers": 0,
+  "nla_tracks": 28,
+  "nla_tracks_unmuted": 0,
+  "mesh_shape_keys": 0,
+  "mesh_modifiers": [
+   "ARMATURE"
+  ],
+  "object_constraints": 0
+ },
+ "capas_v4": {
+  "constraints": 0,
+  "drivers": 0,
+  "nla_tracks": 7,
+  "nla_tracks_unmuted": 0,
+  "mesh_shape_keys": 0,
+  "mesh_modifiers": [
+   "ARMATURE"
+  ],
+  "object_constraints": 0
+ }
+}
