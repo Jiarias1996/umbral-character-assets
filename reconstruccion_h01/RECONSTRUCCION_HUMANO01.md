@@ -128,6 +128,11 @@ Se interpolan con un spline periódico. La clavícula acompaña: 5° atrás y 6�
 | Rigify | incluido en Blender | no usado por la misma razón que BlenRig |
 | Documentación de Godot (retargeting 3D) | — | no leída hoy: el sitio de Godot está bloqueado en esta máquina |
 
+## Videos
+
+- `videos/humano01_carrera_antes_despues_8camaras.mp4`: antes y después con las mismas cámaras (frente, lateral, trasera, 3/4, brazos y hombros, manos, piernas, esqueleto superpuesto, cámara lenta x4, caminata y reposo).
+- `videos/humano01_recorrido_pasillo.mp4`: el personaje recorre 25 m de un pasillo: reposo, arranque, caminata, frenada, reposo, arranque de carrera, carrera y frenada.
+
 ## 7. Qué falta o sigue débil
 
 - **Godot:** hace falta permitir godotengine.org (o las descargas de Godot en GitHub) en la configuración de red para hacer la prueba 4c. Para la prueba 5 hace falta el proyecto del juego.
