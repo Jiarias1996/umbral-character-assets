@@ -75,7 +75,7 @@ Las salidas sobre el otro pie usan la misma toma espejada. `Run_Start` sale de C
 
 ## 7. Archivos
 
-- `videos/humano01_cara_retroceso_disparo_respuesta.mp4`
+- `videos/humano01_cara_retroceso_disparo_respuesta.mp4`, 58 segundos.
 - `glb/` y `blender/`: los tres archivos.
 - `MOVIMIENTOS_FALTANTES.md`: lo que falta para NPC y protagonista, con la toma candidata de cada uno.
 - `COMO_USARLO_EN_GODOT.md`, `LICENCIAS.md`, `datos/` e `img/`.
