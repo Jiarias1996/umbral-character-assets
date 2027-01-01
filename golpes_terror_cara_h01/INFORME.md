@@ -69,7 +69,7 @@ La cara está animada a mano, sin captura. Ahora tiene 44.665 triángulos en tot
 
 ## 6. Archivos
 
-- `videos/humano01_golpes_terror_cara.mp4`
+- `videos/humano01_golpes_terror_cara.mp4`, 55 segundos.
 - `glb/` y `blender/`: los tres archivos.
 - `MOVIMIENTOS_FALTANTES.md`: la lista actualizada. Quedan 134, 30 de ellos imprescindibles.
 - `COMO_USARLO_EN_GODOT.md`, `LICENCIAS.md`, `datos/` e `img/`.

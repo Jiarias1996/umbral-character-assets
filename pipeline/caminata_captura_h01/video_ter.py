@@ -7,7 +7,7 @@ def put(cells,title,sp='Velocidad normal'):
     global n
     im=Image.new('RGB',(W,H),BG);D=ImageDraw.Draw(im);cw=W//len(cells)
     for i,(p,t) in enumerate(cells):
-        x=Image.open(R+p).convert('RGB');r=min(cw/x.width,CH/x.height);z=x.resize((cw,CH) if abs(x.width/x.height/(cw/CH)-1)<.05 else (round(x.width*r),round(x.height*r)),Image.LANCZOS);im.paste(z,(i*cw+(cw-z.width)//2,T+(CH-z.height)//2));D.text((i*cw+14,56),t,fill=WH,font=f(18))
+        x=Image.open(R+p).convert('RGB');x=x.crop((62,0,442,405)) if p[:3]=='c1_' else x;r=min(cw/x.width,CH/x.height);z=x.resize((cw,CH) if abs(x.width/x.height/(cw/CH)-1)<.05 else (round(x.width*r),round(x.height*r)),Image.LANCZOS);im.paste(z,(i*cw+(cw-z.width)//2,T+(CH-z.height)//2));D.text((i*cw+14,56),t,fill=WH,font=f(18))
     D.text((14,14),title,fill='white',font=f(25));D.text((W-14,14),sp,fill='white' if 'normal' in sp else (255,190,60),font=f(25),anchor='ra')
     for x in range(1,len(cells)): D.line([(x*cw,T),(x*cw,H)],fill=BG,width=4)
     im.save(f'{O}/{n:05d}.jpg',quality=93);n+=1
