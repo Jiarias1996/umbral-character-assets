@@ -1,0 +1,70 @@
+{
+ "u1l": {
+  "pelvis rumbo": 0.3,
+  "hombros rumbo": 1.6,
+  "rodilla izq": 7.4,
+  "codo izq": 0.0,
+  "pie izq inclinación": 3.3,
+  "pie izq rumbo": 0.8,
+  "rodilla der": 4.6,
+  "codo der": 0.0,
+  "pie der inclinación": 1.6,
+  "pie der rumbo": 0.9
+ },
+ "u1r": {
+  "pelvis rumbo": 0.4,
+  "hombros rumbo": 0.9,
+  "rodilla izq": 4.6,
+  "codo izq": 0.0,
+  "pie izq inclinación": 3.5,
+  "pie izq rumbo": 1.2,
+  "rodilla der": 4.7,
+  "codo der": 0.0,
+  "pie der inclinación": 3.6,
+  "pie der rumbo": 0.7
+ },
+ "v4l": {
+  "pelvis rumbo": 0.4,
+  "hombros rumbo": 0.9,
+  "rodilla izq": 7.4,
+  "codo izq": 0.0,
+  "pie izq inclinación": 4.1,
+  "pie izq rumbo": 1.1,
+  "rodilla der": 7.6,
+  "codo der": 0.0,
+  "pie der inclinación": 3.3,
+  "pie der rumbo": 1.5
+ },
+ "v4r": {
+  "pelvis rumbo": 0.5,
+  "hombros rumbo": 1.4,
+  "rodilla izq": 8.7,
+  "codo izq": 0.0,
+  "pie izq inclinación": 4.2,
+  "pie izq rumbo": 1.6,
+  "rodilla der": 7.4,
+  "codo der": 0.0,
+  "pie der inclinación": 3.6,
+  "pie der rumbo": 1.2
+ },
+ "Turn_Left_180": {
+  "5 grados": 0.24,
+  "90 grados": 0.73,
+  "160 grados": 1.19
+ },
+ "Turn_Right_180": {
+  "5 grados": 0.24,
+  "90 grados": 0.81,
+  "160 grados": 1.27
+ },
+ "Walk_Turn_Left_180": {
+  "5 grados": 0.43,
+  "90 grados": 0.94,
+  "160 grados": 1.54
+ },
+ "Walk_Turn_Right_180": {
+  "5 grados": 0.23,
+  "90 grados": 0.69,
+  "160 grados": 1.2
+ }
+}

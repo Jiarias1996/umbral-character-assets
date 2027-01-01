@@ -2,12 +2,12 @@
 import sys;sys.path.insert(0,'/home/claude/scripts');import numpy as np
 from scipy.spatial.transform import Rotation as Ro
 D=sys.argv[1];r=np.load('/home/claude/work/rig.npz');N=[str(x) for x in r['names']];I={n:i for i,n in enumerate(N)};V=r['v'];Wt=r['W'];Wt=Wt/Wt.sum(1,keepdims=True);RR=r['R'];RH=r['head'];k=[q for q in range(len(N)) if N[q]!='Root' and 'Weapon' not in N[q]]
-C={n:np.load(f'{D}/{n}.npz') for n in('Turn_Left_90','Turn_Right_90','Walk_Turn_Left_90','Walk_Turn_Right_90','Idle')};C['Walk']=np.load('/home/claude/work/c0702.npz')
+A=sys.argv[2] if len(sys.argv)>2 else '90';TN=[f'{p}_{A}' for p in('Turn_Left','Turn_Right','Walk_Turn_Left','Walk_Turn_Right')];C={n:np.load(f'{D}/{n}.npz') for n in TN+['Idle']};C['Walk']=np.load('/home/claude/work/c0702.npz')
 def rel(d,i,v=False):
     R0=d['G'][i,0]@RR[0].T;h=(d['H'][i]-d['H'][i,0])@R0;g=np.einsum('ji,njk->nik',R0,d['G'][i]);j=i if i>=0 else len(d['G'])+i;a,b=(j-1,j) if j>0 else (0,1);return g,h,((d['H'][b]-d['H'][a])*120)@R0
-for a,b in(('Idle','Turn_Left_90'),('Turn_Left_90','Idle'),('Idle','Turn_Right_90'),('Turn_Right_90','Idle'),('Walk','Walk_Turn_Left_90'),('Walk_Turn_Left_90','Walk'),('Walk','Walk_Turn_Right_90'),('Walk_Turn_Right_90','Walk')):
+for a,b in[x for n in TN for x in((('Walk' if 'Walk' in n else 'Idle'),n),(n,'Walk' if 'Walk' in n else 'Idle'))]:
     g,h,v=rel(C[a],-1);g2,h2,v2=rel(C[b],0);an=np.degrees(Ro.from_matrix(np.einsum('nji,njk->nik',g[k],g2[k])).magnitude());dv=np.linalg.norm(v-v2,axis=1)[k];print(f'{a} -> {b}: {np.linalg.norm(h-h2,axis=1)[k].max()*1000:.2f} mm, {an.max():.2f}°, salto de velocidad {dv.max():.3f} m/s {N[k[dv.argmax()]]}')
-B=['Hips','UpperChest','Head','LeftHand','RightHand','LeftLowerLeg','RightLowerLeg','LeftFoot','RightFoot']
+B=['Hips','UpperChest','Head','LeftHand','RightHand','LeftLowerLeg','RightLowerLeg','LeftFoot','RightFoot','LeftToes','RightToes']
 for n in list(C)[:4]:
     d=C[n];a=np.linalg.norm(np.diff(d['H'][:,[I[b] for b in B]],2,axis=0),axis=-1)*14400;print(n,'acel '+' '.join(f'{b}:{a[:,i].max():.0f}@{a[:,i].argmax()}' for i,b in enumerate(B)))
     for s in('Left','Right'):

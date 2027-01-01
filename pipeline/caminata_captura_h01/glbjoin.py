@@ -14,6 +14,6 @@ def pose(clip,k):
         return M[i]
     return np.array([g(i)[1] for i in jn]),[g(i)[0] for i in jn]
 out={}
-for a,b_ in (('Idle','Idle'),('Idle','Walk_Start'),('Walk_Start','Walk'),('Walk','Walk_Stop'),('Walk_Stop','Idle'),('Walk','Walk_To_Run'),('Walk_To_Run','Run'),('Run','Run_To_Walk'),('Run_To_Walk','Walk'),('Run','Run_Stop'),('Run_Stop','Idle'),('Idle','Turn_Left_90'),('Turn_Left_90','Idle'),('Idle','Turn_Right_90'),('Turn_Right_90','Idle'),('Walk','Walk_Turn_Left_90'),('Walk_Turn_Left_90','Walk'),('Walk','Walk_Turn_Right_90'),('Walk_Turn_Right_90','Walk')):
+for a,b_ in (('Idle','Idle'),('Idle','Walk_Start'),('Walk_Start','Walk'),('Walk','Walk_Stop'),('Walk_Stop','Idle'),('Walk','Walk_To_Run'),('Walk_To_Run','Run'),('Run','Run_To_Walk'),('Run_To_Walk','Walk'),('Run','Run_Stop'),('Run_Stop','Idle'),('Idle','Turn_Left_90'),('Turn_Left_90','Idle'),('Idle','Turn_Right_90'),('Turn_Right_90','Idle'),('Walk','Walk_Turn_Left_90'),('Walk_Turn_Left_90','Walk'),('Walk','Walk_Turn_Right_90'),('Walk_Turn_Right_90','Walk'),('Idle','Turn_Left_180'),('Turn_Left_180','Idle'),('Idle','Turn_Right_180'),('Turn_Right_180','Idle'),('Walk','Walk_Turn_Left_180'),('Walk_Turn_Left_180','Walk'),('Walk','Walk_Turn_Right_180'),('Walk_Turn_Right_180','Walk')):
     p,r=pose(a,-1);q,s=pose(b_,0);e=np.linalg.norm(p-q,axis=1).max()*1000;d=max(np.degrees((x.inv()*y).magnitude()) for x,y in zip(r,s));out[f'{a} -> {b_}']=dict(mm=round(float(e),3),grados=round(float(d),3));print(a,'->',b_,out[f'{a} -> {b_}'])
 json.dump(out,open(sys.argv[2],'w'),indent=1)

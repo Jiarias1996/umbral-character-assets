@@ -1,0 +1,20 @@
+Idle -> Turn_Left_180: 0.00 mm, 0.00°, salto de velocidad 0.052 m/s LeftMiddleDistal
+Turn_Left_180 -> Idle: 0.00 mm, 0.00°, salto de velocidad 0.052 m/s LeftMiddleDistal
+Idle -> Turn_Right_180: 0.00 mm, 0.00°, salto de velocidad 0.029 m/s RightLowerLeg
+Turn_Right_180 -> Idle: 0.00 mm, 0.00°, salto de velocidad 0.150 m/s LeftToes
+Walk -> Walk_Turn_Left_180: 0.00 mm, 0.00°, salto de velocidad 0.143 m/s LeftLowerLeg
+Walk_Turn_Left_180 -> Walk: 0.00 mm, 0.00°, salto de velocidad 0.145 m/s LeftLowerLeg
+Walk -> Walk_Turn_Right_180: 0.00 mm, 0.00°, salto de velocidad 0.144 m/s LeftLowerLeg
+Walk_Turn_Right_180 -> Walk: 0.00 mm, 0.00°, salto de velocidad 0.145 m/s LeftLowerLeg
+Turn_Left_180 acel Hips:4@108 UpperChest:5@83 Head:10@37 LeftHand:12@10 RightHand:8@91 LeftLowerLeg:18@154 RightLowerLeg:24@40 LeftFoot:13@150 RightFoot:27@92 LeftToes:19@147 RightToes:35@87
+  Left: desliza máx 6.1 mm en [146, 37, 38, 36], punto más quieto 6.1 mm, piso mín -0.7 mm en 54
+  Right: desliza máx 3.0 mm en [175, 174, 176, 177], punto más quieto 2.0 mm, piso mín 0.2 mm en 22
+Turn_Right_180 acel Hips:4@79 UpperChest:7@78 Head:11@47 LeftHand:13@149 RightHand:13@47 LeftLowerLeg:14@109 RightLowerLeg:35@173 LeftFoot:24@117 RightFoot:20@173 LeftToes:16@84 RightToes:49@52
+  Left: desliza máx 3.2 mm en [117, 193, 192, 194], punto más quieto 3.2 mm, piso mín -0.8 mm en 54
+  Right: desliza máx 5.6 mm en [166, 167, 168, 127], punto más quieto 5.6 mm, piso mín 0.1 mm en 118
+Walk_Turn_Left_180 acel Hips:7@9 UpperChest:9@71 Head:8@70 LeftHand:18@9 RightHand:17@17 LeftLowerLeg:56@7 RightLowerLeg:38@71 LeftFoot:49@8 RightFoot:44@71 LeftToes:38@13 RightToes:44@67
+  Left: desliza máx 3.6 mm en [13, 12, 118, 242], punto más quieto 3.6 mm, piso mín -2.0 mm en 243
+  Right: desliza máx 5.1 mm en [69, 68, 325, 108], punto más quieto 4.9 mm, piso mín -2.3 mm en 67
+Walk_Turn_Right_180 acel Hips:7@9 UpperChest:8@9 Head:8@95 LeftHand:19@38 RightHand:15@41 LeftLowerLeg:62@8 RightLowerLeg:31@146 LeftFoot:46@9 RightFoot:28@267 LeftToes:40@11 RightToes:33@267
+  Left: desliza máx 3.4 mm en [13, 61, 62, 12], punto más quieto 3.2 mm, piso mín -1.6 mm en 6
+  Right: desliza máx 3.5 mm en [207, 351, 206, 350], punto más quieto 3.1 mm, piso mín -2.3 mm en 349

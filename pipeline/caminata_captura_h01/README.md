@@ -34,3 +34,7 @@ Los ajustes de esta entrega están en `caminata_captura_h01/datos/ajustes_retarg
 ## Giros
 
 `turnscan.py` muestra rumbo y apoyos de cada toma, `retarget.py` las adapta con cambio de rumbo (`turn`; ajustes en `t17.json`, `t19.json`, `w19.json` y `w17.json`), `turns.py` arma los cuatro clips con el recorrido y el rumbo en el hueso `Root`, `turnchk.py` y `turncmp.py` los miden, y `seq3.py`, `render_tn.py` y `video_tn.py` arman el video.
+
+## Medias vueltas
+
+`uturnscan.py` busca las medias vueltas en toda la biblioteca, `uturnplot.py` y `ustick.py` muestran apoyos, rumbo y poses, `retarget.py` las adapta (ajustes en `u1l.json`, `u1r.json`, `v4l.json` y `v4r.json`), `turns180.py` arma los cuatro clips, `turnchk.py`, `turncmp.py` (con `180`) y `uknee.py` los miden, y `seq4.py`, `render_ut.py` y `video_ut.py` arman el video.
