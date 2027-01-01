@@ -54,7 +54,7 @@ Son promedios de la toma completa, izquierda y derecha. Deslizamiento máximo de
 - Las rodillas son lo más lejano a la captura: cuando la pierna viene hacia adelante quedan más dobladas que en la persona real.
 - Las mangas rozan el arnés y el torso hasta 2 cm, también en quieto, y la mano izquierda roza 1,7 cm al frenar.
 - `Walk_Start` termina y `Walk_Stop` empieza en un solo punto de la caminata. Si el jugador suelta el control en otro momento, el juego tiene que esperar hasta 2,2 s o mezclar. Para responder más rápido harían falta frenadas desde cada pie.
-- La frenada dura 3,3 s porque incluye los últimos pasos de caminata y el momento de acomodarse. El cuerpo ya casi no avanza a los 2,7 s.
+- La frenada dura 3,3 s porque incluye los últimos pasos de caminata y el momento de acomodarse. El cuerpo ya casi no avanza a los 2,5 s.
 - No hay arranque ni frenada de la carrera, ni pasaje de caminata a carrera, ni giros.
 - Hay un solo quieto, tranquilo. En 6,4 s la mirada al costado se nota repetida si el personaje queda mucho tiempo parado.
 - Dedos fijos. Pelo, ropa y manómetro sin movimiento propio.
