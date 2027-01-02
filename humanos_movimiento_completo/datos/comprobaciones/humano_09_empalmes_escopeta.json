@@ -1,0 +1,740 @@
+{
+ "clips": 226,
+ "contra_npz": {
+  "Shotgun_Aim_Fire": 0.08,
+  "Shotgun_Aim_Idle": 0.11,
+  "Shotgun_Aim_Load": 0.46,
+  "Shotgun_Aim_Pump": 0.07,
+  "Shotgun_Aim_Stealth": 0.11,
+  "Shotgun_Aim_Stealth_Fire_Pump": 0.09,
+  "Shotgun_Aim_Stealth_Load": 0.51,
+  "Shotgun_Aim_Strafe_Left": 0.11,
+  "Shotgun_Aim_Strafe_Left_Fire_Pump": 0.13,
+  "Shotgun_Aim_Strafe_Left_Load": 0.39,
+  "Shotgun_Aim_Strafe_Right": 0.07,
+  "Shotgun_Aim_Strafe_Right_Fire_Pump": 0.08,
+  "Shotgun_Aim_Strafe_Right_Load": 0.42,
+  "Shotgun_Aim_Turn_Left_180": 0.22,
+  "Shotgun_Aim_Turn_Left_90": 0.08,
+  "Shotgun_Aim_Turn_Right_180": 0.13,
+  "Shotgun_Aim_Turn_Right_90": 0.1,
+  "Shotgun_Aim_Walk": 0.18,
+  "Shotgun_Aim_Walk_Back": 0.1,
+  "Shotgun_Aim_Walk_Back_Fire_Pump": 0.1,
+  "Shotgun_Aim_Walk_Back_Load": 0.45,
+  "Shotgun_Aim_Walk_Back_Start": 0.11,
+  "Shotgun_Aim_Walk_Back_Stop": 0.08,
+  "Shotgun_Aim_Walk_Fire_Pump": 0.18,
+  "Shotgun_Aim_Walk_Load": 0.38,
+  "Shotgun_Aim_Walk_Start": 0.16,
+  "Shotgun_Aim_Walk_Start_Quick": 0.16,
+  "Shotgun_Aim_Walk_Stop": 0.21,
+  "Shotgun_Aim_Walk_Stop_Quick_L1": 0.14,
+  "Shotgun_Aim_Walk_Stop_Quick_L2": 0.15,
+  "Shotgun_Aim_Walk_Stop_Quick_R1": 0.15,
+  "Shotgun_Aim_Walk_Stop_Quick_R2": 0.14,
+  "Shotgun_Aim_Walk_Turn_Left_180": 0.24,
+  "Shotgun_Aim_Walk_Turn_Left_180_L1": 0.27,
+  "Shotgun_Aim_Walk_Turn_Left_180_L2": 0.28,
+  "Shotgun_Aim_Walk_Turn_Left_180_R2": 0.21,
+  "Shotgun_Aim_Walk_Turn_Left_90": 0.16,
+  "Shotgun_Aim_Walk_Turn_Left_90_L1": 0.26,
+  "Shotgun_Aim_Walk_Turn_Left_90_L2": 0.16,
+  "Shotgun_Aim_Walk_Turn_Left_90_R2": 0.21,
+  "Shotgun_Aim_Walk_Turn_Right_180": 0.33,
+  "Shotgun_Aim_Walk_Turn_Right_180_L1": 0.23,
+  "Shotgun_Aim_Walk_Turn_Right_180_L2": 0.21,
+  "Shotgun_Aim_Walk_Turn_Right_180_R2": 0.28,
+  "Shotgun_Aim_Walk_Turn_Right_90": 0.16,
+  "Shotgun_Aim_Walk_Turn_Right_90_L1": 0.21,
+  "Shotgun_Aim_Walk_Turn_Right_90_L2": 0.16,
+  "Shotgun_Aim_Walk_Turn_Right_90_R2": 0.26,
+  "Shotgun_Low_Idle": 0.08,
+  "Shotgun_Low_Run": 0.31,
+  "Shotgun_Low_Run_Start": 0.29,
+  "Shotgun_Low_Run_Stop": 0.67,
+  "Shotgun_Low_Run_Stop_L1": 0.77,
+  "Shotgun_Low_Run_Stop_Quick_L1": 0.47,
+  "Shotgun_Low_Run_Stop_Quick_R1": 0.52,
+  "Shotgun_Low_Run_To_Walk": 0.67,
+  "Shotgun_Low_Run_To_Walk_L1": 0.8,
+  "Shotgun_Low_Stealth": 0.09,
+  "Shotgun_Low_Strafe_Left": 0.06,
+  "Shotgun_Low_Strafe_Right": 0.07,
+  "Shotgun_Low_Turn_Left_180": 0.22,
+  "Shotgun_Low_Turn_Left_90": 0.07,
+  "Shotgun_Low_Turn_Right_180": 0.13,
+  "Shotgun_Low_Turn_Right_90": 0.08,
+  "Shotgun_Low_Walk": 0.18,
+  "Shotgun_Low_Walk_Back": 0.1,
+  "Shotgun_Low_Walk_Back_Start": 0.11,
+  "Shotgun_Low_Walk_Back_Stop": 0.08,
+  "Shotgun_Low_Walk_Start": 0.16,
+  "Shotgun_Low_Walk_Start_Quick": 0.16,
+  "Shotgun_Low_Walk_Stop": 0.21,
+  "Shotgun_Low_Walk_Stop_Quick_L1": 0.14,
+  "Shotgun_Low_Walk_Stop_Quick_L2": 0.15,
+  "Shotgun_Low_Walk_Stop_Quick_R1": 0.15,
+  "Shotgun_Low_Walk_Stop_Quick_R2": 0.14,
+  "Shotgun_Low_Walk_To_Run": 0.31,
+  "Shotgun_Low_Walk_To_Run_L1": 0.3,
+  "Shotgun_Low_Walk_To_Run_L2": 0.33,
+  "Shotgun_Low_Walk_To_Run_R2": 0.33,
+  "Shotgun_Low_Walk_Turn_Left_180": 0.24,
+  "Shotgun_Low_Walk_Turn_Left_180_L1": 0.27,
+  "Shotgun_Low_Walk_Turn_Left_180_L2": 0.28,
+  "Shotgun_Low_Walk_Turn_Left_180_R2": 0.21,
+  "Shotgun_Low_Walk_Turn_Left_90": 0.16,
+  "Shotgun_Low_Walk_Turn_Left_90_L1": 0.26,
+  "Shotgun_Low_Walk_Turn_Left_90_L2": 0.16,
+  "Shotgun_Low_Walk_Turn_Left_90_R2": 0.21,
+  "Shotgun_Low_Walk_Turn_Right_180": 0.33,
+  "Shotgun_Low_Walk_Turn_Right_180_L1": 0.23,
+  "Shotgun_Low_Walk_Turn_Right_180_L2": 0.21,
+  "Shotgun_Low_Walk_Turn_Right_180_R2": 0.28,
+  "Shotgun_Low_Walk_Turn_Right_90": 0.16,
+  "Shotgun_Low_Walk_Turn_Right_90_L1": 0.21,
+  "Shotgun_Low_Walk_Turn_Right_90_L2": 0.16,
+  "Shotgun_Low_Walk_Turn_Right_90_R2": 0.26,
+  "Shotgun_Lower": 0.09,
+  "Shotgun_Raise": 0.16
+ },
+ "empalmes": {
+  "Shotgun_Low_Run@0.0 -> Shotgun_Low_Run_Stop@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run_Stop@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run@0.0 -> Shotgun_Low_Run_To_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run_To_Walk@-1 -> Shotgun_Low_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Turn_Left_180@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Turn_Left_90@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Turn_Right_180@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Turn_Right_90@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Start@-1 -> Shotgun_Low_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.0 -> Shotgun_Low_Walk_Stop@0.0": [
+   0.014,
+   0.003
+  ],
+  "Shotgun_Low_Walk_Stop@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.0 -> Shotgun_Low_Walk_To_Run@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_To_Run@-1 -> Shotgun_Low_Run@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.0 -> Shotgun_Low_Walk_Turn_Left_180@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Left_180@-1 -> Shotgun_Low_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.0 -> Shotgun_Low_Walk_Turn_Left_90@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Left_90@-1 -> Shotgun_Low_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.0 -> Shotgun_Low_Walk_Turn_Right_180@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Right_180@-1 -> Shotgun_Low_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.0 -> Shotgun_Low_Walk_Turn_Right_90@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Right_90@-1 -> Shotgun_Low_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run_Start@-1 -> Shotgun_Low_Run@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run@0.4 -> Shotgun_Low_Run_Stop_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run_Stop_L1@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run@0.4 -> Shotgun_Low_Run_Stop_Quick_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run_Stop_Quick_L1@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run@0.0 -> Shotgun_Low_Run_Stop_Quick_R1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run_Stop_Quick_R1@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run@0.4 -> Shotgun_Low_Run_To_Walk_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Run_To_Walk_L1@-1 -> Shotgun_Low_Walk@0.55": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Start_Quick@-1 -> Shotgun_Low_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.55 -> Shotgun_Low_Walk_Stop_Quick_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Stop_Quick_L1@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.7833 -> Shotgun_Low_Walk_Stop_Quick_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Stop_Quick_L2@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.0 -> Shotgun_Low_Walk_Stop_Quick_R1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Stop_Quick_R1@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.1667 -> Shotgun_Low_Walk_Stop_Quick_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Stop_Quick_R2@-1 -> Shotgun_Low_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.55 -> Shotgun_Low_Walk_To_Run_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_To_Run_L1@-1 -> Shotgun_Low_Run@0.4": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.7833 -> Shotgun_Low_Walk_To_Run_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_To_Run_L2@-1 -> Shotgun_Low_Run@0.4": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.1667 -> Shotgun_Low_Walk_To_Run_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_To_Run_R2@-1 -> Shotgun_Low_Run@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.55 -> Shotgun_Low_Walk_Turn_Left_180_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Left_180_L1@-1 -> Shotgun_Low_Walk@0.55": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.7833 -> Shotgun_Low_Walk_Turn_Left_180_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Left_180_L2@-1 -> Shotgun_Low_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.1667 -> Shotgun_Low_Walk_Turn_Left_180_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Left_180_R2@-1 -> Shotgun_Low_Walk@1.1667": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.55 -> Shotgun_Low_Walk_Turn_Left_90_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Left_90_L1@-1 -> Shotgun_Low_Walk@0.55": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.7833 -> Shotgun_Low_Walk_Turn_Left_90_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Left_90_L2@-1 -> Shotgun_Low_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.1667 -> Shotgun_Low_Walk_Turn_Left_90_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Left_90_R2@-1 -> Shotgun_Low_Walk@1.1667": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.55 -> Shotgun_Low_Walk_Turn_Right_180_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Right_180_L1@-1 -> Shotgun_Low_Walk@0.55": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.7833 -> Shotgun_Low_Walk_Turn_Right_180_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Right_180_L2@-1 -> Shotgun_Low_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.1667 -> Shotgun_Low_Walk_Turn_Right_180_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Right_180_R2@-1 -> Shotgun_Low_Walk@1.1667": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@0.55 -> Shotgun_Low_Walk_Turn_Right_90_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Right_90_L1@-1 -> Shotgun_Low_Walk@0.55": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.7833 -> Shotgun_Low_Walk_Turn_Right_90_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Right_90_L2@-1 -> Shotgun_Low_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk@1.1667 -> Shotgun_Low_Walk_Turn_Right_90_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Turn_Right_90_R2@-1 -> Shotgun_Low_Walk@1.1667": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Idle@0 -> Shotgun_Low_Walk_Back_Start@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Back_Start@-1 -> Shotgun_Low_Walk_Back@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Back@0 -> Shotgun_Low_Walk_Back@-1": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Back@0 -> Shotgun_Low_Walk_Back_Stop@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Walk_Back_Stop@-1 -> Shotgun_Low_Idle@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Idle@0 -> Shotgun_Low_Idle@-1": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Turn_Left_180@-1 -> Shotgun_Aim_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Turn_Left_90@-1 -> Shotgun_Aim_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Turn_Right_180@-1 -> Shotgun_Aim_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Turn_Right_90@-1 -> Shotgun_Aim_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Start@-1 -> Shotgun_Aim_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.0 -> Shotgun_Aim_Walk_Stop@0.0": [
+   0.012,
+   0.003
+  ],
+  "Shotgun_Aim_Walk_Stop@-1 -> Shotgun_Aim_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.0 -> Shotgun_Aim_Walk_Turn_Left_180@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Left_180@-1 -> Shotgun_Aim_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.0 -> Shotgun_Aim_Walk_Turn_Left_90@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Left_90@-1 -> Shotgun_Aim_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.0 -> Shotgun_Aim_Walk_Turn_Right_180@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Right_180@-1 -> Shotgun_Aim_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.0 -> Shotgun_Aim_Walk_Turn_Right_90@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Right_90@-1 -> Shotgun_Aim_Walk@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Start_Quick@-1 -> Shotgun_Aim_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.55 -> Shotgun_Aim_Walk_Stop_Quick_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Stop_Quick_L1@-1 -> Shotgun_Aim_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.7833 -> Shotgun_Aim_Walk_Stop_Quick_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Stop_Quick_L2@-1 -> Shotgun_Aim_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.0 -> Shotgun_Aim_Walk_Stop_Quick_R1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Stop_Quick_R1@-1 -> Shotgun_Aim_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.1667 -> Shotgun_Aim_Walk_Stop_Quick_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Stop_Quick_R2@-1 -> Shotgun_Aim_Idle@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.55 -> Shotgun_Aim_Walk_Turn_Left_180_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Left_180_L1@-1 -> Shotgun_Aim_Walk@0.55": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.7833 -> Shotgun_Aim_Walk_Turn_Left_180_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Left_180_L2@-1 -> Shotgun_Aim_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.1667 -> Shotgun_Aim_Walk_Turn_Left_180_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Left_180_R2@-1 -> Shotgun_Aim_Walk@1.1667": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.55 -> Shotgun_Aim_Walk_Turn_Left_90_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Left_90_L1@-1 -> Shotgun_Aim_Walk@0.55": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.7833 -> Shotgun_Aim_Walk_Turn_Left_90_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Left_90_L2@-1 -> Shotgun_Aim_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.1667 -> Shotgun_Aim_Walk_Turn_Left_90_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Left_90_R2@-1 -> Shotgun_Aim_Walk@1.1667": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.55 -> Shotgun_Aim_Walk_Turn_Right_180_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Right_180_L1@-1 -> Shotgun_Aim_Walk@0.55": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.7833 -> Shotgun_Aim_Walk_Turn_Right_180_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Right_180_L2@-1 -> Shotgun_Aim_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.1667 -> Shotgun_Aim_Walk_Turn_Right_180_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Right_180_R2@-1 -> Shotgun_Aim_Walk@1.1667": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0.55 -> Shotgun_Aim_Walk_Turn_Right_90_L1@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Right_90_L1@-1 -> Shotgun_Aim_Walk@0.55": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.7833 -> Shotgun_Aim_Walk_Turn_Right_90_L2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Right_90_L2@-1 -> Shotgun_Aim_Walk@1.7833": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@1.1667 -> Shotgun_Aim_Walk_Turn_Right_90_R2@0.0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Turn_Right_90_R2@-1 -> Shotgun_Aim_Walk@1.1667": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Idle@0 -> Shotgun_Aim_Walk_Back_Start@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Back_Start@-1 -> Shotgun_Aim_Walk_Back@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Back@0 -> Shotgun_Aim_Walk_Back@-1": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Back@0 -> Shotgun_Aim_Walk_Back_Stop@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Back_Stop@-1 -> Shotgun_Aim_Idle@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Idle@0 -> Shotgun_Aim_Idle@-1": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Idle@0 -> Shotgun_Aim_Fire@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Fire@-1 -> Shotgun_Aim_Idle@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Idle@0 -> Shotgun_Aim_Load@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Load@-1 -> Shotgun_Aim_Idle@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Idle@0 -> Shotgun_Aim_Pump@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Pump@-1 -> Shotgun_Aim_Idle@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Stealth@0 -> Shotgun_Aim_Stealth_Fire_Pump@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Stealth_Fire_Pump@-1 -> Shotgun_Aim_Stealth@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Stealth@0 -> Shotgun_Aim_Stealth_Load@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Stealth_Load@-1 -> Shotgun_Aim_Stealth@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Strafe_Left@0 -> Shotgun_Aim_Strafe_Left_Fire_Pump@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Strafe_Left_Fire_Pump@-1 -> Shotgun_Aim_Strafe_Left@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Strafe_Left@0 -> Shotgun_Aim_Strafe_Left_Load@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Strafe_Left_Load@-1 -> Shotgun_Aim_Strafe_Left@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Strafe_Right@0 -> Shotgun_Aim_Strafe_Right_Fire_Pump@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Strafe_Right_Fire_Pump@-1 -> Shotgun_Aim_Strafe_Right@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Strafe_Right@0 -> Shotgun_Aim_Strafe_Right_Load@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Strafe_Right_Load@-1 -> Shotgun_Aim_Strafe_Right@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Back@0 -> Shotgun_Aim_Walk_Back_Fire_Pump@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Back_Fire_Pump@-1 -> Shotgun_Aim_Walk_Back@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Back@0 -> Shotgun_Aim_Walk_Back_Load@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Back_Load@-1 -> Shotgun_Aim_Walk_Back@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0 -> Shotgun_Aim_Walk_Fire_Pump@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Fire_Pump@-1 -> Shotgun_Aim_Walk@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk@0 -> Shotgun_Aim_Walk_Load@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Walk_Load@-1 -> Shotgun_Aim_Walk@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Aim_Idle@0 -> Shotgun_Lower@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Lower@-1 -> Shotgun_Low_Idle@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Low_Idle@0 -> Shotgun_Raise@0": [
+   0.0,
+   0.0
+  ],
+  "Shotgun_Raise@-1 -> Shotgun_Aim_Idle@0": [
+   0.0,
+   0.0
+  ]
+ }
+}

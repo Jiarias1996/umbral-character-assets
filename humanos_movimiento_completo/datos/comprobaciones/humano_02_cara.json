@@ -1,0 +1,112 @@
+{
+ "animaciones del cuerpo": 180,
+ "canales del cuerpo distintos": 0,
+ "huesos de siempre iguales": true,
+ "huesos nuevos": [
+  "Eye_L",
+  "Eye_R"
+ ],
+ "vertices del cuerpo que no estaban antes": 0,
+ "triangulos cuerpo + cara": [
+  21181,
+  25011
+ ],
+ "triangulos antes": 28678,
+ "piel vieja: desvio en reposo mm (max)": 0.0095,
+ "parche parpados L: desvio en reposo mm (mediana, p95)": [
+  0.5,
+  1.62
+ ],
+ "parche parpados R: desvio en reposo mm (mediana, p95)": [
+  0.44,
+  1.5
+ ],
+ "parche labios: desvio en reposo mm (mediana, p95)": [
+  0.19,
+  0.52
+ ],
+ "clips de cara": 26,
+ "error de pesos contra clips.json": 1.2e-05,
+ "error de mirada grados": 0.0,
+ "canales de cara que tocan otra cosa": 0,
+ "clips del cuerpo con canales de cara": 0,
+ "ojo L: abertura en reposo mm": 7.17,
+ "ojo L: luz entre parpados con Blink=1 mm (min, max)": [
+  -0.1,
+  -0.02
+ ],
+ "ojo L: parpado al centro del ojo, minimo mm (globo 14)": 14.82,
+ "ojo L: peor cruce de parpados en todos los clips mm": [
+  -0.5,
+  "Face_Pain"
+ ],
+ "ojo R: abertura en reposo mm": 7.53,
+ "ojo R: luz entre parpados con Blink=1 mm (min, max)": [
+  -0.1,
+  -0.01
+ ],
+ "ojo R: parpado al centro del ojo, minimo mm (globo 14)": 14.79,
+ "ojo R: peor cruce de parpados en todos los clips mm": [
+  -0.5,
+  "Face_Pain"
+ ],
+ "formas: desplazamiento maximo mm": {
+  "Blink_L": 6.3,
+  "Eye_Wide_L": 2.4,
+  "Squint_L": 3.3,
+  "Blink_R": 6.7,
+  "Eye_Wide_R": 2.4,
+  "Squint_R": 3.3,
+  "Lids_Down": 4.1,
+  "Lids_Up": 1.7,
+  "Brow_InnerUp": 6.3,
+  "Brow_Down_L": 7.1,
+  "Brow_OuterUp_L": 5.0,
+  "Cheek_Raise_L": 5.2,
+  "Nose_Sneer_L": 4.4,
+  "Brow_Down_R": 7.1,
+  "Brow_OuterUp_R": 5.0,
+  "Cheek_Raise_R": 5.2,
+  "Nose_Sneer_R": 4.3,
+  "Jaw_Open": 19.3,
+  "Lips_Part": 2.6,
+  "Mouth_Stretch_L": 7.1,
+  "Mouth_Frown_L": 4.2,
+  "Mouth_Stretch_R": 7.1,
+  "Mouth_Frown_R": 4.2,
+  "Upper_Lip_Raise": 4.3,
+  "Lower_Lip_Down": 4.8,
+  "Lips_Press": 1.6,
+  "Chin_Raise": 2.8,
+  "Nostril_Flare": 1.4
+ },
+ "clips: desplazamiento maximo de la piel mm": {
+  "Blink": 6.7,
+  "Blink_Double": 6.7,
+  "Blink_Auto": 6.7,
+  "Eyes_Look_Up": 1.7,
+  "Eyes_Look_Down": 4.1,
+  "Face_Neutral": 6.7,
+  "Face_Alert": 6.7,
+  "Face_Alert_In": 2.0,
+  "Face_Alert_Out": 1.9,
+  "Face_Fear": 10.0,
+  "Face_Fear_In": 7.6,
+  "Face_Fear_Out": 7.0,
+  "Face_Pain": 7.5,
+  "Face_Pain_In": 6.5,
+  "Face_Pain_Out": 6.0,
+  "Face_Effort": 6.7,
+  "Face_Effort_In": 4.2,
+  "Face_Effort_Out": 4.2,
+  "Face_Dead": 4.8,
+  "Face_Dead_In": 5.3,
+  "Face_Pain_Hit": 7.0,
+  "Face_Startle": 6.6,
+  "Face_Scream": 20.2
+ },
+ "MB antes, despues": [
+  10.65,
+  14.22
+ ]
+}

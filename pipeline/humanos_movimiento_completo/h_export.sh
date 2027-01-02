@@ -1,0 +1,4 @@
+# three GLBs of one human, with face, checked: h_export.sh NN [outdir]
+n=$1;W=/home/claude/work/H/$n;O=${2:-/home/claude/work/H/out};P=/home/claude/bpyenv/bin/python;S=/home/claude/scripts;export OMP_NUM_THREADS=1 EXD=$W/ex/;mkdir -p $O $W/chk
+for k in loco:locomocion:cmp:- pistola:pistola:arm:Pistol_Low_,Pistol_Aim_ escopeta:escopeta:arm:Shotgun_Low_,Shotgun_Aim_; do IFS=: read a b d p <<< "$k"
+$P $S/h_glb.py $n $a $W/c_$a.glb | tail -1; $P -I $S/ex_export.py $W/c_$a.glb $O/humano_${n}_$b.glb $EXD/clips.json | tail -1 | cut -c1-160; $P -I $S/hf_check.py $W/c_$a.glb $O/humano_${n}_$b.glb $W/chk/cara_$a.json | tail -2 | cut -c1-260; (cd /home/claude/nv; node run.js $O/humano_${n}_$b.glb | tee $W/chk/val_$a.json | cut -c1-260); $P $S/h_glbchk.py $n $O/humano_${n}_$b.glb $W/$d $p $W/chk/glb_$a.json | cut -c1-520; rm $W/c_$a.glb; done

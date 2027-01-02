@@ -1,0 +1,108 @@
+{
+ "animaciones del cuerpo": 180,
+ "canales del cuerpo distintos": 0,
+ "huesos de siempre iguales": true,
+ "huesos nuevos": [
+  "Eye_L",
+  "Eye_R"
+ ],
+ "vertices del cuerpo que no estaban antes": 0,
+ "triangulos cuerpo + cara": [
+  20501,
+  32706
+ ],
+ "triangulos antes": 26712,
+ "piel vieja: desvio en reposo mm (max)": 0.0098,
+ "parche parpados L: desvio en reposo mm (mediana, p95)": [
+  0.33,
+  1.16
+ ],
+ "parche parpados R: desvio en reposo mm (mediana, p95)": [
+  0.33,
+  1.34
+ ],
+ "clips de cara": 26,
+ "error de pesos contra clips.json": 1.2e-05,
+ "error de mirada grados": 0.0,
+ "canales de cara que tocan otra cosa": 0,
+ "clips del cuerpo con canales de cara": 0,
+ "ojo L: abertura en reposo mm": 5.93,
+ "ojo L: luz entre parpados con Blink=1 mm (min, max)": [
+  -0.1,
+  -0.02
+ ],
+ "ojo L: parpado al centro del ojo, minimo mm (globo 14)": 14.93,
+ "ojo L: peor cruce de parpados en todos los clips mm": [
+  -0.5,
+  "Face_Pain"
+ ],
+ "ojo R: abertura en reposo mm": 5.65,
+ "ojo R: luz entre parpados con Blink=1 mm (min, max)": [
+  -0.1,
+  -0.01
+ ],
+ "ojo R: parpado al centro del ojo, minimo mm (globo 14)": 14.95,
+ "ojo R: peor cruce de parpados en todos los clips mm": [
+  -0.5,
+  "Face_Pain"
+ ],
+ "formas: desplazamiento maximo mm": {
+  "Blink_L": 5.3,
+  "Eye_Wide_L": 2.4,
+  "Squint_L": 3.3,
+  "Blink_R": 5.0,
+  "Eye_Wide_R": 2.3,
+  "Squint_R": 3.3,
+  "Lids_Down": 3.6,
+  "Lids_Up": 1.5,
+  "Brow_InnerUp": 5.6,
+  "Brow_Down_L": 6.2,
+  "Brow_OuterUp_L": 4.5,
+  "Cheek_Raise_L": 5.2,
+  "Nose_Sneer_L": 4.4,
+  "Brow_Down_R": 6.2,
+  "Brow_OuterUp_R": 4.5,
+  "Cheek_Raise_R": 5.2,
+  "Nose_Sneer_R": 4.4,
+  "Jaw_Open": 21.8,
+  "Lips_Part": 2.6,
+  "Mouth_Stretch_L": 7.1,
+  "Mouth_Frown_L": 4.2,
+  "Mouth_Stretch_R": 7.1,
+  "Mouth_Frown_R": 4.2,
+  "Upper_Lip_Raise": 4.3,
+  "Lower_Lip_Down": 4.8,
+  "Lips_Press": 1.6,
+  "Chin_Raise": 2.8,
+  "Nostril_Flare": 1.5
+ },
+ "clips: desplazamiento maximo de la piel mm": {
+  "Blink": 5.3,
+  "Blink_Double": 5.3,
+  "Blink_Auto": 5.3,
+  "Eyes_Look_Up": 1.5,
+  "Eyes_Look_Down": 3.6,
+  "Face_Neutral": 5.3,
+  "Face_Alert": 5.3,
+  "Face_Alert_In": 1.7,
+  "Face_Alert_Out": 1.5,
+  "Face_Fear": 9.4,
+  "Face_Fear_In": 6.9,
+  "Face_Fear_Out": 6.3,
+  "Face_Pain": 7.0,
+  "Face_Pain_In": 5.5,
+  "Face_Pain_Out": 5.2,
+  "Face_Effort": 5.3,
+  "Face_Effort_In": 3.2,
+  "Face_Effort_Out": 3.0,
+  "Face_Dead": 4.9,
+  "Face_Dead_In": 5.3,
+  "Face_Pain_Hit": 6.4,
+  "Face_Startle": 4.8,
+  "Face_Scream": 19.6
+ },
+ "MB antes, despues": [
+  11.82,
+  16.31
+ ]
+}

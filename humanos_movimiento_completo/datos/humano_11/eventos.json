@@ -1,0 +1,3426 @@
+{
+ "hueso_del_arma": "WeaponSocket_R",
+ "ejes": "+Y canon, +Z arriba, origen en la empunadura",
+ "acciones": {
+  "Shotgun_Aim_Pump": {
+   "duracion_s": 0.55,
+   "corredera_atras_s": 0.233,
+   "nota": "El guardamano corre hasta 9,5 cm hacia atras siguiendo la mano izquierda",
+   "guardamano_m_60fps": [
+    -0.0,
+    -0.0,
+    -0.0001,
+    -0.0019,
+    -0.006,
+    -0.012,
+    -0.0198,
+    -0.0293,
+    -0.0405,
+    -0.0528,
+    -0.0653,
+    -0.0769,
+    -0.0858,
+    -0.092,
+    -0.095,
+    -0.0941,
+    -0.089,
+    -0.0804,
+    -0.0691,
+    -0.0557,
+    -0.0414,
+    -0.0273,
+    -0.0145,
+    -0.0047,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  "Shotgun_Aim_Fire": {
+   "duracion_s": 0.45,
+   "disparo_s": 0.0
+  },
+  "Pistol_Aim_Fire": {
+   "duracion_s": 0.5,
+   "disparo_s": 0.0,
+   "corredera_m_60fps": [
+    -0.0,
+    -0.0279,
+    -0.038,
+    -0.038,
+    -0.0228,
+    -0.0076,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  "Pistol_Aim_Reload": {
+   "duracion_s": 1.7833,
+   "suelta_cargador_s": 0.1605,
+   "cargador_entra_s": 0.9544,
+   "cargador_en_la_mano": {
+    "hueso": "WeaponSocket_L",
+    "visible_desde_s": 0.535,
+    "visible_hasta_s": 0.9544,
+    "matriz_en_el_hueso": [
+     [
+      -0.0,
+      0.2402,
+      0.9707,
+      0.0951
+     ],
+     [
+      0.9471,
+      0.3116,
+      -0.0771,
+      0.0041
+     ],
+     [
+      -0.321,
+      0.9194,
+      -0.2275,
+      0.0135
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "nota": "No tira de la corredera: la recarga es con bala en recamara"
+  },
+  "Shotgun_Aim_Load": {
+   "duracion_s": 1.8167,
+   "cartucho_en_la_mano": {
+    "hueso": "WeaponSocket_L",
+    "visible_desde_s": 0.7128,
+    "visible_hasta_s": 1.4159,
+    "matriz_en_el_hueso": [
+     [
+      0.0,
+      -0.0,
+      1.0,
+      0.0249
+     ],
+     [
+      0.5665,
+      0.824,
+      0.0,
+      0.0256
+     ],
+     [
+      -0.824,
+      0.5665,
+      -0.0,
+      0.0077
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "nota": "Un cartucho por repeticion"
+  },
+  "Pistol_Raise": {
+   "duracion_s": 0.5333
+  },
+  "Pistol_Lower": {
+   "duracion_s": 0.55
+  },
+  "Shotgun_Raise": {
+   "duracion_s": 0.4833
+  },
+  "Shotgun_Lower": {
+   "duracion_s": 0.5833
+  }
+ },
+ "movimientos": {
+  "Idle": {
+   "duracion_s": 6.7833,
+   "recorrido_m": [
+    0.0,
+    0.0
+   ],
+   "velocidad_m_s": 0.0
+  },
+  "Run": {
+   "duracion_s": 0.7833,
+   "recorrido_m": [
+    0.0,
+    -2.3151
+   ],
+   "velocidad_m_s": 2.956
+  },
+  "Run_Start": {
+   "duracion_s": 0.9,
+   "recorrido_m": [
+    0.0,
+    -1.6945
+   ],
+   "velocidad_m_s": 1.882
+  },
+  "Run_Stop": {
+   "duracion_s": 2.1833,
+   "recorrido_m": [
+    0.0,
+    -2.5796
+   ],
+   "velocidad_m_s": 1.182
+  },
+  "Run_Stop_L1": {
+   "duracion_s": 2.1667,
+   "recorrido_m": [
+    0.0,
+    -2.5365
+   ],
+   "velocidad_m_s": 1.171
+  },
+  "Run_Stop_Quick_L1": {
+   "duracion_s": 1.2,
+   "recorrido_m": [
+    0.0,
+    -1.4173
+   ],
+   "velocidad_m_s": 1.181
+  },
+  "Run_Stop_Quick_R1": {
+   "duracion_s": 1.2167,
+   "recorrido_m": [
+    0.0,
+    -1.4553
+   ],
+   "velocidad_m_s": 1.196
+  },
+  "Run_To_Walk": {
+   "duracion_s": 2.2,
+   "recorrido_m": [
+    0.0,
+    -3.4508
+   ],
+   "velocidad_m_s": 1.569
+  },
+  "Run_To_Walk_L1": {
+   "duracion_s": 2.1333,
+   "recorrido_m": [
+    0.0,
+    -3.3407
+   ],
+   "velocidad_m_s": 1.566
+  },
+  "Stealth": {
+   "duracion_s": 1.2833,
+   "recorrido_m": [
+    0.0,
+    -0.9754
+   ],
+   "velocidad_m_s": 0.76
+  },
+  "Strafe_Left": {
+   "duracion_s": 1.0833,
+   "recorrido_m": [
+    0.5373,
+    0.0
+   ],
+   "velocidad_m_s": 0.496
+  },
+  "Strafe_Right": {
+   "duracion_s": 1.0833,
+   "recorrido_m": [
+    -0.5758,
+    0.0
+   ],
+   "velocidad_m_s": 0.532
+  },
+  "Turn_Left_180": {
+   "duracion_s": 1.7167,
+   "recorrido_m": [
+    0.0376,
+    -0.2669
+   ],
+   "velocidad_m_s": 0.157
+  },
+  "Turn_Left_90": {
+   "duracion_s": 1.7667,
+   "recorrido_m": [
+    0.1718,
+    0.0893
+   ],
+   "velocidad_m_s": 0.11
+  },
+  "Turn_Right_180": {
+   "duracion_s": 1.7333,
+   "recorrido_m": [
+    0.0266,
+    0.0038
+   ],
+   "velocidad_m_s": 0.016
+  },
+  "Turn_Right_90": {
+   "duracion_s": 1.9,
+   "recorrido_m": [
+    -0.0621,
+    0.1816
+   ],
+   "velocidad_m_s": 0.101
+  },
+  "Walk": {
+   "duracion_s": 2.3167,
+   "recorrido_m": [
+    0.0,
+    -2.6285
+   ],
+   "velocidad_m_s": 1.135
+  },
+  "Walk_Back": {
+   "duracion_s": 2.9667,
+   "recorrido_m": [
+    0.0,
+    1.9144
+   ],
+   "velocidad_m_s": 0.646
+  },
+  "Walk_Back_Start": {
+   "duracion_s": 2.3,
+   "recorrido_m": [
+    0.0658,
+    1.0558
+   ],
+   "velocidad_m_s": 0.46
+  },
+  "Walk_Back_Stop": {
+   "duracion_s": 1.5333,
+   "recorrido_m": [
+    0.0863,
+    0.3345
+   ],
+   "velocidad_m_s": 0.225
+  },
+  "Walk_Start": {
+   "duracion_s": 2.85,
+   "recorrido_m": [
+    0.0,
+    -2.1217
+   ],
+   "velocidad_m_s": 0.745
+  },
+  "Walk_Start_Quick": {
+   "duracion_s": 2.05,
+   "recorrido_m": [
+    0.0,
+    -1.5344
+   ],
+   "velocidad_m_s": 0.749
+  },
+  "Walk_Stop": {
+   "duracion_s": 3.5333,
+   "recorrido_m": [
+    0.0,
+    -1.955
+   ],
+   "velocidad_m_s": 0.554
+  },
+  "Walk_Stop_Quick_L1": {
+   "duracion_s": 2.0667,
+   "recorrido_m": [
+    0.0,
+    -0.856
+   ],
+   "velocidad_m_s": 0.414
+  },
+  "Walk_Stop_Quick_L2": {
+   "duracion_s": 2.0833,
+   "recorrido_m": [
+    0.0,
+    -0.8672
+   ],
+   "velocidad_m_s": 0.416
+  },
+  "Walk_Stop_Quick_R1": {
+   "duracion_s": 2.05,
+   "recorrido_m": [
+    0.0,
+    -0.8269
+   ],
+   "velocidad_m_s": 0.404
+  },
+  "Walk_Stop_Quick_R2": {
+   "duracion_s": 2.0667,
+   "recorrido_m": [
+    0.0,
+    -0.8559
+   ],
+   "velocidad_m_s": 0.414
+  },
+  "Walk_To_Run": {
+   "duracion_s": 1.2167,
+   "recorrido_m": [
+    0.0,
+    -3.2389
+   ],
+   "velocidad_m_s": 2.662
+  },
+  "Walk_To_Run_L1": {
+   "duracion_s": 1.2333,
+   "recorrido_m": [
+    0.0,
+    -3.293
+   ],
+   "velocidad_m_s": 2.67
+  },
+  "Walk_To_Run_L2": {
+   "duracion_s": 1.2333,
+   "recorrido_m": [
+    0.0,
+    -3.2987
+   ],
+   "velocidad_m_s": 2.675
+  },
+  "Walk_To_Run_R2": {
+   "duracion_s": 1.2167,
+   "recorrido_m": [
+    0.0,
+    -3.2489
+   ],
+   "velocidad_m_s": 2.671
+  },
+  "Walk_Turn_Left_180": {
+   "duracion_s": 3.3167,
+   "recorrido_m": [
+    0.0855,
+    1.2972
+   ],
+   "velocidad_m_s": 0.392
+  },
+  "Walk_Turn_Left_180_L1": {
+   "duracion_s": 3.5333,
+   "recorrido_m": [
+    0.0233,
+    1.6821
+   ],
+   "velocidad_m_s": 0.476
+  },
+  "Walk_Turn_Left_180_L2": {
+   "duracion_s": 3.55,
+   "recorrido_m": [
+    -0.0008,
+    1.6832
+   ],
+   "velocidad_m_s": 0.474
+  },
+  "Walk_Turn_Left_180_R2": {
+   "duracion_s": 3.2667,
+   "recorrido_m": [
+    0.0814,
+    1.1882
+   ],
+   "velocidad_m_s": 0.365
+  },
+  "Walk_Turn_Left_90": {
+   "duracion_s": 2.5,
+   "recorrido_m": [
+    1.7117,
+    -0.8091
+   ],
+   "velocidad_m_s": 0.758
+  },
+  "Walk_Turn_Left_90_L1": {
+   "duracion_s": 2.3167,
+   "recorrido_m": [
+    1.3639,
+    -0.833
+   ],
+   "velocidad_m_s": 0.69
+  },
+  "Walk_Turn_Left_90_L2": {
+   "duracion_s": 2.35,
+   "recorrido_m": [
+    1.3763,
+    -0.8408
+   ],
+   "velocidad_m_s": 0.686
+  },
+  "Walk_Turn_Left_90_R2": {
+   "duracion_s": 2.4333,
+   "recorrido_m": [
+    1.647,
+    -0.8047
+   ],
+   "velocidad_m_s": 0.753
+  },
+  "Walk_Turn_Right_180": {
+   "duracion_s": 3.55,
+   "recorrido_m": [
+    -0.0581,
+    1.7753
+   ],
+   "velocidad_m_s": 0.5
+  },
+  "Walk_Turn_Right_180_L1": {
+   "duracion_s": 3.3,
+   "recorrido_m": [
+    -0.1203,
+    1.205
+   ],
+   "velocidad_m_s": 0.367
+  },
+  "Walk_Turn_Right_180_L2": {
+   "duracion_s": 3.3167,
+   "recorrido_m": [
+    -0.144,
+    1.2057
+   ],
+   "velocidad_m_s": 0.366
+  },
+  "Walk_Turn_Right_180_R2": {
+   "duracion_s": 3.5,
+   "recorrido_m": [
+    -0.0628,
+    1.665
+   ],
+   "velocidad_m_s": 0.476
+  },
+  "Walk_Turn_Right_90": {
+   "duracion_s": 2.35,
+   "recorrido_m": [
+    -1.4642,
+    -0.8201
+   ],
+   "velocidad_m_s": 0.715
+  },
+  "Walk_Turn_Right_90_L1": {
+   "duracion_s": 2.4667,
+   "recorrido_m": [
+    -1.6747,
+    -0.8422
+   ],
+   "velocidad_m_s": 0.76
+  },
+  "Walk_Turn_Right_90_L2": {
+   "duracion_s": 2.5,
+   "recorrido_m": [
+    -1.7053,
+    -0.856
+   ],
+   "velocidad_m_s": 0.764
+  },
+  "Walk_Turn_Right_90_R2": {
+   "duracion_s": 2.3,
+   "recorrido_m": [
+    -1.3525,
+    -0.8697
+   ],
+   "velocidad_m_s": 0.699
+  }
+ },
+ "acciones_en_movimiento": {
+  "Pistol_Aim_Stealth_Fire": {
+   "duracion_s": 1.2833,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Stealth",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.5347
+    }
+   ],
+   "corredera_m_60fps": [
+    -0.0,
+    -0.0261,
+    -0.0367,
+    -0.038,
+    -0.0267,
+    -0.0125,
+    -0.003,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Pistol_Aim_Stealth_Reload": {
+   "duracion_s": 2.5667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Stealth",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Reload",
+     "desde_s": 0.0,
+     "hasta_s": 1.7824
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cargador",
+    "visible_desde_s": 0.5347,
+    "visible_hasta_s": 0.9539,
+    "posicion": "igual que Pistol_Aim_Reload"
+   },
+   "suelta_cargador_s": 0.1604,
+   "cargador_entra_s": 0.9539
+  },
+  "Pistol_Aim_Strafe_Left_Fire": {
+   "duracion_s": 1.0833,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Strafe_Left",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.5328
+    }
+   ],
+   "corredera_m_60fps": [
+    -0.0,
+    -0.0262,
+    -0.0368,
+    -0.038,
+    -0.0265,
+    -0.0123,
+    -0.0028,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Pistol_Aim_Strafe_Left_Reload": {
+   "duracion_s": 2.1667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Strafe_Left",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Reload",
+     "desde_s": 0.0,
+     "hasta_s": 1.776
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cargador",
+    "visible_desde_s": 0.5328,
+    "visible_hasta_s": 0.9505,
+    "posicion": "igual que Pistol_Aim_Reload"
+   },
+   "suelta_cargador_s": 0.1598,
+   "cargador_entra_s": 0.9505
+  },
+  "Pistol_Aim_Strafe_Right_Fire": {
+   "duracion_s": 1.0833,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Strafe_Right",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.5328
+    }
+   ],
+   "corredera_m_60fps": [
+    -0.0,
+    -0.0262,
+    -0.0368,
+    -0.038,
+    -0.0265,
+    -0.0123,
+    -0.0028,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Pistol_Aim_Strafe_Right_Reload": {
+   "duracion_s": 2.1667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Strafe_Right",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Reload",
+     "desde_s": 0.0,
+     "hasta_s": 1.776
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cargador",
+    "visible_desde_s": 0.5328,
+    "visible_hasta_s": 0.9505,
+    "posicion": "igual que Pistol_Aim_Reload"
+   },
+   "suelta_cargador_s": 0.1598,
+   "cargador_entra_s": 0.9505
+  },
+  "Pistol_Aim_Walk_Back_Fire": {
+   "duracion_s": 2.9667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Walk_Back",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.5329
+    }
+   ],
+   "corredera_m_60fps": [
+    -0.0,
+    -0.0262,
+    -0.0368,
+    -0.038,
+    -0.0266,
+    -0.0123,
+    -0.0028,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Pistol_Aim_Walk_Back_Reload": {
+   "duracion_s": 2.9667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Walk_Back",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Reload",
+     "desde_s": 0.0,
+     "hasta_s": 1.7765
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cargador",
+    "visible_desde_s": 0.5329,
+    "visible_hasta_s": 0.9508,
+    "posicion": "igual que Pistol_Aim_Reload"
+   },
+   "suelta_cargador_s": 0.1599,
+   "cargador_entra_s": 0.9508
+  },
+  "Pistol_Aim_Walk_Fire": {
+   "duracion_s": 2.3167,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Walk",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.5333
+    }
+   ],
+   "corredera_m_60fps": [
+    -0.0,
+    -0.0262,
+    -0.0367,
+    -0.038,
+    -0.0266,
+    -0.0123,
+    -0.0029,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Pistol_Aim_Walk_Reload": {
+   "duracion_s": 2.3167,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Pistol_Aim_Walk",
+   "acciones": [
+    {
+     "accion": "Pistol_Aim_Reload",
+     "desde_s": 0.0,
+     "hasta_s": 1.7715
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cargador",
+    "visible_desde_s": 0.5333,
+    "visible_hasta_s": 0.9491,
+    "posicion": "igual que Pistol_Aim_Reload"
+   },
+   "suelta_cargador_s": 0.16,
+   "cargador_entra_s": 0.9491
+  },
+  "Shotgun_Aim_Stealth_Fire_Pump": {
+   "duracion_s": 1.2833,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Stealth",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.4813
+    },
+    {
+     "accion": "Shotgun_Aim_Pump",
+     "desde_s": 0.4813,
+     "hasta_s": 1.0694
+    }
+   ],
+   "corredera_m_60fps": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0001,
+    -0.0018,
+    -0.0054,
+    -0.0108,
+    -0.0177,
+    -0.0261,
+    -0.036,
+    -0.047,
+    -0.0586,
+    -0.07,
+    -0.0799,
+    -0.0875,
+    -0.0926,
+    -0.0949,
+    -0.0937,
+    -0.0889,
+    -0.0808,
+    -0.0704,
+    -0.0581,
+    -0.0449,
+    -0.0317,
+    -0.0193,
+    -0.009,
+    -0.0024,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Shotgun_Aim_Stealth_Load": {
+   "duracion_s": 2.5667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Stealth",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Load",
+     "desde_s": 0.0,
+     "hasta_s": 1.8181
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cartucho",
+    "visible_desde_s": 0.7133,
+    "visible_hasta_s": 1.417,
+    "posicion": "igual que Shotgun_Aim_Load"
+   }
+  },
+  "Shotgun_Aim_Strafe_Left_Fire_Pump": {
+   "duracion_s": 1.0833,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Strafe_Left",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.4795
+    },
+    {
+     "accion": "Shotgun_Aim_Pump",
+     "desde_s": 0.4795,
+     "hasta_s": 1.0656
+    }
+   ],
+   "corredera_m_60fps": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0003,
+    -0.002,
+    -0.0059,
+    -0.0114,
+    -0.0186,
+    -0.0273,
+    -0.0374,
+    -0.0486,
+    -0.0603,
+    -0.0715,
+    -0.0811,
+    -0.0884,
+    -0.0931,
+    -0.0947,
+    -0.0929,
+    -0.0875,
+    -0.0792,
+    -0.0685,
+    -0.0559,
+    -0.0425,
+    -0.0293,
+    -0.0171,
+    -0.0073,
+    -0.0015,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Shotgun_Aim_Strafe_Left_Load": {
+   "duracion_s": 2.1667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Strafe_Left",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Load",
+     "desde_s": 0.0,
+     "hasta_s": 1.8115
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cartucho",
+    "visible_desde_s": 0.7107,
+    "visible_hasta_s": 1.4119,
+    "posicion": "igual que Shotgun_Aim_Load"
+   }
+  },
+  "Shotgun_Aim_Strafe_Right_Fire_Pump": {
+   "duracion_s": 1.0833,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Strafe_Right",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.4795
+    },
+    {
+     "accion": "Shotgun_Aim_Pump",
+     "desde_s": 0.4795,
+     "hasta_s": 1.0656
+    }
+   ],
+   "corredera_m_60fps": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0003,
+    -0.002,
+    -0.0059,
+    -0.0114,
+    -0.0186,
+    -0.0273,
+    -0.0374,
+    -0.0486,
+    -0.0603,
+    -0.0715,
+    -0.0811,
+    -0.0884,
+    -0.0931,
+    -0.0947,
+    -0.0929,
+    -0.0875,
+    -0.0792,
+    -0.0685,
+    -0.0559,
+    -0.0425,
+    -0.0293,
+    -0.0171,
+    -0.0073,
+    -0.0015,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Shotgun_Aim_Strafe_Right_Load": {
+   "duracion_s": 2.1667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Strafe_Right",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Load",
+     "desde_s": 0.0,
+     "hasta_s": 1.8115
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cartucho",
+    "visible_desde_s": 0.7107,
+    "visible_hasta_s": 1.4119,
+    "posicion": "igual que Shotgun_Aim_Load"
+   }
+  },
+  "Shotgun_Aim_Walk_Back_Fire_Pump": {
+   "duracion_s": 2.9667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Walk_Back",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.4796
+    },
+    {
+     "accion": "Shotgun_Aim_Pump",
+     "desde_s": 0.4796,
+     "hasta_s": 1.0659
+    }
+   ],
+   "corredera_m_60fps": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0003,
+    -0.002,
+    -0.0058,
+    -0.0114,
+    -0.0185,
+    -0.0272,
+    -0.0373,
+    -0.0485,
+    -0.0602,
+    -0.0714,
+    -0.0811,
+    -0.0883,
+    -0.093,
+    -0.0947,
+    -0.093,
+    -0.0876,
+    -0.0793,
+    -0.0686,
+    -0.0561,
+    -0.0427,
+    -0.0294,
+    -0.0172,
+    -0.0074,
+    -0.0016,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Shotgun_Aim_Walk_Back_Load": {
+   "duracion_s": 2.9667,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Walk_Back",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Load",
+     "desde_s": 0.0,
+     "hasta_s": 1.812
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cartucho",
+    "visible_desde_s": 0.7109,
+    "visible_hasta_s": 1.4123,
+    "posicion": "igual que Shotgun_Aim_Load"
+   }
+  },
+  "Shotgun_Aim_Walk_Fire_Pump": {
+   "duracion_s": 2.3167,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Walk",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Fire",
+     "desde_s": 0.0,
+     "hasta_s": 0.48
+    },
+    {
+     "accion": "Shotgun_Aim_Pump",
+     "desde_s": 0.48,
+     "hasta_s": 1.0636
+    }
+   ],
+   "corredera_m_60fps": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0002,
+    -0.0019,
+    -0.0058,
+    -0.0113,
+    -0.0185,
+    -0.0271,
+    -0.0373,
+    -0.0486,
+    -0.0603,
+    -0.0716,
+    -0.0812,
+    -0.0885,
+    -0.0931,
+    -0.0947,
+    -0.0928,
+    -0.0873,
+    -0.0788,
+    -0.068,
+    -0.0553,
+    -0.0418,
+    -0.0285,
+    -0.0163,
+    -0.0067,
+    -0.0012,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Shotgun_Aim_Walk_Load": {
+   "duracion_s": 2.3167,
+   "empieza_y_termina_en": "cuadro 0 del ciclo Shotgun_Aim_Walk",
+   "acciones": [
+    {
+     "accion": "Shotgun_Aim_Load",
+     "desde_s": 0.0,
+     "hasta_s": 1.8072
+    }
+   ],
+   "objeto_en_la_mano": {
+    "objeto": "cartucho",
+    "visible_desde_s": 0.7105,
+    "visible_hasta_s": 1.4083,
+    "posicion": "igual que Shotgun_Aim_Load"
+   }
+  }
+ },
+ "capas_aditivas": {
+  "Add_Pistol_Aim_Fire": {
+   "duracion_s": 0.5,
+   "eventos": "iguales a Pistol_Aim_Fire",
+   "huesos": [
+    "Spine",
+    "Chest",
+    "UpperChest",
+    "Neck",
+    "Head",
+    "LeftShoulder",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "LeftThumbMetacarpal",
+    "LeftThumbProximal",
+    "LeftThumbDistal",
+    "LeftIndexProximal",
+    "LeftIndexIntermediate",
+    "LeftIndexDistal",
+    "LeftMiddleProximal",
+    "LeftMiddleIntermediate",
+    "LeftMiddleDistal",
+    "LeftRingProximal",
+    "LeftRingIntermediate",
+    "LeftRingDistal",
+    "LeftLittleProximal",
+    "LeftLittleIntermediate",
+    "LeftLittleDistal",
+    "WeaponSocket_L",
+    "LeftLowerArmTwist",
+    "LeftElbowHelper",
+    "RightShoulder",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "RightThumbMetacarpal",
+    "RightThumbProximal",
+    "RightThumbDistal",
+    "RightIndexProximal",
+    "RightIndexIntermediate",
+    "RightIndexDistal",
+    "RightMiddleProximal",
+    "RightMiddleIntermediate",
+    "RightMiddleDistal",
+    "RightRingProximal",
+    "RightRingIntermediate",
+    "RightRingDistal",
+    "RightLittleProximal",
+    "RightLittleIntermediate",
+    "RightLittleDistal",
+    "WeaponSocket_R",
+    "RightLowerArmTwist",
+    "RightElbowHelper"
+   ]
+  },
+  "Add_Pistol_Aim_Reload": {
+   "duracion_s": 1.7833,
+   "eventos": "iguales a Pistol_Aim_Reload",
+   "huesos": [
+    "Spine",
+    "Chest",
+    "UpperChest",
+    "Neck",
+    "Head",
+    "LeftShoulder",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "LeftThumbMetacarpal",
+    "LeftThumbProximal",
+    "LeftThumbDistal",
+    "LeftIndexProximal",
+    "LeftIndexIntermediate",
+    "LeftIndexDistal",
+    "LeftMiddleProximal",
+    "LeftMiddleIntermediate",
+    "LeftMiddleDistal",
+    "LeftRingProximal",
+    "LeftRingIntermediate",
+    "LeftRingDistal",
+    "LeftLittleProximal",
+    "LeftLittleIntermediate",
+    "LeftLittleDistal",
+    "WeaponSocket_L",
+    "LeftLowerArmTwist",
+    "LeftElbowHelper",
+    "RightShoulder",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "RightThumbMetacarpal",
+    "RightThumbProximal",
+    "RightThumbDistal",
+    "RightIndexProximal",
+    "RightIndexIntermediate",
+    "RightIndexDistal",
+    "RightMiddleProximal",
+    "RightMiddleIntermediate",
+    "RightMiddleDistal",
+    "RightRingProximal",
+    "RightRingIntermediate",
+    "RightRingDistal",
+    "RightLittleProximal",
+    "RightLittleIntermediate",
+    "RightLittleDistal",
+    "WeaponSocket_R",
+    "RightLowerArmTwist",
+    "RightElbowHelper"
+   ]
+  },
+  "Add_Shotgun_Aim_Fire": {
+   "duracion_s": 0.45,
+   "eventos": "iguales a Shotgun_Aim_Fire",
+   "huesos": [
+    "Spine",
+    "Chest",
+    "UpperChest",
+    "Neck",
+    "Head",
+    "LeftShoulder",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "LeftThumbMetacarpal",
+    "LeftThumbProximal",
+    "LeftThumbDistal",
+    "LeftIndexProximal",
+    "LeftIndexIntermediate",
+    "LeftIndexDistal",
+    "LeftMiddleProximal",
+    "LeftMiddleIntermediate",
+    "LeftMiddleDistal",
+    "LeftRingProximal",
+    "LeftRingIntermediate",
+    "LeftRingDistal",
+    "LeftLittleProximal",
+    "LeftLittleIntermediate",
+    "LeftLittleDistal",
+    "WeaponSocket_L",
+    "LeftLowerArmTwist",
+    "LeftElbowHelper",
+    "RightShoulder",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "RightThumbMetacarpal",
+    "RightThumbProximal",
+    "RightThumbDistal",
+    "RightIndexProximal",
+    "RightIndexIntermediate",
+    "RightIndexDistal",
+    "RightMiddleProximal",
+    "RightMiddleIntermediate",
+    "RightMiddleDistal",
+    "RightRingProximal",
+    "RightRingIntermediate",
+    "RightRingDistal",
+    "RightLittleProximal",
+    "RightLittleIntermediate",
+    "RightLittleDistal",
+    "WeaponSocket_R",
+    "RightLowerArmTwist",
+    "RightElbowHelper"
+   ]
+  },
+  "Add_Shotgun_Aim_Load": {
+   "duracion_s": 1.8167,
+   "eventos": "iguales a Shotgun_Aim_Load",
+   "huesos": [
+    "Spine",
+    "Chest",
+    "UpperChest",
+    "Neck",
+    "Head",
+    "LeftShoulder",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "LeftThumbMetacarpal",
+    "LeftThumbProximal",
+    "LeftThumbDistal",
+    "LeftIndexProximal",
+    "LeftIndexIntermediate",
+    "LeftIndexDistal",
+    "LeftMiddleProximal",
+    "LeftMiddleIntermediate",
+    "LeftMiddleDistal",
+    "LeftRingProximal",
+    "LeftRingIntermediate",
+    "LeftRingDistal",
+    "LeftLittleProximal",
+    "LeftLittleIntermediate",
+    "LeftLittleDistal",
+    "WeaponSocket_L",
+    "LeftLowerArmTwist",
+    "LeftElbowHelper",
+    "RightShoulder",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "RightThumbMetacarpal",
+    "RightThumbProximal",
+    "RightThumbDistal",
+    "RightIndexProximal",
+    "RightIndexIntermediate",
+    "RightIndexDistal",
+    "RightMiddleProximal",
+    "RightMiddleIntermediate",
+    "RightMiddleDistal",
+    "RightRingProximal",
+    "RightRingIntermediate",
+    "RightRingDistal",
+    "RightLittleProximal",
+    "RightLittleIntermediate",
+    "RightLittleDistal",
+    "WeaponSocket_R",
+    "RightLowerArmTwist",
+    "RightElbowHelper"
+   ]
+  },
+  "Add_Shotgun_Aim_Pump": {
+   "duracion_s": 0.55,
+   "eventos": "iguales a Shotgun_Aim_Pump",
+   "huesos": [
+    "Spine",
+    "Chest",
+    "UpperChest",
+    "Neck",
+    "Head",
+    "LeftShoulder",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "LeftThumbMetacarpal",
+    "LeftThumbProximal",
+    "LeftThumbDistal",
+    "LeftIndexProximal",
+    "LeftIndexIntermediate",
+    "LeftIndexDistal",
+    "LeftMiddleProximal",
+    "LeftMiddleIntermediate",
+    "LeftMiddleDistal",
+    "LeftRingProximal",
+    "LeftRingIntermediate",
+    "LeftRingDistal",
+    "LeftLittleProximal",
+    "LeftLittleIntermediate",
+    "LeftLittleDistal",
+    "WeaponSocket_L",
+    "LeftLowerArmTwist",
+    "LeftElbowHelper",
+    "RightShoulder",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "RightThumbMetacarpal",
+    "RightThumbProximal",
+    "RightThumbDistal",
+    "RightIndexProximal",
+    "RightIndexIntermediate",
+    "RightIndexDistal",
+    "RightMiddleProximal",
+    "RightMiddleIntermediate",
+    "RightMiddleDistal",
+    "RightRingProximal",
+    "RightRingIntermediate",
+    "RightRingDistal",
+    "RightLittleProximal",
+    "RightLittleIntermediate",
+    "RightLittleDistal",
+    "WeaponSocket_R",
+    "RightLowerArmTwist",
+    "RightElbowHelper"
+   ]
+  }
+ },
+ "golpes_caidas_muertes": {
+  "Hit_Front": {
+   "cuadros_60": 66,
+   "duracion_s": 1.1,
+   "bucle": false,
+   "avance_m": -0.434,
+   "lado_izq_m": 0.221,
+   "giro": 0,
+   "vuelve_el_control_cuadro": 42,
+   "golpe": "recibido de frente",
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "otro_golpe_desde_cuadro": 19,
+   "sonido": {
+    "golpe_cuerpo": 0,
+    "pie_izq": 19,
+    "pie_der": 42
+   }
+  },
+  "Hit_Back": {
+   "cuadros_60": 65,
+   "duracion_s": 1.0833,
+   "bucle": false,
+   "avance_m": 0.341,
+   "lado_izq_m": 0.415,
+   "giro": 0,
+   "vuelve_el_control_cuadro": 41,
+   "golpe": "recibido por la espalda",
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "otro_golpe_desde_cuadro": 17,
+   "sonido": {
+    "golpe_cuerpo": 0,
+    "pie_der": [
+     17,
+     41
+    ],
+    "pie_izq": 37
+   }
+  },
+  "Hit_Left": {
+   "cuadros_60": 67,
+   "duracion_s": 1.1167,
+   "bucle": false,
+   "avance_m": 0.073,
+   "lado_izq_m": -0.247,
+   "giro": 0,
+   "vuelve_el_control_cuadro": 44,
+   "golpe": "recibido en su izquierda, sale hacia su derecha",
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "otro_golpe_desde_cuadro": 23,
+   "sonido": {
+    "golpe_cuerpo": 0,
+    "pie_izq": [
+     7,
+     30
+    ],
+    "pie_der": 23
+   }
+  },
+  "Hit_Right": {
+   "cuadros_60": 64,
+   "duracion_s": 1.0667,
+   "bucle": false,
+   "avance_m": 0.067,
+   "lado_izq_m": 0.25,
+   "giro": 0,
+   "vuelve_el_control_cuadro": 49,
+   "golpe": "recibido en su derecha, sale hacia su izquierda",
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "otro_golpe_desde_cuadro": 21,
+   "sonido": {
+    "golpe_cuerpo": 0,
+    "pie_der": [
+     8,
+     29
+    ],
+    "pie_izq": [
+     21,
+     49
+    ]
+   }
+  },
+  "Stagger_Back": {
+   "cuadros_60": 129,
+   "duracion_s": 2.15,
+   "bucle": false,
+   "avance_m": -1.656,
+   "lado_izq_m": 0.27,
+   "giro": 0,
+   "vuelve_el_control_cuadro": 92,
+   "golpe": "empujon fuerte de frente",
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "otro_golpe_desde_cuadro": 57,
+   "sonido": {
+    "golpe_cuerpo": 0,
+    "pie_izq": [
+     19,
+     87
+    ],
+    "pie_der": 57
+   }
+  },
+  "Knockdown_Back": {
+   "cuadros_60": 103,
+   "duracion_s": 1.7167,
+   "bucle": false,
+   "avance_m": -0.845,
+   "lado_izq_m": 0.01,
+   "giro": 0,
+   "vuelve_el_control_cuadro": null,
+   "golpe": "embestida de frente",
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
+   "sale": "Down_Back_Idle cuadro 0 exacto, o GetUp_Back directo",
+   "impacto_piso_cuadro": 30,
+   "soltar_arma_cuadro": 5,
+   "sonido": {
+    "golpe_cuerpo": 0,
+    "manos": 28,
+    "cadera": 30,
+    "espalda": 34,
+    "cabeza": 37,
+    "brazo": [
+     56,
+     59
+    ]
+   },
+   "quieta_desde_cuadro": 99
+  },
+  "Down_Back_Idle": {
+   "cuadros_60": 281,
+   "duracion_s": 4.6833,
+   "bucle": true,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Knockdown_Back exacto",
+   "sale": "GetUp_Back exacto en el cuadro 0; desde otro cuadro, mezcla de 0.15 s",
+   "sonido": {
+    "respiracion": [
+     0,
+     89,
+     192
+    ]
+   }
+  },
+  "Down_Front_Idle": {
+   "cuadros_60": 281,
+   "duracion_s": 4.6833,
+   "bucle": true,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Death_Front exacto (sirve de caida hacia adelante para quien sigue viva)",
+   "sale": "GetUp_Front exacto en el cuadro 0; desde otro cuadro, mezcla de 0.15 s",
+   "sonido": {
+    "respiracion": [
+     0,
+     89,
+     192
+    ]
+   }
+  },
+  "GetUp_Back": {
+   "cuadros_60": 235,
+   "duracion_s": 3.9167,
+   "bucle": false,
+   "avance_m": 0.75,
+   "lado_izq_m": 0.128,
+   "giro": 0,
+   "vuelve_el_control_cuadro": 212,
+   "entra": "Down_Back_Idle o Knockdown_Back exacto",
+   "sale": "Idle cuadro 0 exacto",
+   "sonido": {
+    "manos": [
+     77,
+     80
+    ],
+    "ropa": [
+     19,
+     131,
+     184
+    ]
+   }
+  },
+  "GetUp_Front": {
+   "cuadros_60": 235,
+   "duracion_s": 3.9167,
+   "bucle": false,
+   "avance_m": -0.608,
+   "lado_izq_m": 0.095,
+   "giro": 0,
+   "vuelve_el_control_cuadro": 212,
+   "entra": "Down_Front_Idle o Death_Front exacto",
+   "sale": "Idle cuadro 0 exacto",
+   "sonido": {
+    "ropa": [
+     15,
+     54
+    ],
+    "pie_izq": 106,
+    "pie_der": 151
+   }
+  },
+  "Death_Back": {
+   "cuadros_60": 126,
+   "duracion_s": 2.1,
+   "bucle": false,
+   "avance_m": -1.086,
+   "lado_izq_m": 0.342,
+   "giro": 0,
+   "vuelve_el_control_cuadro": null,
+   "golpe": "de frente",
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
+   "sale": "queda en la pose final",
+   "impacto_piso_cuadro": 58,
+   "soltar_arma_cuadro": 32,
+   "sonido": {
+    "golpe_cuerpo": 0,
+    "pie_izq": 19,
+    "mano": 44,
+    "cadera": 58,
+    "espalda": 69,
+    "cabeza": 77,
+    "pierna": 89
+   },
+   "quieta_desde_cuadro": 121
+  },
+  "Death_Front": {
+   "cuadros_60": 116,
+   "duracion_s": 1.9333,
+   "bucle": false,
+   "avance_m": 0.77,
+   "lado_izq_m": -0.227,
+   "giro": 0,
+   "vuelve_el_control_cuadro": null,
+   "golpe": "al vientre o por la espalda",
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
+   "sale": "queda en la pose final, que es Down_Front_Idle cuadro 0 exacto",
+   "impacto_piso_cuadro": 44,
+   "soltar_arma_cuadro": 21,
+   "sonido": {
+    "golpe_cuerpo": 0,
+    "rodilla_der": 44,
+    "mano_izq": 52,
+    "mano_der": 59,
+    "rodilla_izq": 61,
+    "pecho": 72,
+    "cabeza": 79
+   },
+   "quieta_desde_cuadro": 114
+  },
+  "Add_Hit_Front": {
+   "cuadros_60": 30,
+   "duracion_s": 0.5,
+   "bucle": false,
+   "aditiva": true,
+   "huesos": "Spine, Chest, UpperChest, Neck, Head (los demas del torso van sin giro propio)",
+   "uso": "encima de cualquier animacion con arma; las dos manos no se separan del arma. Mientras dura, el arma se desvia hasta 11 grados",
+   "pico_cuadro": 3,
+   "sonido": {
+    "golpe_cuerpo": 0
+   }
+  },
+  "Add_Hit_Back": {
+   "cuadros_60": 30,
+   "duracion_s": 0.5,
+   "bucle": false,
+   "aditiva": true,
+   "huesos": "Spine, Chest, UpperChest, Neck, Head (los demas del torso van sin giro propio)",
+   "uso": "encima de cualquier animacion con arma; las dos manos no se separan del arma. Mientras dura, el arma se desvia hasta 11 grados",
+   "pico_cuadro": 3,
+   "sonido": {
+    "golpe_cuerpo": 0
+   }
+  },
+  "Add_Hit_Left": {
+   "cuadros_60": 30,
+   "duracion_s": 0.5,
+   "bucle": false,
+   "aditiva": true,
+   "huesos": "Spine, Chest, UpperChest, Neck, Head (los demas del torso van sin giro propio)",
+   "uso": "encima de cualquier animacion con arma; las dos manos no se separan del arma. Mientras dura, el arma se desvia hasta 11 grados",
+   "pico_cuadro": 3,
+   "sonido": {
+    "golpe_cuerpo": 0
+   }
+  },
+  "Add_Hit_Right": {
+   "cuadros_60": 30,
+   "duracion_s": 0.5,
+   "bucle": false,
+   "aditiva": true,
+   "huesos": "Spine, Chest, UpperChest, Neck, Head (los demas del torso van sin giro propio)",
+   "uso": "encima de cualquier animacion con arma; las dos manos no se separan del arma. Mientras dura, el arma se desvia hasta 11 grados",
+   "pico_cuadro": 3,
+   "sonido": {
+    "golpe_cuerpo": 0
+   }
+  }
+ },
+ "estados_de_terror": {
+  "Idle_Alert_Enter": {
+   "cuadros_60": 35,
+   "duracion_s": 0.5833,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Idle_Alert cuadro 0, exacto"
+  },
+  "Idle_Alert": {
+   "cuadros_60": 195,
+   "duracion_s": 3.25,
+   "bucle": true,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": 0.0,
+   "entra": "Idle_Alert_Enter",
+   "sale": "Idle_Alert_Exit, exacto desde el cuadro 0"
+  },
+  "Idle_Alert_Exit": {
+   "cuadros_60": 35,
+   "duracion_s": 0.5833,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Idle_Alert cuadro 0, exacto",
+   "sale": "Idle cuadro 0, exacto"
+  },
+  "Idle_Look_Around": {
+   "cuadros_60": 248,
+   "duracion_s": 4.1333,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Idle cuadro 0, exacto"
+  },
+  "Scared_Enter": {
+   "cuadros_60": 141,
+   "duracion_s": 2.35,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Scared_Idle cuadro 0, exacto",
+   "manos_apoyadas": {
+    "L": [
+     [
+      5,
+      141
+     ]
+    ],
+    "R": [
+     [
+      7,
+      141
+     ]
+    ]
+   }
+  },
+  "Scared_Idle": {
+   "cuadros_60": 177,
+   "duracion_s": 2.95,
+   "bucle": true,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": 0.0,
+   "entra": "Scared_Enter",
+   "sale": "Scared_Exit, exacto desde el cuadro 147",
+   "manos_apoyadas": {
+    "L": [
+     [
+      0,
+      177
+     ]
+    ],
+    "R": [
+     [
+      0,
+      177
+     ]
+    ]
+   }
+  },
+  "Scared_Exit": {
+   "cuadros_60": 119,
+   "duracion_s": 1.9833,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Scared_Idle cuadro 275, exacto",
+   "sale": "Idle cuadro 0, exacto",
+   "manos_apoyadas": {
+    "L": [
+     [
+      0,
+      111
+     ]
+    ],
+    "R": [
+     [
+      0,
+      110
+     ]
+    ]
+   }
+  },
+  "Injured_Enter": {
+   "cuadros_60": 45,
+   "duracion_s": 0.75,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Injured_Idle cuadro 0, exacto"
+  },
+  "Injured_Idle": {
+   "cuadros_60": 130,
+   "duracion_s": 2.1667,
+   "bucle": true,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": 0.0,
+   "entra": "Injured_Enter o Injured_Walk_Stop",
+   "sale": "Injured_Exit o Injured_Walk_Start, exactos desde el cuadro 0",
+   "manos_apoyadas": {
+    "L": [
+     [
+      0,
+      130
+     ]
+    ],
+    "R": [
+     [
+      0,
+      130
+     ]
+    ]
+   }
+  },
+  "Injured_Exit": {
+   "cuadros_60": 45,
+   "duracion_s": 0.75,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Injured_Idle cuadro 0, exacto",
+   "sale": "Idle cuadro 0, exacto"
+  },
+  "Cower_Enter": {
+   "cuadros_60": 66,
+   "duracion_s": 1.1,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Cower_Idle cuadro 0, exacto",
+   "manos_apoyadas": {
+    "L": [
+     [
+      21,
+      44
+     ],
+     [
+      54,
+      66
+     ]
+    ],
+    "R": [
+     [
+      21,
+      66
+     ]
+    ]
+   }
+  },
+  "Cower_Idle": {
+   "cuadros_60": 130,
+   "duracion_s": 2.1667,
+   "bucle": true,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": 0.0,
+   "entra": "Cower_Enter",
+   "sale": "Cower_Exit, exacto desde el cuadro 98",
+   "manos_apoyadas": {
+    "L": [
+     [
+      0,
+      75
+     ],
+     [
+      121,
+      130
+     ]
+    ],
+    "R": [
+     [
+      0,
+      95
+     ],
+     [
+      113,
+      130
+     ]
+    ]
+   }
+  },
+  "Cower_Exit": {
+   "cuadros_60": 83,
+   "duracion_s": 1.3833,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Cower_Idle cuadro 184, exacto",
+   "sale": "Idle cuadro 0, exacto",
+   "manos_apoyadas": {
+    "L": [],
+    "R": []
+   }
+  },
+  "Scared_Walk": {
+   "cuadros_60": 292,
+   "duracion_s": 4.8667,
+   "bucle": true,
+   "avance_m": 2.391,
+   "lado_m": 0.0,
+   "velocidad_m_s": 0.487,
+   "entra": "Scared_Walk_Start; o desde Walk con mezcla de 0,35 s cuando apoya el mismo pie",
+   "sale": "Scared_Walk_Stop, exacto desde el cuadro 0; a Walk con mezcla de 0,35 s en el mismo apoyo",
+   "apoya": {
+    "L": [
+     33,
+     135,
+     236
+    ],
+    "R": [
+     84,
+     161,
+     194,
+     277
+    ]
+   },
+   "despega": {
+    "L": [
+     6,
+     108,
+     215
+    ],
+    "R": [
+     54,
+     143,
+     169,
+     246
+    ]
+   }
+  },
+  "Scared_Walk_Start": {
+   "cuadros_60": 101,
+   "duracion_s": 1.6833,
+   "bucle": false,
+   "avance_m": 0.459,
+   "lado_m": 0.015,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Scared_Walk cuadro 0, exacto"
+  },
+  "Scared_Walk_Stop": {
+   "cuadros_60": 111,
+   "duracion_s": 1.85,
+   "bucle": false,
+   "avance_m": 0.461,
+   "lado_m": -0.015,
+   "velocidad_m_s": null,
+   "entra": "Scared_Walk cuadro 0, exacto",
+   "sale": "Idle cuadro 0, exacto"
+  },
+  "Injured_Walk": {
+   "cuadros_60": 166,
+   "duracion_s": 2.7667,
+   "bucle": true,
+   "avance_m": 2.097,
+   "lado_m": 0.0,
+   "velocidad_m_s": 0.756,
+   "entra": "Injured_Walk_Start; o desde Walk con mezcla de 0,35 s en el mismo apoyo",
+   "sale": "Injured_Walk_Stop, exacto desde el cuadro 0",
+   "apoya": {
+    "L": [
+     33,
+     122
+    ],
+    "R": [
+     78,
+     162
+    ]
+   },
+   "despega": {
+    "L": [
+     5,
+     89
+    ],
+    "R": [
+     40,
+     130
+    ]
+   },
+   "manos_apoyadas": {
+    "L": [
+     [
+      0,
+      166
+     ]
+    ],
+    "R": [
+     [
+      0,
+      166
+     ]
+    ]
+   }
+  },
+  "Injured_Walk_Start": {
+   "cuadros_60": 102,
+   "duracion_s": 1.7,
+   "bucle": false,
+   "avance_m": 0.535,
+   "lado_m": 0.014,
+   "velocidad_m_s": null,
+   "entra": "Injured_Idle cuadro 0, exacto",
+   "sale": "Injured_Walk cuadro 0, exacto"
+  },
+  "Injured_Walk_Stop": {
+   "cuadros_60": 104,
+   "duracion_s": 1.7333,
+   "bucle": false,
+   "avance_m": 0.622,
+   "lado_m": -0.014,
+   "velocidad_m_s": null,
+   "entra": "Injured_Walk cuadro 0, exacto",
+   "sale": "Injured_Idle cuadro 0, exacto"
+  },
+  "Limp_Run": {
+   "cuadros_60": 97,
+   "duracion_s": 1.6167,
+   "bucle": true,
+   "avance_m": 1.895,
+   "lado_m": 0.0,
+   "velocidad_m_s": 1.169,
+   "entra": "Limp_Run_Start; o desde Injured_Walk con mezcla de 0,3 s en el mismo apoyo",
+   "sale": "Limp_Run_Stop, exacto desde el cuadro 0",
+   "apoya": {
+    "L": [
+     38,
+     89
+    ],
+    "R": [
+     22,
+     69
+    ]
+   },
+   "despega": {
+    "L": [
+     14,
+     58
+    ],
+    "R": [
+     34,
+     84
+    ]
+   }
+  },
+  "Limp_Run_Start": {
+   "cuadros_60": 106,
+   "duracion_s": 1.7667,
+   "bucle": false,
+   "avance_m": 1.236,
+   "lado_m": 0.015,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Limp_Run cuadro 0, exacto"
+  },
+  "Limp_Run_Stop": {
+   "cuadros_60": 95,
+   "duracion_s": 1.5833,
+   "bucle": false,
+   "avance_m": 0.831,
+   "lado_m": -0.015,
+   "velocidad_m_s": null,
+   "entra": "Limp_Run cuadro 0, exacto",
+   "sale": "Idle cuadro 0, exacto"
+  },
+  "Scared_Run": {
+   "cuadros_60": 93,
+   "duracion_s": 1.55,
+   "bucle": true,
+   "avance_m": 4.63,
+   "lado_m": 0.0,
+   "velocidad_m_s": 2.991,
+   "entra": "Scared_Run_Start; o desde Run en el mismo cuadro (las piernas son iguales), con mezcla de 0,25 s del tronco para arriba",
+   "sale": "Scared_Run_Stop, exacto desde el cuadro 0; o a Run en el mismo cuadro módulo 90",
+   "apoya": {
+    "L": [
+     41,
+     87
+    ],
+    "R": [
+     18,
+     64
+    ]
+   },
+   "despega": {
+    "L": [
+     9,
+     55
+    ],
+    "R": [
+     32,
+     79
+    ]
+   }
+  },
+  "Scared_Run_Start": {
+   "cuadros_60": 54,
+   "duracion_s": 0.9,
+   "bucle": false,
+   "avance_m": 1.695,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Scared_Run cuadro 0, exacto"
+  },
+  "Scared_Run_Stop": {
+   "cuadros_60": 131,
+   "duracion_s": 2.1833,
+   "bucle": false,
+   "avance_m": 2.58,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Scared_Run cuadro 0, exacto",
+   "sale": "Idle cuadro 0, exacto"
+  },
+  "Breath_Calm": {
+   "capa_aditiva": true,
+   "cuadros_60": 1374,
+   "duracion_s": 22.9,
+   "bucle": true,
+   "hecha_a_mano": true,
+   "uso": "peso 1 sobre quieto o caminata; 0,5 a 0,6 sobre Scared_Idle e Injured_Idle, que tienen las manos apoyadas"
+  },
+  "Breath_Heavy": {
+   "capa_aditiva": true,
+   "cuadros_60": 978,
+   "duracion_s": 16.3,
+   "bucle": true,
+   "hecha_a_mano": true,
+   "uso": "peso 1 sobre quieto o caminata; 0,5 a 0,6 sobre Scared_Idle e Injured_Idle, que tienen las manos apoyadas"
+  },
+  "Look_Left": {
+   "capa_aditiva": true,
+   "cuadros_60": 1,
+   "duracion_s": 0.0167,
+   "bucle": false,
+   "hecha_a_mano": true,
+   "uso": "pose para mezclar por peso (espacio de mezcla de dos ejes): izquierda y derecha 70 grados, arriba 30, abajo 40"
+  },
+  "Look_Right": {
+   "capa_aditiva": true,
+   "cuadros_60": 1,
+   "duracion_s": 0.0167,
+   "bucle": false,
+   "hecha_a_mano": true,
+   "uso": "pose para mezclar por peso (espacio de mezcla de dos ejes): izquierda y derecha 70 grados, arriba 30, abajo 40"
+  },
+  "Look_Up": {
+   "capa_aditiva": true,
+   "cuadros_60": 1,
+   "duracion_s": 0.0167,
+   "bucle": false,
+   "hecha_a_mano": true,
+   "uso": "pose para mezclar por peso (espacio de mezcla de dos ejes): izquierda y derecha 70 grados, arriba 30, abajo 40"
+  },
+  "Look_Down": {
+   "capa_aditiva": true,
+   "cuadros_60": 1,
+   "duracion_s": 0.0167,
+   "bucle": false,
+   "hecha_a_mano": true,
+   "uso": "pose para mezclar por peso (espacio de mezcla de dos ejes): izquierda y derecha 70 grados, arriba 30, abajo 40"
+  }
+ },
+ "nota_cuadros": "Todos los cuadros de este archivo van a 60 por segundo, como en los GLB.",
+ "punos_y_patadas": {
+  "Fight_Enter": {
+   "cuadros_60": 45,
+   "duracion_s": 0.75,
+   "bucle": false,
+   "avance_m": 0.152,
+   "lado_izq_m": 0.005,
+   "giro": 0,
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto"
+  },
+  "Fight_Idle": {
+   "cuadros_60": 177,
+   "duracion_s": 2.95,
+   "bucle": true,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto"
+  },
+  "Fight_Exit": {
+   "cuadros_60": 55,
+   "duracion_s": 0.9167,
+   "bucle": false,
+   "avance_m": 0.141,
+   "lado_izq_m": 0.061,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Idle cuadro 0 exacto"
+  },
+  "Punch_Jab": {
+   "cuadros_60": 34,
+   "duracion_s": 0.5667,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto",
+   "que_es": "directo de izquierda, el rápido",
+   "apunta_a": "cara",
+   "golpes": [
+    {
+     "con": "puño izquierdo",
+     "hueso": "LeftHand",
+     "contacto_cuadro": 11,
+     "contacto_s": 0.1774,
+     "ventana_s": [
+      0.1413,
+      0.2125
+     ],
+     "alcance_m": 0.7,
+     "altura_m": 1.48,
+     "velocidad_max_m_s": 5.8
+    }
+   ],
+   "encadena_otro_desde_s": 0.2306,
+   "vuelve_el_control_s": 0.425,
+   "pausa_al_impacto_s": 0.061,
+   "cara": "Face_Effort al 50 por ciento"
+  },
+  "Punch_Cross": {
+   "cuadros_60": 47,
+   "duracion_s": 0.7833,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto",
+   "que_es": "directo de derecha, con giro de cadera",
+   "apunta_a": "cara",
+   "golpes": [
+    {
+     "con": "puño derecho",
+     "hueso": "RightHand",
+     "contacto_cuadro": 12,
+     "contacto_s": 0.1955,
+     "ventana_s": [
+      0.1784,
+      0.2852
+     ],
+     "alcance_m": 0.75,
+     "altura_m": 1.47,
+     "velocidad_max_m_s": 8.6
+    }
+   ],
+   "encadena_otro_desde_s": 0.5074,
+   "vuelve_el_control_s": 0.596,
+   "pausa_al_impacto_s": 0.073,
+   "cara": "Face_Effort"
+  },
+  "Punch_Hook": {
+   "cuadros_60": 49,
+   "duracion_s": 0.8167,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto",
+   "que_es": "gancho de izquierda, abierto",
+   "apunta_a": "costado de la cara",
+   "golpes": [
+    {
+     "con": "puño izquierdo",
+     "hueso": "LeftHand",
+     "contacto_cuadro": 14,
+     "contacto_s": 0.2312,
+     "ventana_s": [
+      0.1683,
+      0.2663
+     ],
+     "alcance_m": 0.47,
+     "altura_m": 1.52,
+     "velocidad_max_m_s": 8.3
+    }
+   ],
+   "encadena_otro_desde_s": 0.5592,
+   "vuelve_el_control_s": 0.6391,
+   "pausa_al_impacto_s": 0.073,
+   "cara": "Face_Effort"
+  },
+  "Punch_Uppercut": {
+   "cuadros_60": 53,
+   "duracion_s": 0.8833,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto",
+   "que_es": "de abajo hacia arriba, con la derecha",
+   "apunta_a": "mentón",
+   "golpes": [
+    {
+     "con": "puño derecho",
+     "hueso": "RightHand",
+     "contacto_cuadro": 20,
+     "contacto_s": 0.3265,
+     "ventana_s": [
+      0.3,
+      0.3445
+     ],
+     "alcance_m": 0.75,
+     "altura_m": 1.29,
+     "velocidad_max_m_s": 12.0
+    }
+   ],
+   "encadena_otro_desde_s": 0.654,
+   "vuelve_el_control_s": 0.724,
+   "pausa_al_impacto_s": 0.081,
+   "cara": "Face_Effort"
+  },
+  "Punch_Combo": {
+   "cuadros_60": 60,
+   "duracion_s": 1.0,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto",
+   "que_es": "tres seguidos: derecha, izquierda, derecha",
+   "apunta_a": "cara",
+   "golpes": [
+    {
+     "con": "puño derecho",
+     "hueso": "RightHand",
+     "contacto_cuadro": 11,
+     "contacto_s": 0.1789,
+     "ventana_s": [
+      0.1693,
+      0.2764
+     ],
+     "alcance_m": 0.49,
+     "altura_m": 1.42,
+     "velocidad_max_m_s": 6.6
+    },
+    {
+     "con": "puño izquierdo",
+     "hueso": "LeftHand",
+     "contacto_cuadro": 22,
+     "contacto_s": 0.375,
+     "ventana_s": [
+      0.3482,
+      0.4639
+     ],
+     "alcance_m": 0.75,
+     "altura_m": 1.43,
+     "velocidad_max_m_s": 6.8
+    },
+    {
+     "con": "puño derecho",
+     "hueso": "RightHand",
+     "contacto_cuadro": 35,
+     "contacto_s": 0.5893,
+     "ventana_s": [
+      0.5711,
+      0.6782
+     ],
+     "alcance_m": 0.76,
+     "altura_m": 1.47,
+     "velocidad_max_m_s": 6.5
+    }
+   ],
+   "encadena_otro_desde_s": 0.7586,
+   "vuelve_el_control_s": 0.8754,
+   "pausa_al_impacto_s": 0.065,
+   "cara": "Face_Effort"
+  },
+  "Punch_Desperate": {
+   "cuadros_60": 66,
+   "duracion_s": 1.1,
+   "bucle": false,
+   "avance_m": 0.487,
+   "lado_izq_m": 0.021,
+   "giro": 0,
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "que_es": "se tira encima con la izquierda, sin guardia",
+   "apunta_a": "pecho o cuello",
+   "golpes": [
+    {
+     "con": "puño izquierdo",
+     "hueso": "LeftHand",
+     "contacto_cuadro": 18,
+     "contacto_s": 0.3013,
+     "ventana_s": [
+      0.2661,
+      0.4258
+     ],
+     "alcance_m": 0.68,
+     "altura_m": 1.26,
+     "velocidad_max_m_s": 4.7
+    }
+   ],
+   "encadena_otro_desde_s": 0.8431,
+   "vuelve_el_control_s": 0.9229,
+   "pausa_al_impacto_s": 0.077,
+   "cara": "Face_Fear y Face_Effort al contacto"
+  },
+  "Kick_Front": {
+   "cuadros_60": 62,
+   "duracion_s": 1.0333,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto",
+   "que_es": "patada de frente",
+   "apunta_a": "panza",
+   "golpes": [
+    {
+     "con": "pie derecho",
+     "hueso": "RightFoot",
+     "contacto_cuadro": 24,
+     "contacto_s": 0.3923,
+     "ventana_s": [
+      0.3292,
+      0.5163
+     ],
+     "alcance_m": 0.84,
+     "altura_m": 0.95,
+     "velocidad_max_m_s": 7.8
+    }
+   ],
+   "encadena_otro_desde_s": 0.8284,
+   "vuelve_el_control_s": 0.9086,
+   "pausa_al_impacto_s": 0.081,
+   "cara": "Face_Effort"
+  },
+  "Kick_Round": {
+   "cuadros_60": 67,
+   "duracion_s": 1.1167,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto",
+   "que_es": "patada de costado",
+   "apunta_a": "costillas",
+   "golpes": [
+    {
+     "con": "pie derecho",
+     "hueso": "RightFoot",
+     "contacto_cuadro": 24,
+     "contacto_s": 0.4073,
+     "ventana_s": [
+      0.3637,
+      0.5317
+     ],
+     "alcance_m": 0.96,
+     "altura_m": 0.98,
+     "velocidad_max_m_s": 6.4
+    }
+   ],
+   "encadena_otro_desde_s": 0.9486,
+   "vuelve_el_control_s": 1.0018,
+   "pausa_al_impacto_s": 0.085,
+   "cara": "Face_Effort"
+  },
+  "Kick_Low": {
+   "cuadros_60": 55,
+   "duracion_s": 0.9167,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto",
+   "que_es": "patada baja",
+   "apunta_a": "muslo o rodilla",
+   "golpes": [
+    {
+     "con": "pie derecho",
+     "hueso": "RightFoot",
+     "contacto_cuadro": 20,
+     "contacto_s": 0.3353,
+     "ventana_s": [
+      0.2464,
+      0.3882
+     ],
+     "alcance_m": 1.02,
+     "altura_m": 0.51,
+     "velocidad_max_m_s": 10.1
+    }
+   ],
+   "encadena_otro_desde_s": 0.696,
+   "vuelve_el_control_s": 0.7753,
+   "pausa_al_impacto_s": 0.069,
+   "cara": "Face_Effort al 60 por ciento"
+  },
+  "Kick_Shove": {
+   "cuadros_60": 68,
+   "duracion_s": 1.1333,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "que_es": "patada para sacárselo de encima, sin guardia",
+   "apunta_a": "panza",
+   "golpes": [
+    {
+     "con": "pie izquierdo",
+     "hueso": "LeftFoot",
+     "contacto_cuadro": 21,
+     "contacto_s": 0.3538,
+     "ventana_s": [
+      0.2922,
+      0.4069
+     ],
+     "alcance_m": 0.92,
+     "altura_m": 0.95,
+     "velocidad_max_m_s": 7.1
+    }
+   ],
+   "encadena_otro_desde_s": 0.6906,
+   "vuelve_el_control_s": 0.9116,
+   "pausa_al_impacto_s": 0.085,
+   "cara": "Face_Fear y Face_Effort al contacto"
+  },
+  "Knee_Strike": {
+   "cuadros_60": 60,
+   "duracion_s": 1.0,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "giro": 0,
+   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
+   "sale": "Fight_Idle cuadro 0 exacto",
+   "que_es": "agarra, tira hacia abajo y da un rodillazo",
+   "apunta_a": "panza, con el rival agarrado",
+   "golpes": [
+    {
+     "con": "rodilla derecha",
+     "hueso": "RightLowerLeg",
+     "contacto_cuadro": 22,
+     "contacto_s": 0.375,
+     "ventana_s": [
+      0.2496,
+      0.5004
+     ],
+     "alcance_m": 0.29,
+     "altura_m": 0.92,
+     "velocidad_max_m_s": 3.0
+    }
+   ],
+   "encadena_otro_desde_s": 0.8218,
+   "vuelve_el_control_s": 0.8839,
+   "pausa_al_impacto_s": 0.077,
+   "cara": "Face_Effort"
+  }
+ }
+}

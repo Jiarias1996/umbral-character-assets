@@ -1,0 +1,57 @@
+{
+ "reglas": [
+  "una sola cara base por vez (Face_*), con fundido de 0,10 a 0,20 s entre ellas",
+  "los Face_* ya parpadean: no sumar Blink_Auto encima; Blink, Blink_Double y Blink_Auto son para cuando no hay Face_*",
+  "Face_Pain_Hit, Face_Startle y Face_Scream entran y vuelven solas"
+ ],
+ "pares": [
+  [
+   "Idle, Walk, Walk_Back, Strafe, Turn, arma baja",
+   "Face_Neutral"
+  ],
+  [
+   "Stealth, arma apuntando, Walk_Back con arma",
+   "Face_Alert"
+  ],
+  [
+   "Run y sus arranques",
+   "Face_Effort al 50 a 70 por ciento"
+  ],
+  [
+   "recargar, bombear, cargar",
+   "Face_Effort al 40 por ciento, mirada abajo con Eyes_Look_Down en Add"
+  ],
+  [
+   "disparar",
+   "Blink al 60 por ciento en el cuadro del disparo"
+  ],
+  [
+   "golpe recibido (tanda golpes)",
+   "Face_Pain_Hit en el cuadro del contacto; si queda herida, Face_Pain"
+  ],
+  [
+   "caida",
+   "Face_Startle al perder el pie, Face_Pain_Hit al tocar el piso"
+  ],
+  [
+   "levantarse",
+   "Face_Effort"
+  ],
+  [
+   "muerte",
+   "Face_Pain_In (o Face_Scream) y Face_Dead_In desde que la cabeza toca el piso; queda Face_Dead"
+  ],
+  [
+   "estado asustada, temblar, mirar atras, encogerse",
+   "Face_Fear_In, Face_Fear, Face_Fear_Out"
+  ],
+  [
+   "sobresalto",
+   "Face_Startle y despues Face_Fear o Face_Alert"
+  ],
+  [
+   "correr con panico",
+   "Face_Fear, con Face_Scream suelto"
+  ]
+ ]
+}
