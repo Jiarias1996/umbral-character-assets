@@ -1,0 +1,1782 @@
+{
+ "Knife_Combo": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   1.77,
+   0.34
+  ],
+  "s": 1.4,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   25
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "legL>legR": [
+    9,
+    57
+   ],
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   60
+  ],
+  "codo": [
+   17,
+   113
+  ],
+  "acel_g": {
+   "Hips": [
+    1.9,
+    92
+   ],
+   "Head": [
+    9.7,
+    92
+   ],
+   "LeftHand": [
+    14.9,
+    93
+   ],
+   "RightHand": [
+    20.3,
+    11
+   ],
+   "LeftFoot": [
+    0.2,
+    97
+   ],
+   "RightFoot": [
+    0.4,
+    40
+   ],
+   "UpperChest": [
+    7.0,
+    92
+   ],
+   "LeftLowerLeg": [
+    2.5,
+    83
+   ],
+   "RightLowerLeg": [
+    3.6,
+    89
+   ]
+  },
+  "tiron_giro_grados": [
+   2.4,
+   "RightHand",
+   35
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 65,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    42.8,
+    18
+   ],
+   "brazo izq": [
+    77.9,
+    96
+   ],
+   "antebrazo der": [
+    59.3,
+    120
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    -56,
+    75
+   ],
+   "flex": [
+    -21,
+    29
+   ],
+   "desv": [
+    -31,
+    5
+   ]
+  }
+ },
+ "Knife_Desperate": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   2.56,
+   0.25
+  ],
+  "s": 1.933,
+  "entra_piso_mm": -0.7,
+  "flota_mm": [
+   1.0,
+   7
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    8,
+    123
+   ]
+  },
+  "rodilla": [
+   18,
+   63
+  ],
+  "codo": [
+   44,
+   129
+  ],
+  "acel_g": {
+   "Hips": [
+    4.7,
+    4
+   ],
+   "Head": [
+    8.0,
+    14
+   ],
+   "LeftHand": [
+    21.0,
+    99
+   ],
+   "RightHand": [
+    16.2,
+    14
+   ],
+   "LeftFoot": [
+    0.1,
+    5
+   ],
+   "RightFoot": [
+    0.8,
+    53
+   ],
+   "UpperChest": [
+    6.0,
+    13
+   ],
+   "LeftLowerLeg": [
+    9.9,
+    11
+   ],
+   "RightLowerLeg": [
+    6.4,
+    12
+   ]
+  },
+  "tiron_giro_grados": [
+   3.2,
+   "LeftHand",
+   102
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 64,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    130.5,
+    114
+   ],
+   "brazo izq": [
+    113.1,
+    114
+   ],
+   "antebrazo der": [
+    57.0,
+    165
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    -82,
+    78
+   ],
+   "flex": [
+    -15,
+    34
+   ],
+   "desv": [
+    -31,
+    -4
+   ]
+  }
+ },
+ "Knife_Down_Stab": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   2.45,
+   0.03
+  ],
+  "s": 1.533,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   0
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   38,
+   105
+  ],
+  "codo": [
+   14,
+   125
+  ],
+  "acel_g": {
+   "Hips": [
+    1.2,
+    55
+   ],
+   "Head": [
+    3.4,
+    61
+   ],
+   "LeftHand": [
+    18.5,
+    35
+   ],
+   "RightHand": [
+    25.2,
+    64
+   ],
+   "LeftFoot": [
+    0.0,
+    121
+   ],
+   "RightFoot": [
+    1.0,
+    33
+   ],
+   "UpperChest": [
+    2.2,
+    18
+   ],
+   "LeftLowerLeg": [
+    1.2,
+    54
+   ],
+   "RightLowerLeg": [
+    2.0,
+    31
+   ]
+  },
+  "tiron_giro_grados": [
+   3.0,
+   "RightUpperArm",
+   65
+  ],
+  "peso_sobre_el_apoyo_cm": 23.3,
+  "cabeza_pecho_max": 42,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    5.4,
+    51
+   ],
+   "brazo izq": [
+    10.6,
+    108
+   ],
+   "antebrazo der": [
+    60.0,
+    81
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    -85,
+    35
+   ],
+   "flex": [
+    -13,
+    16
+   ],
+   "desv": [
+    -25,
+    8
+   ]
+  }
+ },
+ "Knife_Enter": {
+  "empieza": [
+   "Idle",
+   0.0154,
+   0.001
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   0.59,
+   0.07
+  ],
+  "s": 0.933,
+  "entra_piso_mm": 0.0,
+  "flota_mm": [
+   1.0,
+   63
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   14,
+   55
+  ],
+  "codo": [
+   13,
+   144
+  ],
+  "acel_g": {
+   "Hips": [
+    0.6,
+    26
+   ],
+   "Head": [
+    1.3,
+    11
+   ],
+   "LeftHand": [
+    5.1,
+    9
+   ],
+   "RightHand": [
+    19.0,
+    35
+   ],
+   "LeftFoot": [
+    5.6,
+    27
+   ],
+   "RightFoot": [
+    1.0,
+    6
+   ],
+   "UpperChest": [
+    1.0,
+    3
+   ],
+   "LeftLowerLeg": [
+    5.9,
+    27
+   ],
+   "RightLowerLeg": [
+    3.1,
+    2
+   ]
+  },
+  "tiron_giro_grados": [
+   2.3,
+   "RightUpperArm",
+   36
+  ],
+  "peso_sobre_el_apoyo_cm": 24.5,
+  "cabeza_pecho_max": 21,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    25.6,
+    54
+   ],
+   "brazo izq": [
+    130.3,
+    81
+   ],
+   "antebrazo der": [
+    70.2,
+    69
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    -14,
+    35
+   ],
+   "flex": [
+    -6,
+    15
+   ],
+   "desv": [
+    -10,
+    4
+   ]
+  }
+ },
+ "Knife_Exit": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Idle",
+   0.0154,
+   0.001
+  ],
+  "vel_punta_clip_m_s": [
+   0.26,
+   0.4
+  ],
+  "s": 1.1,
+  "entra_piso_mm": 0.0,
+  "flota_mm": [
+   1.0,
+   10
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   14,
+   64
+  ],
+  "codo": [
+   13,
+   130
+  ],
+  "acel_g": {
+   "Hips": [
+    0.5,
+    22
+   ],
+   "Head": [
+    1.7,
+    48
+   ],
+   "LeftHand": [
+    3.2,
+    6
+   ],
+   "RightHand": [
+    4.6,
+    22
+   ],
+   "LeftFoot": [
+    0.4,
+    121
+   ],
+   "RightFoot": [
+    19.9,
+    80
+   ],
+   "UpperChest": [
+    1.6,
+    48
+   ],
+   "LeftLowerLeg": [
+    1.3,
+    21
+   ],
+   "RightLowerLeg": [
+    15.0,
+    80
+   ]
+  },
+  "tiron_giro_grados": [
+   1.6,
+   "RightUpperLeg",
+   80
+  ],
+  "peso_sobre_el_apoyo_cm": 19.4,
+  "cabeza_pecho_max": 22,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    14.0,
+    75
+   ],
+   "brazo izq": [
+    123.1,
+    15
+   ],
+   "antebrazo der": [
+    71.3,
+    0
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    -14,
+    35
+   ],
+   "flex": [
+    -6,
+    16
+   ],
+   "desv": [
+    -9,
+    2
+   ]
+  }
+ },
+ "Knife_Idle": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   0.26,
+   0.26
+  ],
+  "s": 5.2,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   623
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   38,
+   55
+  ],
+  "codo": [
+   56,
+   105
+  ],
+  "acel_g": {
+   "Hips": [
+    0.1,
+    180
+   ],
+   "Head": [
+    0.3,
+    197
+   ],
+   "LeftHand": [
+    0.4,
+    186
+   ],
+   "RightHand": [
+    0.5,
+    197
+   ],
+   "LeftFoot": [
+    0.0,
+    197
+   ],
+   "RightFoot": [
+    0.0,
+    181
+   ],
+   "UpperChest": [
+    0.2,
+    184
+   ],
+   "LeftLowerLeg": [
+    0.3,
+    197
+   ],
+   "RightLowerLeg": [
+    0.2,
+    166
+   ]
+  },
+  "tiron_giro_grados": [
+   0.6,
+   "Head",
+   197
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 32,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    194.8,
+    42
+   ],
+   "brazo izq": [
+    143.5,
+    51
+   ],
+   "antebrazo der": [
+    70.8,
+    324
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    27,
+    38
+   ],
+   "flex": [
+    2,
+    10
+   ],
+   "desv": [
+    -10,
+    -4
+   ]
+  }
+ },
+ "Knife_Lunge": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   0.77,
+   0.2
+  ],
+  "s": 1.217,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   52
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    5,
+    54
+   ]
+  },
+  "rodilla": [
+   13,
+   115
+  ],
+  "codo": [
+   14,
+   107
+  ],
+  "acel_g": {
+   "Hips": [
+    3.6,
+    14
+   ],
+   "Head": [
+    3.9,
+    15
+   ],
+   "LeftHand": [
+    8.2,
+    57
+   ],
+   "RightHand": [
+    19.4,
+    5
+   ],
+   "LeftFoot": [
+    22.1,
+    106
+   ],
+   "RightFoot": [
+    25.1,
+    53
+   ],
+   "UpperChest": [
+    3.5,
+    14
+   ],
+   "LeftLowerLeg": [
+    13.5,
+    106
+   ],
+   "RightLowerLeg": [
+    13.6,
+    33
+   ]
+  },
+  "tiron_giro_grados": [
+   2.6,
+   "RightToes",
+   22
+  ],
+  "peso_sobre_el_apoyo_cm": 41.7,
+  "cabeza_pecho_max": 35,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    52.0,
+    18
+   ],
+   "brazo izq": [
+    60.6,
+    48
+   ],
+   "antebrazo der": [
+    56.4,
+    63
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    22,
+    80
+   ],
+   "flex": [
+    -8,
+    32
+   ],
+   "desv": [
+    -32,
+    -9
+   ]
+  }
+ },
+ "Knife_Overhead": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   2.9,
+   1.3
+  ],
+  "s": 0.833,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   5
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "legL>legR": [
+    8,
+    69
+   ],
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   59
+  ],
+  "codo": [
+   49,
+   102
+  ],
+  "acel_g": {
+   "Hips": [
+    1.9,
+    5
+   ],
+   "Head": [
+    3.0,
+    17
+   ],
+   "LeftHand": [
+    5.9,
+    46
+   ],
+   "RightHand": [
+    17.1,
+    52
+   ],
+   "LeftFoot": [
+    0.6,
+    44
+   ],
+   "RightFoot": [
+    0.8,
+    19
+   ],
+   "UpperChest": [
+    2.7,
+    46
+   ],
+   "LeftLowerLeg": [
+    4.4,
+    18
+   ],
+   "RightLowerLeg": [
+    3.4,
+    15
+   ]
+  },
+  "tiron_giro_grados": [
+   2.4,
+   "RightHand",
+   45
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 55,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    3.7,
+    33
+   ],
+   "brazo izq": [
+    184.0,
+    6
+   ],
+   "antebrazo der": [
+    60.6,
+    66
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    6,
+    35
+   ],
+   "flex": [
+    -8,
+    18
+   ],
+   "desv": [
+    -30,
+    10
+   ]
+  }
+ },
+ "Knife_Slash": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   1.77,
+   1.77
+  ],
+  "s": 0.733,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   25
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "legL>legR": [
+    7,
+    54
+   ],
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   60
+  ],
+  "codo": [
+   35,
+   113
+  ],
+  "acel_g": {
+   "Hips": [
+    1.7,
+    14
+   ],
+   "Head": [
+    4.3,
+    42
+   ],
+   "LeftHand": [
+    7.8,
+    10
+   ],
+   "RightHand": [
+    20.3,
+    11
+   ],
+   "LeftFoot": [
+    0.0,
+    65
+   ],
+   "RightFoot": [
+    0.4,
+    40
+   ],
+   "UpperChest": [
+    3.0,
+    41
+   ],
+   "LeftLowerLeg": [
+    2.0,
+    59
+   ],
+   "RightLowerLeg": [
+    2.0,
+    40
+   ]
+  },
+  "tiron_giro_grados": [
+   2.4,
+   "RightHand",
+   36
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 64,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    42.8,
+    18
+   ],
+   "brazo izq": [
+    160.9,
+    78
+   ],
+   "antebrazo der": [
+    59.5,
+    51
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    15,
+    75
+   ],
+   "flex": [
+    -26,
+    29
+   ],
+   "desv": [
+    -25,
+    5
+   ]
+  }
+ },
+ "Knife_Slash_Back": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   1.0,
+   0.74
+  ],
+  "s": 0.783,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   5
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "legL>legR": [
+    6,
+    21
+   ],
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   55
+  ],
+  "codo": [
+   21,
+   111
+  ],
+  "acel_g": {
+   "Hips": [
+    1.1,
+    18
+   ],
+   "Head": [
+    4.1,
+    17
+   ],
+   "LeftHand": [
+    12.0,
+    18
+   ],
+   "RightHand": [
+    15.8,
+    67
+   ],
+   "LeftFoot": [
+    0.1,
+    14
+   ],
+   "RightFoot": [
+    0.2,
+    23
+   ],
+   "UpperChest": [
+    3.0,
+    18
+   ],
+   "LeftLowerLeg": [
+    3.1,
+    19
+   ],
+   "RightLowerLeg": [
+    1.7,
+    20
+   ]
+  },
+  "tiron_giro_grados": [
+   2.5,
+   "RightHand",
+   93
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 65,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    207.3,
+    21
+   ],
+   "brazo izq": [
+    157.0,
+    6
+   ],
+   "antebrazo der": [
+    62.2,
+    42
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    -60,
+    35
+   ],
+   "flex": [
+    -19,
+    26
+   ],
+   "desv": [
+    -25,
+    4
+   ]
+  }
+ },
+ "Knife_Stab": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   1.14,
+   0.29
+  ],
+  "s": 0.733,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   35
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    5,
+    12
+   ]
+  },
+  "rodilla": [
+   18,
+   57
+  ],
+  "codo": [
+   22,
+   138
+  ],
+  "acel_g": {
+   "Hips": [
+    2.9,
+    12
+   ],
+   "Head": [
+    6.0,
+    12
+   ],
+   "LeftHand": [
+    11.6,
+    11
+   ],
+   "RightHand": [
+    25.6,
+    5
+   ],
+   "LeftFoot": [
+    1.2,
+    22
+   ],
+   "RightFoot": [
+    0.3,
+    25
+   ],
+   "UpperChest": [
+    3.6,
+    12
+   ],
+   "LeftLowerLeg": [
+    3.2,
+    13
+   ],
+   "RightLowerLeg": [
+    1.9,
+    26
+   ]
+  },
+  "tiron_giro_grados": [
+   3.7,
+   "RightHand",
+   33
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 47,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    41.0,
+    15
+   ],
+   "brazo izq": [
+    223.2,
+    72
+   ],
+   "antebrazo der": [
+    59.5,
+    33
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    24,
+    73
+   ],
+   "flex": [
+    -6,
+    16
+   ],
+   "desv": [
+    -31,
+    -9
+   ]
+  }
+ },
+ "Knife_Stab_Grab": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   1.25,
+   0.3
+  ],
+  "s": 1.267,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   96
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    5,
+    15
+   ]
+  },
+  "rodilla": [
+   18,
+   59
+  ],
+  "codo": [
+   14,
+   108
+  ],
+  "acel_g": {
+   "Hips": [
+    3.0,
+    13
+   ],
+   "Head": [
+    6.3,
+    13
+   ],
+   "LeftHand": [
+    11.8,
+    9
+   ],
+   "RightHand": [
+    15.1,
+    79
+   ],
+   "LeftFoot": [
+    2.0,
+    44
+   ],
+   "RightFoot": [
+    0.6,
+    12
+   ],
+   "UpperChest": [
+    3.9,
+    13
+   ],
+   "LeftLowerLeg": [
+    4.9,
+    13
+   ],
+   "RightLowerLeg": [
+    2.7,
+    52
+   ]
+  },
+  "tiron_giro_grados": [
+   3.3,
+   "RightLowerArmTwist",
+   46
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 63,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    102.8,
+    39
+   ],
+   "brazo izq": [
+    198.4,
+    108
+   ],
+   "antebrazo der": [
+    60.8,
+    90
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    24,
+    36
+   ],
+   "flex": [
+    -16,
+    10
+   ],
+   "desv": [
+    -31,
+    -4
+   ]
+  }
+ },
+ "Knife_Stab_Up": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   0.9,
+   0.12
+  ],
+  "s": 0.817,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   37
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "legL>legR": [
+    9,
+    39
+   ],
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   81
+  ],
+  "codo": [
+   56,
+   108
+  ],
+  "acel_g": {
+   "Hips": [
+    2.2,
+    27
+   ],
+   "Head": [
+    3.7,
+    14
+   ],
+   "LeftHand": [
+    5.9,
+    59
+   ],
+   "RightHand": [
+    18.2,
+    16
+   ],
+   "LeftFoot": [
+    14.3,
+    37
+   ],
+   "RightFoot": [
+    0.5,
+    54
+   ],
+   "UpperChest": [
+    2.8,
+    13
+   ],
+   "LeftLowerLeg": [
+    14.6,
+    37
+   ],
+   "RightLowerLeg": [
+    4.2,
+    27
+   ]
+  },
+  "tiron_giro_grados": [
+   4.4,
+   "LeftFoot",
+   37
+  ],
+  "peso_sobre_el_apoyo_cm": 29.3,
+  "cabeza_pecho_max": 60,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    65.5,
+    24
+   ],
+   "brazo izq": [
+    221.9,
+    3
+   ],
+   "antebrazo der": [
+    68.3,
+    21
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    20,
+    35
+   ],
+   "flex": [
+    -16,
+    10
+   ],
+   "desv": [
+    -9,
+    6
+   ]
+  }
+ },
+ "Knife_Step_Back": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   0.26,
+   0.16
+  ],
+  "s": 0.8,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   50
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   70
+  ],
+  "codo": [
+   61,
+   108
+  ],
+  "acel_g": {
+   "Hips": [
+    1.6,
+    7
+   ],
+   "Head": [
+    1.8,
+    7
+   ],
+   "LeftHand": [
+    5.3,
+    3
+   ],
+   "RightHand": [
+    4.5,
+    3
+   ],
+   "LeftFoot": [
+    11.8,
+    70
+   ],
+   "RightFoot": [
+    18.4,
+    7
+   ],
+   "UpperChest": [
+    1.8,
+    6
+   ],
+   "LeftLowerLeg": [
+    5.1,
+    70
+   ],
+   "RightLowerLeg": [
+    12.1,
+    7
+   ]
+  },
+  "tiron_giro_grados": [
+   1.3,
+   "RightUpperLeg",
+   7
+  ],
+  "peso_sobre_el_apoyo_cm": 41.9,
+  "cabeza_pecho_max": 21,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    194.0,
+    42
+   ],
+   "brazo izq": [
+    164.5,
+    54
+   ],
+   "antebrazo der": [
+    71.3,
+    96
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    28,
+    35
+   ],
+   "flex": [
+    4,
+    10
+   ],
+   "desv": [
+    -9,
+    -1
+   ]
+  }
+ },
+ "Knife_Step_Fwd": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   0.38,
+   0.21
+  ],
+  "s": 0.767,
+  "entra_piso_mm": -0.6,
+  "flota_mm": [
+   1.0,
+   25
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   71
+  ],
+  "codo": [
+   61,
+   110
+  ],
+  "acel_g": {
+   "Hips": [
+    2.8,
+    3
+   ],
+   "Head": [
+    3.4,
+    3
+   ],
+   "LeftHand": [
+    7.3,
+    3
+   ],
+   "RightHand": [
+    8.6,
+    13
+   ],
+   "LeftFoot": [
+    23.8,
+    8
+   ],
+   "RightFoot": [
+    14.7,
+    34
+   ],
+   "UpperChest": [
+    2.8,
+    3
+   ],
+   "LeftLowerLeg": [
+    12.5,
+    8
+   ],
+   "RightLowerLeg": [
+    23.5,
+    34
+   ]
+  },
+  "tiron_giro_grados": [
+   3.4,
+   "RightFoot",
+   8
+  ],
+  "peso_sobre_el_apoyo_cm": 39.8,
+  "cabeza_pecho_max": 21,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    190.4,
+    39
+   ],
+   "brazo izq": [
+    198.7,
+    45
+   ],
+   "antebrazo der": [
+    69.7,
+    42
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    35,
+    36
+   ],
+   "flex": [
+    -3,
+    10
+   ],
+   "desv": [
+    -9,
+    -5
+   ]
+  }
+ },
+ "Knife_Threat": {
+  "empieza": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Knife_Idle",
+   0.0,
+   0.0
+  ],
+  "vel_punta_clip_m_s": [
+   0.51,
+   0.2
+  ],
+  "s": 1.633,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   143
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   56
+  ],
+  "codo": [
+   16,
+   102
+  ],
+  "acel_g": {
+   "Hips": [
+    1.5,
+    112
+   ],
+   "Head": [
+    5.4,
+    125
+   ],
+   "LeftHand": [
+    17.7,
+    36
+   ],
+   "RightHand": [
+    21.2,
+    36
+   ],
+   "LeftFoot": [
+    0.2,
+    106
+   ],
+   "RightFoot": [
+    0.3,
+    129
+   ],
+   "UpperChest": [
+    2.9,
+    115
+   ],
+   "LeftLowerLeg": [
+    3.0,
+    17
+   ],
+   "RightLowerLeg": [
+    2.5,
+    116
+   ]
+  },
+  "tiron_giro_grados": [
+   3.1,
+   "RightHand",
+   48
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 64,
+  "hoja_distancia_min_mm": {
+   "cuerpo": [
+    202.1,
+    99
+   ],
+   "brazo izq": [
+    132.1,
+    99
+   ],
+   "antebrazo der": [
+    61.1,
+    123
+   ]
+  },
+  "muneca_der": {
+   "giro": [
+    -34,
+    58
+   ],
+   "flex": [
+    -15,
+    17
+   ],
+   "desv": [
+    -29,
+    -9
+   ]
+  }
+ }
+}

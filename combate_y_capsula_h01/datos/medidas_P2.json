@@ -1,0 +1,2436 @@
+{
+ "Fight_Block": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.767,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   14
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    5,
+    30
+   ]
+  },
+  "rodilla": [
+   30,
+   90
+  ],
+  "codo": [
+   87,
+   111
+  ],
+  "acel_g": {
+   "Hips": [
+    9.6,
+    31
+   ],
+   "Head": [
+    15.7,
+    29
+   ],
+   "LeftHand": [
+    18.0,
+    28
+   ],
+   "RightHand": [
+    13.7,
+    8
+   ],
+   "LeftFoot": [
+    0.7,
+    11
+   ],
+   "RightFoot": [
+    14.8,
+    11
+   ],
+   "UpperChest": [
+    6.8,
+    31
+   ],
+   "LeftLowerLeg": [
+    6.0,
+    27
+   ],
+   "RightLowerLeg": [
+    23.5,
+    11
+   ]
+  },
+  "tiron_giro_grados": [
+   4.5,
+   "RightFoot",
+   11
+  ],
+  "peso_sobre_el_apoyo_cm": 21.1,
+  "cabeza_pecho_max": 22
+ },
+ "Fight_Dodge_Back": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.8,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   7
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    6,
+    12
+   ]
+  },
+  "rodilla": [
+   35,
+   93
+  ],
+  "codo": [
+   96,
+   112
+  ],
+  "acel_g": {
+   "Hips": [
+    4.3,
+    10
+   ],
+   "Head": [
+    4.7,
+    10
+   ],
+   "LeftHand": [
+    32.4,
+    9
+   ],
+   "RightHand": [
+    20.7,
+    9
+   ],
+   "LeftFoot": [
+    13.0,
+    53
+   ],
+   "RightFoot": [
+    7.8,
+    19
+   ],
+   "UpperChest": [
+    3.8,
+    10
+   ],
+   "LeftLowerLeg": [
+    12.9,
+    53
+   ],
+   "RightLowerLeg": [
+    9.5,
+    19
+   ]
+  },
+  "tiron_giro_grados": [
+   3.9,
+   "LeftFoot",
+   53
+  ],
+  "peso_sobre_el_apoyo_cm": 26.4,
+  "cabeza_pecho_max": 36
+ },
+ "Fight_Enter": {
+  "empieza": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.7,
+  "entra_piso_mm": 0.1,
+  "flota_mm": [
+   1.0,
+   33
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   14,
+   54
+  ],
+  "codo": [
+   13,
+   145
+  ],
+  "acel_g": {
+   "Hips": [
+    0.8,
+    35
+   ],
+   "Head": [
+    2.3,
+    2
+   ],
+   "LeftHand": [
+    7.6,
+    7
+   ],
+   "RightHand": [
+    12.8,
+    5
+   ],
+   "LeftFoot": [
+    6.6,
+    30
+   ],
+   "RightFoot": [
+    1.0,
+    6
+   ],
+   "UpperChest": [
+    1.7,
+    3
+   ],
+   "LeftLowerLeg": [
+    6.7,
+    15
+   ],
+   "RightLowerLeg": [
+    3.7,
+    2
+   ]
+  },
+  "tiron_giro_grados": [
+   2.4,
+   "WeaponSocket_R",
+   3
+  ],
+  "peso_sobre_el_apoyo_cm": 24.5,
+  "cabeza_pecho_max": 22
+ },
+ "Fight_Exit": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "s": 0.867,
+  "entra_piso_mm": 0.0,
+  "flota_mm": [
+   1.0,
+   8
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   14,
+   79
+  ],
+  "codo": [
+   13,
+   132
+  ],
+  "acel_g": {
+   "Hips": [
+    0.7,
+    18
+   ],
+   "Head": [
+    2.7,
+    40
+   ],
+   "LeftHand": [
+    6.8,
+    4
+   ],
+   "RightHand": [
+    3.2,
+    39
+   ],
+   "LeftFoot": [
+    0.5,
+    94
+   ],
+   "RightFoot": [
+    4.5,
+    63
+   ],
+   "UpperChest": [
+    2.5,
+    39
+   ],
+   "LeftLowerLeg": [
+    1.9,
+    17
+   ],
+   "RightLowerLeg": [
+    6.0,
+    23
+   ]
+  },
+  "tiron_giro_grados": [
+   1.5,
+   "RightFoot",
+   23
+  ],
+  "peso_sobre_el_apoyo_cm": 18.8,
+  "cabeza_pecho_max": 22
+ },
+ "Fight_Idle": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 2.767,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   331
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   35,
+   53
+  ],
+  "codo": [
+   93,
+   116
+  ],
+  "acel_g": {
+   "Hips": [
+    0.2,
+    318
+   ],
+   "Head": [
+    0.4,
+    324
+   ],
+   "LeftHand": [
+    0.9,
+    150
+   ],
+   "RightHand": [
+    1.2,
+    323
+   ],
+   "LeftFoot": [
+    0.0,
+    15
+   ],
+   "RightFoot": [
+    0.0,
+    152
+   ],
+   "UpperChest": [
+    0.3,
+    323
+   ],
+   "LeftLowerLeg": [
+    0.2,
+    11
+   ],
+   "RightLowerLeg": [
+    0.4,
+    325
+   ]
+  },
+  "tiron_giro_grados": [
+   0.2,
+   "RightHand",
+   323
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 24
+ },
+ "Fight_Step_Back": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.467,
+  "entra_piso_mm": -0.7,
+  "flota_mm": [
+   1.1,
+   19
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   14,
+   90
+  ],
+  "codo": [
+   96,
+   114
+  ],
+  "acel_g": {
+   "Hips": [
+    3.8,
+    7
+   ],
+   "Head": [
+    7.4,
+    9
+   ],
+   "LeftHand": [
+    19.4,
+    9
+   ],
+   "RightHand": [
+    17.9,
+    9
+   ],
+   "LeftFoot": [
+    13.1,
+    34
+   ],
+   "RightFoot": [
+    14.9,
+    14
+   ],
+   "UpperChest": [
+    4.9,
+    8
+   ],
+   "LeftLowerLeg": [
+    12.6,
+    34
+   ],
+   "RightLowerLeg": [
+    19.4,
+    15
+   ]
+  },
+  "tiron_giro_grados": [
+   2.6,
+   "LeftHand",
+   9
+  ],
+  "peso_sobre_el_apoyo_cm": 50.4,
+  "cabeza_pecho_max": 22
+ },
+ "Fight_Step_Fwd": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.45,
+  "entra_piso_mm": -0.5,
+  "flota_mm": [
+   1.0,
+   21
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   16,
+   70
+  ],
+  "codo": [
+   96,
+   114
+  ],
+  "acel_g": {
+   "Hips": [
+    3.2,
+    43
+   ],
+   "Head": [
+    6.8,
+    10
+   ],
+   "LeftHand": [
+    20.2,
+    9
+   ],
+   "RightHand": [
+    15.1,
+    2
+   ],
+   "LeftFoot": [
+    14.9,
+    7
+   ],
+   "RightFoot": [
+    12.5,
+    24
+   ],
+   "UpperChest": [
+    4.9,
+    9
+   ],
+   "LeftLowerLeg": [
+    10.6,
+    6
+   ],
+   "RightLowerLeg": [
+    14.8,
+    23
+   ]
+  },
+  "tiron_giro_grados": [
+   2.3,
+   "RightFoot",
+   13
+  ],
+  "peso_sobre_el_apoyo_cm": 37.8,
+  "cabeza_pecho_max": 22
+ },
+ "Fight_Step_Left": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.467,
+  "entra_piso_mm": -0.4,
+  "flota_mm": [
+   1.0,
+   21
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   17,
+   68
+  ],
+  "codo": [
+   96,
+   114
+  ],
+  "acel_g": {
+   "Hips": [
+    5.5,
+    5
+   ],
+   "Head": [
+    9.1,
+    10
+   ],
+   "LeftHand": [
+    20.4,
+    9
+   ],
+   "RightHand": [
+    18.3,
+    2
+   ],
+   "LeftFoot": [
+    12.7,
+    7
+   ],
+   "RightFoot": [
+    11.9,
+    25
+   ],
+   "UpperChest": [
+    6.4,
+    4
+   ],
+   "LeftLowerLeg": [
+    9.2,
+    5
+   ],
+   "RightLowerLeg": [
+    9.2,
+    5
+   ]
+  },
+  "tiron_giro_grados": [
+   2.2,
+   "LeftHand",
+   9
+  ],
+  "peso_sobre_el_apoyo_cm": 39.7,
+  "cabeza_pecho_max": 22
+ },
+ "Fight_Step_Right": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.467,
+  "entra_piso_mm": -0.8,
+  "flota_mm": [
+   1.0,
+   19
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   17,
+   67
+  ],
+  "codo": [
+   96,
+   114
+  ],
+  "acel_g": {
+   "Hips": [
+    3.3,
+    6
+   ],
+   "Head": [
+    8.0,
+    10
+   ],
+   "LeftHand": [
+    16.3,
+    9
+   ],
+   "RightHand": [
+    12.1,
+    9
+   ],
+   "LeftFoot": [
+    11.3,
+    25
+   ],
+   "RightFoot": [
+    13.4,
+    15
+   ],
+   "UpperChest": [
+    3.6,
+    9
+   ],
+   "LeftLowerLeg": [
+    6.1,
+    25
+   ],
+   "RightLowerLeg": [
+    10.0,
+    16
+   ]
+  },
+  "tiron_giro_grados": [
+   2.2,
+   "LeftHand",
+   9
+  ],
+  "peso_sobre_el_apoyo_cm": 42.0,
+  "cabeza_pecho_max": 22
+ },
+ "Kick_Front": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.95,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   5
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   16,
+   114
+  ],
+  "codo": [
+   68,
+   115
+  ],
+  "acel_g": {
+   "Hips": [
+    7.6,
+    3
+   ],
+   "Head": [
+    12.1,
+    11
+   ],
+   "LeftHand": [
+    20.5,
+    3
+   ],
+   "RightHand": [
+    14.0,
+    3
+   ],
+   "LeftFoot": [
+    0.8,
+    37
+   ],
+   "RightFoot": [
+    35.6,
+    10
+   ],
+   "UpperChest": [
+    10.5,
+    11
+   ],
+   "LeftLowerLeg": [
+    6.1,
+    3
+   ],
+   "RightLowerLeg": [
+    37.2,
+    10
+   ]
+  },
+  "tiron_giro_grados": [
+   6.4,
+   "RightFoot",
+   42
+  ],
+  "peso_sobre_el_apoyo_cm": 13.9,
+  "cabeza_pecho_max": 22
+ },
+ "Kick_Front_Impact": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.95,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   5
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   19,
+   114
+  ],
+  "codo": [
+   68,
+   115
+  ],
+  "acel_g": {
+   "Hips": [
+    7.6,
+    3
+   ],
+   "Head": [
+    12.1,
+    11
+   ],
+   "LeftHand": [
+    20.5,
+    3
+   ],
+   "RightHand": [
+    14.0,
+    3
+   ],
+   "LeftFoot": [
+    0.9,
+    55
+   ],
+   "RightFoot": [
+    37.7,
+    41
+   ],
+   "UpperChest": [
+    10.5,
+    11
+   ],
+   "LeftLowerLeg": [
+    6.1,
+    3
+   ],
+   "RightLowerLeg": [
+    37.2,
+    10
+   ]
+  },
+  "tiron_giro_grados": [
+   12.1,
+   "RightToes",
+   40
+  ],
+  "peso_sobre_el_apoyo_cm": 13.9,
+  "cabeza_pecho_max": 22
+ },
+ "Kick_Low": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.867,
+  "entra_piso_mm": -0.5,
+  "flota_mm": [
+   1.0,
+   28
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   11,
+   78
+  ],
+  "codo": [
+   64,
+   109
+  ],
+  "acel_g": {
+   "Hips": [
+    10.7,
+    10
+   ],
+   "Head": [
+    12.0,
+    11
+   ],
+   "LeftHand": [
+    19.9,
+    3
+   ],
+   "RightHand": [
+    16.2,
+    10
+   ],
+   "LeftFoot": [
+    1.2,
+    51
+   ],
+   "RightFoot": [
+    29.9,
+    9
+   ],
+   "UpperChest": [
+    12.1,
+    11
+   ],
+   "LeftLowerLeg": [
+    8.9,
+    12
+   ],
+   "RightLowerLeg": [
+    32.0,
+    7
+   ]
+  },
+  "tiron_giro_grados": [
+   8.1,
+   "RightFoot",
+   26
+  ],
+  "peso_sobre_el_apoyo_cm": 22.8,
+  "cabeza_pecho_max": 22
+ },
+ "Kick_Low_Impact": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.867,
+  "entra_piso_mm": -0.5,
+  "flota_mm": [
+   1.0,
+   28
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   11,
+   82
+  ],
+  "codo": [
+   64,
+   109
+  ],
+  "acel_g": {
+   "Hips": [
+    10.7,
+    10
+   ],
+   "Head": [
+    12.0,
+    11
+   ],
+   "LeftHand": [
+    19.9,
+    3
+   ],
+   "RightHand": [
+    16.2,
+    10
+   ],
+   "LeftFoot": [
+    2.5,
+    46
+   ],
+   "RightFoot": [
+    41.2,
+    27
+   ],
+   "UpperChest": [
+    12.1,
+    11
+   ],
+   "LeftLowerLeg": [
+    8.9,
+    12
+   ],
+   "RightLowerLeg": [
+    46.2,
+    27
+   ]
+  },
+  "tiron_giro_grados": [
+   10.9,
+   "RightFoot",
+   26
+  ],
+  "peso_sobre_el_apoyo_cm": 22.8,
+  "cabeza_pecho_max": 22
+ },
+ "Kick_Round": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 1.033,
+  "entra_piso_mm": -0.8,
+  "flota_mm": [
+   1.0,
+   4
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   124
+  ],
+  "codo": [
+   31,
+   110
+  ],
+  "acel_g": {
+   "Hips": [
+    2.0,
+    11
+   ],
+   "Head": [
+    7.5,
+    15
+   ],
+   "LeftHand": [
+    21.0,
+    13
+   ],
+   "RightHand": [
+    25.4,
+    11
+   ],
+   "LeftFoot": [
+    1.5,
+    10
+   ],
+   "RightFoot": [
+    24.6,
+    6
+   ],
+   "UpperChest": [
+    5.5,
+    14
+   ],
+   "LeftLowerLeg": [
+    8.5,
+    14
+   ],
+   "RightLowerLeg": [
+    37.6,
+    100
+   ]
+  },
+  "tiron_giro_grados": [
+   4.1,
+   "RightUpperLeg",
+   100
+  ],
+  "peso_sobre_el_apoyo_cm": 17.9,
+  "cabeza_pecho_max": 66
+ },
+ "Kick_Round_Impact": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 1.033,
+  "entra_piso_mm": -0.8,
+  "flota_mm": [
+   1.3,
+   47
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   124
+  ],
+  "codo": [
+   31,
+   110
+  ],
+  "acel_g": {
+   "Hips": [
+    6.7,
+    45
+   ],
+   "Head": [
+    9.2,
+    41
+   ],
+   "LeftHand": [
+    21.0,
+    13
+   ],
+   "RightHand": [
+    25.4,
+    11
+   ],
+   "LeftFoot": [
+    1.5,
+    10
+   ],
+   "RightFoot": [
+    36.3,
+    41
+   ],
+   "UpperChest": [
+    6.9,
+    41
+   ],
+   "LeftLowerLeg": [
+    8.5,
+    14
+   ],
+   "RightLowerLeg": [
+    43.2,
+    44
+   ]
+  },
+  "tiron_giro_grados": [
+   9.4,
+   "RightLowerLeg",
+   41
+  ],
+  "peso_sobre_el_apoyo_cm": 17.9,
+  "cabeza_pecho_max": 67
+ },
+ "Kick_Shove": {
+  "empieza": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "termina": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "s": 1.067,
+  "entra_piso_mm": 2.3,
+  "flota_mm": [
+   1.0,
+   22
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    6,
+    12
+   ]
+  },
+  "rodilla": [
+   12,
+   84
+  ],
+  "codo": [
+   13,
+   135
+  ],
+  "acel_g": {
+   "Hips": [
+    18.2,
+    11
+   ],
+   "Head": [
+    17.0,
+    11
+   ],
+   "LeftHand": [
+    25.8,
+    3
+   ],
+   "RightHand": [
+    22.6,
+    12
+   ],
+   "LeftFoot": [
+    24.9,
+    13
+   ],
+   "RightFoot": [
+    1.9,
+    31
+   ],
+   "UpperChest": [
+    18.0,
+    11
+   ],
+   "LeftLowerLeg": [
+    34.7,
+    10
+   ],
+   "RightLowerLeg": [
+    14.7,
+    5
+   ]
+  },
+  "tiron_giro_grados": [
+   6.6,
+   "LeftFoot",
+   10
+  ],
+  "peso_sobre_el_apoyo_cm": 25.4,
+  "cabeza_pecho_max": 65
+ },
+ "Kick_Shove_Impact": {
+  "empieza": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "termina": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "s": 1.067,
+  "entra_piso_mm": 2.3,
+  "flota_mm": [
+   1.0,
+   22
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    6,
+    12
+   ]
+  },
+  "rodilla": [
+   14,
+   85
+  ],
+  "codo": [
+   13,
+   135
+  ],
+  "acel_g": {
+   "Hips": [
+    18.2,
+    11
+   ],
+   "Head": [
+    17.0,
+    11
+   ],
+   "LeftHand": [
+    25.8,
+    3
+   ],
+   "RightHand": [
+    22.6,
+    12
+   ],
+   "LeftFoot": [
+    32.4,
+    35
+   ],
+   "RightFoot": [
+    1.9,
+    31
+   ],
+   "UpperChest": [
+    18.0,
+    11
+   ],
+   "LeftLowerLeg": [
+    34.7,
+    10
+   ],
+   "RightLowerLeg": [
+    14.7,
+    5
+   ]
+  },
+  "tiron_giro_grados": [
+   6.6,
+   "LeftFoot",
+   10
+  ],
+  "peso_sobre_el_apoyo_cm": 25.4,
+  "cabeza_pecho_max": 66
+ },
+ "Knee_Strike": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.833,
+  "entra_piso_mm": -0.8,
+  "flota_mm": [
+   1.0,
+   7
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   23,
+   124
+  ],
+  "codo": [
+   56,
+   108
+  ],
+  "acel_g": {
+   "Hips": [
+    10.9,
+    3
+   ],
+   "Head": [
+    12.5,
+    37
+   ],
+   "LeftHand": [
+    24.1,
+    32
+   ],
+   "RightHand": [
+    26.3,
+    33
+   ],
+   "LeftFoot": [
+    0.3,
+    33
+   ],
+   "RightFoot": [
+    22.4,
+    86
+   ],
+   "UpperChest": [
+    9.3,
+    3
+   ],
+   "LeftLowerLeg": [
+    7.6,
+    10
+   ],
+   "RightLowerLeg": [
+    21.5,
+    11
+   ]
+  },
+  "tiron_giro_grados": [
+   4.2,
+   "RightLowerArm",
+   37
+  ],
+  "peso_sobre_el_apoyo_cm": 17.9,
+  "cabeza_pecho_max": 47
+ },
+ "Knee_Strike_Impact": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.833,
+  "entra_piso_mm": -0.8,
+  "flota_mm": [
+   1.1,
+   40
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "armR>legR": [
+    7,
+    36
+   ],
+   "brazo>cuerpo y cara": [
+    6,
+    36
+   ]
+  },
+  "rodilla": [
+   23,
+   124
+  ],
+  "codo": [
+   56,
+   108
+  ],
+  "acel_g": {
+   "Hips": [
+    10.9,
+    3
+   ],
+   "Head": [
+    11.1,
+    34
+   ],
+   "LeftHand": [
+    34.1,
+    34
+   ],
+   "RightHand": [
+    34.6,
+    34
+   ],
+   "LeftFoot": [
+    0.3,
+    53
+   ],
+   "RightFoot": [
+    20.8,
+    86
+   ],
+   "UpperChest": [
+    9.3,
+    3
+   ],
+   "LeftLowerLeg": [
+    7.6,
+    10
+   ],
+   "RightLowerLeg": [
+    21.5,
+    11
+   ]
+  },
+  "tiron_giro_grados": [
+   4.9,
+   "RightUpperArm",
+   34
+  ],
+  "peso_sobre_el_apoyo_cm": 17.7,
+  "cabeza_pecho_max": 51
+ },
+ "Punch_Combo": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.95,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   6
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    8,
+    66
+   ]
+  },
+  "rodilla": [
+   18,
+   73
+  ],
+  "codo": [
+   12,
+   146
+  ],
+  "acel_g": {
+   "Hips": [
+    6.8,
+    8
+   ],
+   "Head": [
+    8.8,
+    8
+   ],
+   "LeftHand": [
+    19.6,
+    39
+   ],
+   "RightHand": [
+    32.4,
+    10
+   ],
+   "LeftFoot": [
+    6.3,
+    8
+   ],
+   "RightFoot": [
+    11.2,
+    32
+   ],
+   "UpperChest": [
+    8.1,
+    8
+   ],
+   "LeftLowerLeg": [
+    8.0,
+    7
+   ],
+   "RightLowerLeg": [
+    14.7,
+    32
+   ]
+  },
+  "tiron_giro_grados": [
+   4.9,
+   "RightUpperArm",
+   10
+  ],
+  "peso_sobre_el_apoyo_cm": 40.4,
+  "cabeza_pecho_max": 35
+ },
+ "Punch_Combo_Impact": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.95,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   6
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    7,
+    72
+   ]
+  },
+  "rodilla": [
+   17,
+   73
+  ],
+  "codo": [
+   42,
+   146
+  ],
+  "acel_g": {
+   "Hips": [
+    7.1,
+    99
+   ],
+   "Head": [
+    8.8,
+    8
+   ],
+   "LeftHand": [
+    31.4,
+    40
+   ],
+   "RightHand": [
+    32.4,
+    10
+   ],
+   "LeftFoot": [
+    8.1,
+    98
+   ],
+   "RightFoot": [
+    11.2,
+    32
+   ],
+   "UpperChest": [
+    8.1,
+    8
+   ],
+   "LeftLowerLeg": [
+    12.4,
+    99
+   ],
+   "RightLowerLeg": [
+    14.8,
+    32
+   ]
+  },
+  "tiron_giro_grados": [
+   5.9,
+   "RightLowerArm",
+   65
+  ],
+  "peso_sobre_el_apoyo_cm": 40.0,
+  "cabeza_pecho_max": 35
+ },
+ "Punch_Cross": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.75,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   11
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   29,
+   64
+  ],
+  "codo": [
+   18,
+   129
+  ],
+  "acel_g": {
+   "Hips": [
+    5.9,
+    3
+   ],
+   "Head": [
+    5.4,
+    19
+   ],
+   "LeftHand": [
+    12.5,
+    7
+   ],
+   "RightHand": [
+    26.1,
+    12
+   ],
+   "LeftFoot": [
+    5.6,
+    7
+   ],
+   "RightFoot": [
+    16.3,
+    10
+   ],
+   "UpperChest": [
+    5.1,
+    5
+   ],
+   "LeftLowerLeg": [
+    5.6,
+    10
+   ],
+   "RightLowerLeg": [
+    21.2,
+    10
+   ]
+  },
+  "tiron_giro_grados": [
+   7.0,
+   "RightHand",
+   24
+  ],
+  "peso_sobre_el_apoyo_cm": 36.3,
+  "cabeza_pecho_max": 35
+ },
+ "Punch_Cross_Impact": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.75,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   11
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   33,
+   64
+  ],
+  "codo": [
+   51,
+   129
+  ],
+  "acel_g": {
+   "Hips": [
+    5.9,
+    3
+   ],
+   "Head": [
+    5.7,
+    20
+   ],
+   "LeftHand": [
+    12.5,
+    7
+   ],
+   "RightHand": [
+    50.7,
+    19
+   ],
+   "LeftFoot": [
+    5.6,
+    7
+   ],
+   "RightFoot": [
+    16.3,
+    10
+   ],
+   "UpperChest": [
+    5.1,
+    5
+   ],
+   "LeftLowerLeg": [
+    5.6,
+    10
+   ],
+   "RightLowerLeg": [
+    21.2,
+    10
+   ]
+  },
+  "tiron_giro_grados": [
+   8.1,
+   "RightUpperArm",
+   20
+  ],
+  "peso_sobre_el_apoyo_cm": 36.3,
+  "cabeza_pecho_max": 35
+ },
+ "Punch_Desperate": {
+  "empieza": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "termina": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "s": 1.033,
+  "entra_piso_mm": 1.6,
+  "flota_mm": [
+   1.0,
+   23
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   14,
+   66
+  ],
+  "codo": [
+   13,
+   117
+  ],
+  "acel_g": {
+   "Hips": [
+    5.8,
+    10
+   ],
+   "Head": [
+    3.4,
+    7
+   ],
+   "LeftHand": [
+    24.1,
+    6
+   ],
+   "RightHand": [
+    30.8,
+    6
+   ],
+   "LeftFoot": [
+    17.1,
+    33
+   ],
+   "RightFoot": [
+    26.5,
+    92
+   ],
+   "UpperChest": [
+    3.0,
+    10
+   ],
+   "LeftLowerLeg": [
+    11.4,
+    29
+   ],
+   "RightLowerLeg": [
+    11.7,
+    92
+   ]
+  },
+  "tiron_giro_grados": [
+   5.3,
+   "RightLowerArm",
+   9
+  ],
+  "peso_sobre_el_apoyo_cm": 32.2,
+  "cabeza_pecho_max": 64
+ },
+ "Punch_Desperate_Impact": {
+  "empieza": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "termina": [
+   "Idle",
+   0.0,
+   0.001
+  ],
+  "s": 1.033,
+  "entra_piso_mm": 1.6,
+  "flota_mm": [
+   1.7,
+   74
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   14,
+   66
+  ],
+  "codo": [
+   13,
+   117
+  ],
+  "acel_g": {
+   "Hips": [
+    5.8,
+    10
+   ],
+   "Head": [
+    8.8,
+    38
+   ],
+   "LeftHand": [
+    28.7,
+    38
+   ],
+   "RightHand": [
+    30.8,
+    6
+   ],
+   "LeftFoot": [
+    17.1,
+    33
+   ],
+   "RightFoot": [
+    25.4,
+    93
+   ],
+   "UpperChest": [
+    4.8,
+    38
+   ],
+   "LeftLowerLeg": [
+    11.4,
+    29
+   ],
+   "RightLowerLeg": [
+    15.8,
+    78
+   ]
+  },
+  "tiron_giro_grados": [
+   5.3,
+   "RightLowerArm",
+   9
+  ],
+  "peso_sobre_el_apoyo_cm": 29.8,
+  "cabeza_pecho_max": 64
+ },
+ "Punch_Hook": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.783,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   5
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "armL>armR": [
+    3,
+    57
+   ],
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   28,
+   53
+  ],
+  "codo": [
+   61,
+   110
+  ],
+  "acel_g": {
+   "Hips": [
+    2.3,
+    11
+   ],
+   "Head": [
+    3.8,
+    11
+   ],
+   "LeftHand": [
+    38.5,
+    12
+   ],
+   "RightHand": [
+    16.1,
+    10
+   ],
+   "LeftFoot": [
+    2.3,
+    3
+   ],
+   "RightFoot": [
+    1.1,
+    3
+   ],
+   "UpperChest": [
+    3.9,
+    11
+   ],
+   "LeftLowerLeg": [
+    5.0,
+    13
+   ],
+   "RightLowerLeg": [
+    3.4,
+    25
+   ]
+  },
+  "tiron_giro_grados": [
+   4.5,
+   "LeftLowerArm",
+   12
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 55
+ },
+ "Punch_Hook_Impact": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.783,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   51
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   28,
+   53
+  ],
+  "codo": [
+   78,
+   108
+  ],
+  "acel_g": {
+   "Hips": [
+    4.1,
+    29
+   ],
+   "Head": [
+    8.5,
+    29
+   ],
+   "LeftHand": [
+    42.3,
+    27
+   ],
+   "RightHand": [
+    16.1,
+    10
+   ],
+   "LeftFoot": [
+    2.3,
+    3
+   ],
+   "RightFoot": [
+    1.1,
+    3
+   ],
+   "UpperChest": [
+    5.0,
+    29
+   ],
+   "LeftLowerLeg": [
+    5.0,
+    13
+   ],
+   "RightLowerLeg": [
+    3.4,
+    25
+   ]
+  },
+  "tiron_giro_grados": [
+   5.3,
+   "LeftUpperArm",
+   27
+  ],
+  "peso_sobre_el_apoyo_cm": null,
+  "cabeza_pecho_max": 37
+ },
+ "Punch_Jab": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.55,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   47
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "armL>armR": [
+    5,
+    33
+   ],
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   21,
+   71
+  ],
+  "codo": [
+   38,
+   121
+  ],
+  "acel_g": {
+   "Hips": [
+    4.7,
+    9
+   ],
+   "Head": [
+    10.2,
+    9
+   ],
+   "LeftHand": [
+    22.1,
+    10
+   ],
+   "RightHand": [
+    24.8,
+    2
+   ],
+   "LeftFoot": [
+    7.5,
+    14
+   ],
+   "RightFoot": [
+    10.0,
+    31
+   ],
+   "UpperChest": [
+    4.0,
+    9
+   ],
+   "LeftLowerLeg": [
+    7.0,
+    9
+   ],
+   "RightLowerLeg": [
+    24.4,
+    29
+   ]
+  },
+  "tiron_giro_grados": [
+   3.6,
+   "RightFoot",
+   29
+  ],
+  "peso_sobre_el_apoyo_cm": 36.9,
+  "cabeza_pecho_max": 41
+ },
+ "Punch_Jab_Impact": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.55,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   39
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "armL>armR": [
+    4,
+    42
+   ],
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   26,
+   71
+  ],
+  "codo": [
+   45,
+   121
+  ],
+  "acel_g": {
+   "Hips": [
+    5.4,
+    20
+   ],
+   "Head": [
+    10.7,
+    46
+   ],
+   "LeftHand": [
+    32.3,
+    18
+   ],
+   "RightHand": [
+    24.8,
+    2
+   ],
+   "LeftFoot": [
+    8.3,
+    50
+   ],
+   "RightFoot": [
+    8.4,
+    52
+   ],
+   "UpperChest": [
+    5.3,
+    45
+   ],
+   "LeftLowerLeg": [
+    7.7,
+    52
+   ],
+   "RightLowerLeg": [
+    15.3,
+    52
+   ]
+  },
+  "tiron_giro_grados": [
+   6.1,
+   "LeftLowerArm",
+   18
+  ],
+  "peso_sobre_el_apoyo_cm": 36.6,
+  "cabeza_pecho_max": 42
+ },
+ "Punch_Uppercut": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.85,
+  "entra_piso_mm": -1.0,
+  "flota_mm": [
+   1.0,
+   78
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   76
+  ],
+  "codo": [
+   52,
+   112
+  ],
+  "acel_g": {
+   "Hips": [
+    3.8,
+    12
+   ],
+   "Head": [
+    6.6,
+    13
+   ],
+   "LeftHand": [
+    12.4,
+    12
+   ],
+   "RightHand": [
+    39.6,
+    11
+   ],
+   "LeftFoot": [
+    2.8,
+    10
+   ],
+   "RightFoot": [
+    6.0,
+    78
+   ],
+   "UpperChest": [
+    4.9,
+    13
+   ],
+   "LeftLowerLeg": [
+    5.4,
+    11
+   ],
+   "RightLowerLeg": [
+    14.9,
+    78
+   ]
+  },
+  "tiron_giro_grados": [
+   3.9,
+   "RightHand",
+   14
+  ],
+  "peso_sobre_el_apoyo_cm": 39.4,
+  "cabeza_pecho_max": 65
+ },
+ "Punch_Uppercut_Impact": {
+  "empieza": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "termina": [
+   "guardia",
+   0.0,
+   0.0
+  ],
+  "s": 0.85,
+  "entra_piso_mm": -0.9,
+  "flota_mm": [
+   1.0,
+   81
+  ],
+  "desliza_mm_cuadro": 0.0,
+  "roces_mm": {
+   "brazo>cuerpo y cara": [
+    0,
+    0
+   ]
+  },
+  "rodilla": [
+   18,
+   77
+  ],
+  "codo": [
+   52,
+   112
+  ],
+  "acel_g": {
+   "Hips": [
+    4.4,
+    42
+   ],
+   "Head": [
+    7.9,
+    42
+   ],
+   "LeftHand": [
+    12.5,
+    42
+   ],
+   "RightHand": [
+    79.9,
+    39
+   ],
+   "LeftFoot": [
+    3.8,
+    71
+   ],
+   "RightFoot": [
+    8.4,
+    82
+   ],
+   "UpperChest": [
+    5.0,
+    42
+   ],
+   "LeftLowerLeg": [
+    7.0,
+    81
+   ],
+   "RightLowerLeg": [
+    18.3,
+    82
+   ]
+  },
+  "tiron_giro_grados": [
+   8.0,
+   "RightLowerArm",
+   39
+  ],
+  "peso_sobre_el_apoyo_cm": 36.4,
+  "cabeza_pecho_max": 54
+ }
+}

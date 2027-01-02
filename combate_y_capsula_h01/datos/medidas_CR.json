@@ -1,0 +1,4911 @@
+{
+ "Capsule_Rest_Crouch": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 4.91,
+  "entra_piso_mm": [
+   7.6,
+   312
+  ],
+  "flota_mm": [
+   1.0,
+   573
+  ],
+  "desliza_mm_cuadro": [
+   3.65,
+   20
+  ],
+  "coleta_radio_m": 0.585,
+  "radio_max_m": [
+   0.708,
+   323
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "armL>armR": [
+    11,
+    486,
+    0.01
+   ],
+   "armL>legL": [
+    5,
+    132,
+    0.0
+   ],
+   "armR>legR": [
+    14,
+    192,
+    0.02
+   ],
+   "brazo>cuerpo": [
+    6,
+    138,
+    0.0
+   ]
+  },
+  "rodilla": [
+   19,
+   155
+  ],
+  "codo": [
+   15,
+   98
+  ],
+  "acel_g": {
+   "Hips": [
+    1.0,
+    481
+   ],
+   "Head": [
+    1.6,
+    95
+   ],
+   "LeftHand": [
+    2.1,
+    389
+   ],
+   "RightHand": [
+    12.7,
+    303
+   ],
+   "LeftFoot": [
+    5.5,
+    37
+   ],
+   "RightFoot": [
+    0.2,
+    478
+   ]
+  },
+  "tiron_giro_grados": [
+   6.0,
+   "RightLowerArm",
+   303
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handR",
+    "floor",
+    -0.3,
+    -0.0,
+    0.7
+   ]
+  ],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.2,
+   378
+  ]
+ },
+ "Capsule_Rest_Hug": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 6.83,
+  "entra_piso_mm": [
+   -0.9,
+   379
+  ],
+  "flota_mm": [
+   1.2,
+   737
+  ],
+  "desliza_mm_cuadro": [
+   0.13,
+   641
+  ],
+  "coleta_radio_m": 0.166,
+  "radio_max_m": [
+   0.481,
+   374
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "armL>armR": [
+    35,
+    702,
+    0.05
+   ],
+   "brazo>cuerpo": [
+    9,
+    504,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   39
+  ],
+  "codo": [
+   37,
+   98
+  ],
+  "acel_g": {
+   "Hips": [
+    0.9,
+    503
+   ],
+   "Head": [
+    1.2,
+    494
+   ],
+   "LeftHand": [
+    3.6,
+    214
+   ],
+   "RightHand": [
+    3.8,
+    214
+   ],
+   "LeftFoot": [
+    0.0,
+    493
+   ],
+   "RightFoot": [
+    0.1,
+    638
+   ]
+  },
+  "tiron_giro_grados": [
+   0.7,
+   "RightLowerArm",
+   280
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handL",
+    "armR",
+    -2.8,
+    -1.5,
+    0.5
+   ]
+  ],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.11,
+   641
+  ]
+ },
+ "Capsule_Rest_Idle": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 8.67,
+  "entra_piso_mm": [
+   -0.2,
+   777
+  ],
+  "flota_mm": [
+   3.8,
+   781
+  ],
+  "desliza_mm_cuadro": [
+   6.44,
+   490
+  ],
+  "coleta_radio_m": 0.278,
+  "radio_max_m": [
+   0.482,
+   843
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "armL>armR": [
+    7,
+    84,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    13,
+    558,
+    0.03
+   ]
+  },
+  "rodilla": [
+   12,
+   60
+  ],
+  "codo": [
+   73,
+   100
+  ],
+  "acel_g": {
+   "Hips": [
+    0.4,
+    496
+   ],
+   "Head": [
+    0.9,
+    496
+   ],
+   "LeftHand": [
+    2.8,
+    704
+   ],
+   "RightHand": [
+    5.3,
+    704
+   ],
+   "LeftFoot": [
+    4.0,
+    133
+   ],
+   "RightFoot": [
+    3.2,
+    1039
+   ]
+  },
+  "tiron_giro_grados": [
+   1.4,
+   "WeaponSocket_R",
+   704
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handR",
+    "armL",
+    -29.3,
+    -4.1,
+    12.0
+   ]
+  ],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.98,
+   217
+  ]
+ },
+ "Capsule_Rest_Leg": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 5.17,
+  "entra_piso_mm": [
+   -0.8,
+   156
+  ],
+  "flota_mm": [
+   1.0,
+   318
+  ],
+  "desliza_mm_cuadro": [
+   1.02,
+   156
+  ],
+  "coleta_radio_m": 0.237,
+  "radio_max_m": [
+   0.415,
+   14
+  ],
+  "alto_max_m": 1.67,
+  "roces_mm": {
+   "armL>armR": [
+    11,
+    180,
+    0.03
+   ],
+   "brazo>cuerpo": [
+    15,
+    108,
+    0.06
+   ]
+  },
+  "rodilla": [
+   18,
+   39
+  ],
+  "codo": [
+   68,
+   94
+  ],
+  "acel_g": {
+   "Hips": [
+    0.7,
+    8
+   ],
+   "Head": [
+    1.1,
+    588
+   ],
+   "LeftHand": [
+    2.1,
+    591
+   ],
+   "RightHand": [
+    1.7,
+    588
+   ],
+   "LeftFoot": [
+    0.1,
+    64
+   ],
+   "RightFoot": [
+    10.8,
+    169
+   ]
+  },
+  "tiron_giro_grados": [
+   3.5,
+   "RightFoot",
+   155
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handR",
+    "armL",
+    -19.5,
+    -0.4,
+    11.9
+   ]
+  ],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.43,
+   455
+  ]
+ },
+ "Capsule_Rest_Look_Up": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 5.5,
+  "entra_piso_mm": [
+   -1.0,
+   137
+  ],
+  "flota_mm": [
+   1.0,
+   11
+  ],
+  "desliza_mm_cuadro": [
+   1.44,
+   154
+  ],
+  "coleta_radio_m": 0.311,
+  "radio_max_m": [
+   0.497,
+   434
+  ],
+  "alto_max_m": 1.69,
+  "roces_mm": {
+   "armL>armR": [
+    9,
+    606,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    10,
+    48,
+    0.0
+   ]
+  },
+  "rodilla": [
+   19,
+   43
+  ],
+  "codo": [
+   37,
+   100
+  ],
+  "acel_g": {
+   "Hips": [
+    0.5,
+    628
+   ],
+   "Head": [
+    1.0,
+    627
+   ],
+   "LeftHand": [
+    1.4,
+    627
+   ],
+   "RightHand": [
+    2.9,
+    75
+   ],
+   "LeftFoot": [
+    0.1,
+    17
+   ],
+   "RightFoot": [
+    5.9,
+    148
+   ]
+  },
+  "tiron_giro_grados": [
+   1.0,
+   "RightLowerLeg",
+   152
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   5.94,
+   150
+  ]
+ },
+ "Capsule_Rest_Loop_A": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 33.35,
+  "entra_piso_mm": [
+   1.5,
+   917
+  ],
+  "flota_mm": [
+   2.8,
+   3245
+  ],
+  "desliza_mm_cuadro": [
+   10.51,
+   1677
+  ],
+  "coleta_radio_m": 0.671,
+  "radio_max_m": [
+   0.99,
+   1738
+  ],
+  "alto_max_m": 1.69,
+  "roces_mm": {
+   "armL>armR": [
+    30,
+    3312,
+    0.02
+   ],
+   "armL>legL": [
+    3,
+    1182,
+    0.0
+   ],
+   "armR>legR": [
+    27,
+    798,
+    0.0
+   ],
+   "legL>legR": [
+    42,
+    1746,
+    0.05
+   ],
+   "brazo>cuerpo": [
+    24,
+    3846,
+    0.04
+   ]
+  },
+  "rodilla": [
+   17,
+   80
+  ],
+  "codo": [
+   17,
+   150
+  ],
+  "acel_g": {
+   "Hips": [
+    2.7,
+    1699
+   ],
+   "Head": [
+    4.9,
+    2646
+   ],
+   "LeftHand": [
+    5.9,
+    1699
+   ],
+   "RightHand": [
+    6.3,
+    3885
+   ],
+   "LeftFoot": [
+    15.8,
+    1699
+   ],
+   "RightFoot": [
+    10.7,
+    1684
+   ]
+  },
+  "tiron_giro_grados": [
+   3.9,
+   "RightFoot",
+   1336
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true
+ },
+ "Capsule_Rest_Mouth": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 5.83,
+  "entra_piso_mm": [
+   -1.0,
+   13
+  ],
+  "flota_mm": [
+   1.0,
+   199
+  ],
+  "desliza_mm_cuadro": [
+   0.11,
+   9
+  ],
+  "coleta_radio_m": 0.335,
+  "radio_max_m": [
+   0.424,
+   497
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "armL>armR": [
+    12,
+    642,
+    0.09
+   ],
+   "brazo>cuerpo": [
+    18,
+    390,
+    0.15
+   ]
+  },
+  "rodilla": [
+   19,
+   39
+  ],
+  "codo": [
+   56,
+   138
+  ],
+  "acel_g": {
+   "Hips": [
+    0.5,
+    7
+   ],
+   "Head": [
+    0.6,
+    27
+   ],
+   "LeftHand": [
+    1.7,
+    27
+   ],
+   "RightHand": [
+    1.6,
+    85
+   ],
+   "LeftFoot": [
+    0.0,
+    20
+   ],
+   "RightFoot": [
+    0.0,
+    4
+   ]
+  },
+  "tiron_giro_grados": [
+   0.3,
+   "RightLowerArmTwist",
+   71
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handR",
+    "head",
+    -2.5,
+    -1.7,
+    -1.2
+   ],
+   [
+    "handL",
+    "trunk",
+    -17.3,
+    -8.9,
+    -3.0
+   ]
+  ],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.1,
+   9
+  ]
+ },
+ "Capsule_Rest_Neck": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 4.58,
+  "entra_piso_mm": [
+   -1.0,
+   373
+  ],
+  "flota_mm": [
+   1.0,
+   331
+  ],
+  "desliza_mm_cuadro": [
+   2.79,
+   78
+  ],
+  "coleta_radio_m": 0.261,
+  "radio_max_m": [
+   0.514,
+   181
+  ],
+  "alto_max_m": 1.67,
+  "roces_mm": {
+   "armL>armR": [
+    4,
+    462,
+    0.0
+   ],
+   "armL>legL": [
+    3,
+    336,
+    0.0
+   ],
+   "legL>legR": [
+    8,
+    438,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    31,
+    396,
+    0.02
+   ]
+  },
+  "rodilla": [
+   17,
+   61
+  ],
+  "codo": [
+   36,
+   150
+  ],
+  "acel_g": {
+   "Hips": [
+    0.4,
+    17
+   ],
+   "Head": [
+    0.6,
+    24
+   ],
+   "LeftHand": [
+    1.8,
+    541
+   ],
+   "RightHand": [
+    6.3,
+    433
+   ],
+   "LeftFoot": [
+    11.4,
+    70
+   ],
+   "RightFoot": [
+    2.3,
+    373
+   ]
+  },
+  "tiron_giro_grados": [
+   1.9,
+   "LeftToes",
+   71
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handR",
+    "trunk",
+    2.9,
+    9.2,
+    14.6
+   ]
+  ],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.75,
+   373
+  ]
+ },
+ "Capsule_Rest_Pace": {
+  "empieza": [
+   "Capsule_Rest_Pace",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Pace",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 6.5,
+  "entra_piso_mm": [
+   1.4,
+   1
+  ],
+  "flota_mm": [
+   2.8,
+   760
+  ],
+  "desliza_mm_cuadro": [
+   10.51,
+   758
+  ],
+  "coleta_radio_m": 0.671,
+  "radio_max_m": [
+   0.985,
+   47
+  ],
+  "alto_max_m": 1.65,
+  "roces_mm": {
+   "legL>legR": [
+    28,
+    54,
+    0.11
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   19,
+   80
+  ],
+  "codo": [
+   17,
+   52
+  ],
+  "acel_g": {
+   "Hips": [
+    0.8,
+    498
+   ],
+   "Head": [
+    1.3,
+    64
+   ],
+   "LeftHand": [
+    3.7,
+    40
+   ],
+   "RightHand": [
+    1.8,
+    298
+   ],
+   "LeftFoot": [
+    11.9,
+    377
+   ],
+   "RightFoot": [
+    10.7,
+    765
+   ]
+  },
+  "tiron_giro_grados": [
+   3.9,
+   "RightFoot",
+   417
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.2,
+   724
+  ]
+ },
+ "Capsule_Rest_Pace_Enter": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Pace",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 1.82,
+  "entra_piso_mm": [
+   1.5,
+   217
+  ],
+  "flota_mm": [
+   2.7,
+   197
+  ],
+  "desliza_mm_cuadro": [
+   9.45,
+   119
+  ],
+  "coleta_radio_m": 0.336,
+  "radio_max_m": [
+   0.63,
+   219
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "legL>legR": [
+    22,
+    162,
+    0.24
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   19,
+   80
+  ],
+  "codo": [
+   17,
+   90
+  ],
+  "acel_g": {
+   "Hips": [
+    0.7,
+    156
+   ],
+   "Head": [
+    0.7,
+    156
+   ],
+   "LeftHand": [
+    2.2,
+    198
+   ],
+   "RightHand": [
+    1.9,
+    44
+   ],
+   "LeftFoot": [
+    15.6,
+    142
+   ],
+   "RightFoot": [
+    9.4,
+    122
+   ]
+  },
+  "tiron_giro_grados": [
+   3.1,
+   "LeftFoot",
+   127
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   2.06,
+   204
+  ]
+ },
+ "Capsule_Rest_Pace_Exit": {
+  "empieza": [
+   "Capsule_Rest_Pace",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro -180.0"
+  ],
+  "s": 2.28,
+  "entra_piso_mm": [
+   -0.1,
+   11
+  ],
+  "flota_mm": [
+   1.3,
+   21
+  ],
+  "desliza_mm_cuadro": [
+   7.35,
+   101
+  ],
+  "coleta_radio_m": 0.671,
+  "radio_max_m": [
+   0.99,
+   39
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "legL>legR": [
+    43,
+    48,
+    0.2
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   79
+  ],
+  "codo": [
+   18,
+   90
+  ],
+  "acel_g": {
+   "Hips": [
+    0.7,
+    53
+   ],
+   "Head": [
+    1.5,
+    55
+   ],
+   "LeftHand": [
+    5.2,
+    33
+   ],
+   "RightHand": [
+    2.3,
+    11
+   ],
+   "LeftFoot": [
+    12.7,
+    149
+   ],
+   "RightFoot": [
+    7.7,
+    23
+   ]
+  },
+  "tiron_giro_grados": [
+   3.7,
+   "LeftFoot",
+   149
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.47,
+   6
+  ]
+ },
+ "Capsule_Rest_Pace_Tight": {
+  "empieza": [
+   "Capsule_Rest_Pace_Tight",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Pace_Tight",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 6.0,
+  "entra_piso_mm": [
+   1.9,
+   252
+  ],
+  "flota_mm": [
+   1.9,
+   702
+  ],
+  "desliza_mm_cuadro": [
+   12.77,
+   17
+  ],
+  "coleta_radio_m": 0.558,
+  "radio_max_m": [
+   0.837,
+   451
+  ],
+  "alto_max_m": 1.63,
+  "roces_mm": {
+   "armR>legR": [
+    4,
+    192,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    13,
+    468,
+    0.02
+   ]
+  },
+  "rodilla": [
+   21,
+   68
+  ],
+  "codo": [
+   14,
+   119
+  ],
+  "acel_g": {
+   "Hips": [
+    0.6,
+    92
+   ],
+   "Head": [
+    1.1,
+    45
+   ],
+   "LeftHand": [
+    2.5,
+    268
+   ],
+   "RightHand": [
+    5.1,
+    23
+   ],
+   "LeftFoot": [
+    10.2,
+    589
+   ],
+   "RightFoot": [
+    7.5,
+    28
+   ]
+  },
+  "tiron_giro_grados": [
+   3.0,
+   "LeftFoot",
+   586
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.54,
+   287
+  ]
+ },
+ "Capsule_Rest_Pace_Tight_Enter": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Pace_Tight",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 0.83,
+  "entra_piso_mm": [
+   0.4,
+   77
+  ],
+  "flota_mm": [
+   2.7,
+   74
+  ],
+  "desliza_mm_cuadro": [
+   32.83,
+   72
+  ],
+  "coleta_radio_m": 0.491,
+  "radio_max_m": [
+   0.773,
+   76
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "legL>legR": [
+    24,
+    60,
+    0.06
+   ],
+   "brazo>cuerpo": [
+    6,
+    60,
+    0.0
+   ]
+  },
+  "rodilla": [
+   19,
+   74
+  ],
+  "codo": [
+   53,
+   106
+  ],
+  "acel_g": {
+   "Hips": [
+    1.1,
+    82
+   ],
+   "Head": [
+    1.2,
+    83
+   ],
+   "LeftHand": [
+    2.5,
+    37
+   ],
+   "RightHand": [
+    2.8,
+    85
+   ],
+   "LeftFoot": [
+    14.0,
+    71
+   ],
+   "RightFoot": [
+    6.8,
+    18
+   ]
+  },
+  "tiron_giro_grados": [
+   1.7,
+   "LeftUpperLeg",
+   71
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.15,
+   41
+  ]
+ },
+ "Capsule_Rest_Pace_Tight_Exit": {
+  "empieza": [
+   "Capsule_Rest_Pace_Tight",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro -75.0"
+  ],
+  "s": 1.49,
+  "entra_piso_mm": [
+   0.4,
+   8
+  ],
+  "flota_mm": [
+   2.1,
+   5
+  ],
+  "desliza_mm_cuadro": [
+   27.31,
+   12
+  ],
+  "coleta_radio_m": 0.489,
+  "radio_max_m": [
+   0.75,
+   3
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "brazo>cuerpo": [
+    11,
+    48,
+    0.07
+   ]
+  },
+  "rodilla": [
+   19,
+   62
+  ],
+  "codo": [
+   60,
+   119
+  ],
+  "acel_g": {
+   "Hips": [
+    1.0,
+    8
+   ],
+   "Head": [
+    1.2,
+    26
+   ],
+   "LeftHand": [
+    1.7,
+    25
+   ],
+   "RightHand": [
+    5.6,
+    19
+   ],
+   "LeftFoot": [
+    7.8,
+    81
+   ],
+   "RightFoot": [
+    7.0,
+    5
+   ]
+  },
+  "tiron_giro_grados": [
+   3.0,
+   "RightFoot",
+   22
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.37,
+   20
+  ]
+ },
+ "Capsule_Rest_Startle": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 4.33,
+  "entra_piso_mm": [
+   -1.0,
+   316
+  ],
+  "flota_mm": [
+   1.0,
+   286
+  ],
+  "desliza_mm_cuadro": [
+   1.46,
+   456
+  ],
+  "coleta_radio_m": 0.215,
+  "radio_max_m": [
+   0.401,
+   495
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "armL>armR": [
+    10,
+    354,
+    0.01
+   ],
+   "brazo>cuerpo": [
+    12,
+    24,
+    0.02
+   ]
+  },
+  "rodilla": [
+   18,
+   46
+  ],
+  "codo": [
+   43,
+   90
+  ],
+  "acel_g": {
+   "Hips": [
+    1.2,
+    10
+   ],
+   "Head": [
+    4.9,
+    13
+   ],
+   "LeftHand": [
+    4.0,
+    10
+   ],
+   "RightHand": [
+    6.2,
+    6
+   ],
+   "LeftFoot": [
+    2.4,
+    426
+   ],
+   "RightFoot": [
+    0.2,
+    4
+   ]
+  },
+  "tiron_giro_grados": [
+   1.2,
+   "Head",
+   9
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.27,
+   6
+  ]
+ },
+ "Capsule_Rest_Tap_Glass": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 6.33,
+  "entra_piso_mm": [
+   -1.0,
+   746
+  ],
+  "flota_mm": [
+   1.0,
+   735
+  ],
+  "desliza_mm_cuadro": [
+   0.15,
+   750
+  ],
+  "coleta_radio_m": 0.635,
+  "radio_max_m": [
+   1.003,
+   77
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "armL>armR": [
+    12,
+    720,
+    0.09
+   ],
+   "brazo>cuerpo": [
+    14,
+    18,
+    0.01
+   ]
+  },
+  "rodilla": [
+   19,
+   39
+  ],
+  "codo": [
+   45,
+   102
+  ],
+  "acel_g": {
+   "Hips": [
+    0.6,
+    727
+   ],
+   "Head": [
+    1.0,
+    727
+   ],
+   "LeftHand": [
+    5.1,
+    641
+   ],
+   "RightHand": [
+    10.9,
+    410
+   ],
+   "LeftFoot": [
+    0.1,
+    19
+   ],
+   "RightFoot": [
+    0.1,
+    18
+   ]
+  },
+  "tiron_giro_grados": [
+   1.8,
+   "RightLowerArm",
+   410
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handL",
+    "glass",
+    1.0,
+    1.0,
+    2.0
+   ],
+   [
+    "handR",
+    "glass",
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   [
+    "handR",
+    "glass",
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   [
+    "handR",
+    "glass",
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   [
+    "handR",
+    "glass",
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    "handR",
+    "glass",
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    "handR",
+    "glass",
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    "handR",
+    "glass",
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    "handR",
+    "glass",
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.14,
+   750
+  ]
+ },
+ "Capsule_Rest_Turn_L": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 180.0"
+  ],
+  "s": 2.5,
+  "entra_piso_mm": [
+   -0.9,
+   96
+  ],
+  "flota_mm": [
+   2.8,
+   93
+  ],
+  "desliza_mm_cuadro": [
+   9.31,
+   94
+  ],
+  "coleta_radio_m": 0.228,
+  "radio_max_m": [
+   0.526,
+   261
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "armL>armR": [
+    8,
+    222,
+    0.0
+   ],
+   "legL>legR": [
+    42,
+    240,
+    0.1
+   ],
+   "brazo>cuerpo": [
+    13,
+    270,
+    0.08
+   ]
+  },
+  "rodilla": [
+   18,
+   54
+  ],
+  "codo": [
+   74,
+   99
+  ],
+  "acel_g": {
+   "Hips": [
+    1.7,
+    262
+   ],
+   "Head": [
+    1.6,
+    81
+   ],
+   "LeftHand": [
+    1.7,
+    14
+   ],
+   "RightHand": [
+    1.5,
+    263
+   ],
+   "LeftFoot": [
+    5.3,
+    236
+   ],
+   "RightFoot": [
+    8.8,
+    286
+   ]
+  },
+  "tiron_giro_grados": [
+   1.3,
+   "LeftToes",
+   201
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   2.32,
+   121
+  ]
+ },
+ "Capsule_Rest_Turn_R": {
+  "empieza": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Rest_Idle",
+   0.0,
+   0.0,
+   "giro -180.0"
+  ],
+  "s": 2.18,
+  "entra_piso_mm": [
+   -0.5,
+   148
+  ],
+  "flota_mm": [
+   1.1,
+   65
+  ],
+  "desliza_mm_cuadro": [
+   2.71,
+   250
+  ],
+  "coleta_radio_m": 0.208,
+  "radio_max_m": [
+   0.474,
+   199
+  ],
+  "alto_max_m": 1.66,
+  "roces_mm": {
+   "armL>armR": [
+    6,
+    234,
+    0.0
+   ],
+   "legL>legR": [
+    38,
+    180,
+    0.27
+   ],
+   "brazo>cuerpo": [
+    4,
+    84,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   58
+  ],
+  "codo": [
+   76,
+   93
+  ],
+  "acel_g": {
+   "Hips": [
+    1.0,
+    117
+   ],
+   "Head": [
+    1.5,
+    78
+   ],
+   "LeftHand": [
+    1.4,
+    122
+   ],
+   "RightHand": [
+    1.6,
+    121
+   ],
+   "LeftFoot": [
+    8.6,
+    112
+   ],
+   "RightFoot": [
+    7.5,
+    182
+   ]
+  },
+  "tiron_giro_grados": [
+   1.9,
+   "LeftFoot",
+   102
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.33,
+   224
+  ]
+ },
+ "Capsule_Sad_Give_Up": {
+  "empieza": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Glass_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 5.33,
+  "entra_piso_mm": [
+   4.8,
+   639
+  ],
+  "flota_mm": [
+   1.1,
+   141
+  ],
+  "desliza_mm_cuadro": [
+   6.48,
+   105
+  ],
+  "coleta_radio_m": 1.003,
+  "radio_max_m": [
+   1.017,
+   411
+  ],
+  "alto_max_m": 1.65,
+  "roces_mm": {
+   "armL>legL": [
+    25,
+    420,
+    0.03
+   ],
+   "armR>legR": [
+    21,
+    432,
+    0.01
+   ],
+   "legL>legR": [
+    16,
+    108,
+    0.06
+   ],
+   "brazo>cuerpo": [
+    25,
+    408,
+    0.03
+   ]
+  },
+  "rodilla": [
+   18,
+   144
+  ],
+  "codo": [
+   13,
+   90
+  ],
+  "acel_g": {
+   "Hips": [
+    1.5,
+    430
+   ],
+   "Head": [
+    1.4,
+    430
+   ],
+   "LeftHand": [
+    7.1,
+    403
+   ],
+   "RightHand": [
+    7.7,
+    415
+   ],
+   "LeftFoot": [
+    8.2,
+    104
+   ],
+   "RightFoot": [
+    7.1,
+    300
+   ]
+  },
+  "tiron_giro_grados": [
+   1.1,
+   "RightUpperArm",
+   415
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handL",
+    "glass",
+    -0.0,
+    0.0,
+    0.0
+   ],
+   [
+    "handR",
+    "glass",
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   [
+    "seat",
+    "floor",
+    -0.20000000298023224,
+    0.6000000238418579
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 1.63,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.83,
+   410
+  ]
+ },
+ "Capsule_Sad_Glass_Up": {
+  "empieza": [
+   "Capsule_Sad_Sit_Glass_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 4.6,
+  "entra_piso_mm": [
+   4.8,
+   0
+  ],
+  "flota_mm": [
+   1.1,
+   412
+  ],
+  "desliza_mm_cuadro": [
+   7.39,
+   443
+  ],
+  "coleta_radio_m": 1.001,
+  "radio_max_m": [
+   1.018,
+   441
+  ],
+  "alto_max_m": 1.65,
+  "roces_mm": {
+   "armL>legL": [
+    42,
+    168,
+    0.02
+   ],
+   "armR>legR": [
+    32,
+    156,
+    0.11
+   ],
+   "legL>legR": [
+    16,
+    450,
+    0.08
+   ],
+   "brazo>cuerpo": [
+    39,
+    168,
+    0.1
+   ]
+  },
+  "rodilla": [
+   18,
+   145
+  ],
+  "codo": [
+   13,
+   91
+  ],
+  "acel_g": {
+   "Hips": [
+    1.6,
+    156
+   ],
+   "Head": [
+    1.6,
+    156
+   ],
+   "LeftHand": [
+    7.7,
+    179
+   ],
+   "RightHand": [
+    10.0,
+    168
+   ],
+   "LeftFoot": [
+    8.4,
+    445
+   ],
+   "RightFoot": [
+    8.1,
+    468
+   ]
+  },
+  "tiron_giro_grados": [
+   1.4,
+   "RightUpperArm",
+   168
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": 1.78,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.28,
+   161
+  ]
+ },
+ "Capsule_Sad_Lean_Glass": {
+  "empieza": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 8.49,
+  "entra_piso_mm": [
+   -0.9,
+   8
+  ],
+  "flota_mm": [
+   1.2,
+   866
+  ],
+  "desliza_mm_cuadro": [
+   0.08,
+   794
+  ],
+  "coleta_radio_m": 0.928,
+  "radio_max_m": [
+   1.011,
+   820
+  ],
+  "alto_max_m": 1.65,
+  "roces_mm": {
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   35
+  ],
+  "codo": [
+   13,
+   128
+  ],
+  "acel_g": {
+   "Hips": [
+    0.4,
+    24
+   ],
+   "Head": [
+    0.3,
+    25
+   ],
+   "LeftHand": [
+    2.1,
+    891
+   ],
+   "RightHand": [
+    0.5,
+    4
+   ],
+   "LeftFoot": [
+    0.0,
+    816
+   ],
+   "RightFoot": [
+    0.0,
+    29
+   ]
+  },
+  "tiron_giro_grados": [
+   1.5,
+   "LeftHand",
+   891
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "bothL",
+    "glass",
+    -5.1,
+    0.0,
+    0.0
+   ]
+  ],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.07,
+   794
+  ]
+ },
+ "Capsule_Sad_Loop_A": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 40.1,
+  "entra_piso_mm": [
+   5.9,
+   1169
+  ],
+  "flota_mm": [
+   2.4,
+   1757
+  ],
+  "desliza_mm_cuadro": [
+   9.28,
+   3087
+  ],
+  "coleta_radio_m": 0.71,
+  "radio_max_m": [
+   0.946,
+   2456
+  ],
+  "alto_max_m": 1.71,
+  "roces_mm": {
+   "armL>armR": [
+    9,
+    36,
+    0.0
+   ],
+   "armL>legL": [
+    11,
+    4368,
+    0.0
+   ],
+   "armR>legR": [
+    46,
+    3846,
+    0.01
+   ],
+   "brazo>cuerpo": [
+    45,
+    600,
+    0.03
+   ]
+  },
+  "rodilla": [
+   16,
+   157
+  ],
+  "codo": [
+   13,
+   144
+  ],
+  "acel_g": {
+   "Hips": [
+    2.1,
+    1174
+   ],
+   "Head": [
+    3.3,
+    2034
+   ],
+   "LeftHand": [
+    6.6,
+    1132
+   ],
+   "RightHand": [
+    10.7,
+    2034
+   ],
+   "LeftFoot": [
+    8.4,
+    3354
+   ],
+   "RightFoot": [
+    5.5,
+    1107
+   ]
+  },
+  "tiron_giro_grados": [
+   7.3,
+   "RightLowerArm",
+   1200
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": 2.69,
+  "bucle": true
+ },
+ "Capsule_Sad_Pace_L": {
+  "empieza": [
+   "Capsule_Sad_Pace_L",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Pace_L",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 9.0,
+  "entra_piso_mm": [
+   1.5,
+   944
+  ],
+  "flota_mm": [
+   1.7,
+   1055
+  ],
+  "desliza_mm_cuadro": [
+   9.28,
+   1053
+  ],
+  "coleta_radio_m": 0.71,
+  "radio_max_m": [
+   0.946,
+   422
+  ],
+  "alto_max_m": 1.61,
+  "roces_mm": {
+   "armL>legL": [
+    6,
+    558,
+    0.0
+   ],
+   "armR>legR": [
+    11,
+    48,
+    0.01
+   ],
+   "brazo>cuerpo": [
+    4,
+    438,
+    0.0
+   ]
+  },
+  "rodilla": [
+   20,
+   70
+  ],
+  "codo": [
+   14,
+   47
+  ],
+  "acel_g": {
+   "Hips": [
+    0.5,
+    823
+   ],
+   "Head": [
+    0.5,
+    823
+   ],
+   "LeftHand": [
+    1.9,
+    932
+   ],
+   "RightHand": [
+    3.0,
+    1050
+   ],
+   "LeftFoot": [
+    6.4,
+    510
+   ],
+   "RightFoot": [
+    4.7,
+    270
+   ]
+  },
+  "tiron_giro_grados": [
+   1.7,
+   "LeftToes",
+   249
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.39,
+   246
+  ]
+ },
+ "Capsule_Sad_Pace_L_Start": {
+  "empieza": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 139.25"
+  ],
+  "termina": [
+   "Capsule_Sad_Pace_L",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 4.54,
+  "entra_piso_mm": [
+   -0.4,
+   257
+  ],
+  "flota_mm": [
+   2.4,
+   268
+  ],
+  "desliza_mm_cuadro": [
+   4.6,
+   402
+  ],
+  "coleta_radio_m": 0.704,
+  "radio_max_m": [
+   0.94,
+   519
+  ],
+  "alto_max_m": 1.64,
+  "roces_mm": {
+   "armL>legL": [
+    4,
+    192,
+    0.0
+   ],
+   "armR>legR": [
+    14,
+    456,
+    0.02
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   16,
+   73
+  ],
+  "codo": [
+   13,
+   43
+  ],
+  "acel_g": {
+   "Hips": [
+    0.5,
+    521
+   ],
+   "Head": [
+    0.6,
+    521
+   ],
+   "LeftHand": [
+    1.1,
+    228
+   ],
+   "RightHand": [
+    2.6,
+    538
+   ],
+   "LeftFoot": [
+    7.7,
+    520
+   ],
+   "RightFoot": [
+    4.3,
+    50
+   ]
+  },
+  "tiron_giro_grados": [
+   1.9,
+   "LeftToes",
+   519
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.86,
+   162
+  ]
+ },
+ "Capsule_Sad_Pace_L_Stop": {
+  "empieza": [
+   "Capsule_Sad_Pace_L",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 139.25"
+  ],
+  "s": 2.99,
+  "entra_piso_mm": [
+   1.6,
+   151
+  ],
+  "flota_mm": [
+   1.5,
+   145
+  ],
+  "desliza_mm_cuadro": [
+   5.27,
+   317
+  ],
+  "coleta_radio_m": 0.61,
+  "radio_max_m": [
+   0.881,
+   0
+  ],
+  "alto_max_m": 1.64,
+  "roces_mm": {
+   "armL>legL": [
+    4,
+    108,
+    0.0
+   ],
+   "armR>legR": [
+    4,
+    192,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   69
+  ],
+  "codo": [
+   13,
+   43
+  ],
+  "acel_g": {
+   "Hips": [
+    0.4,
+    255
+   ],
+   "Head": [
+    0.4,
+    290
+   ],
+   "LeftHand": [
+    2.0,
+    274
+   ],
+   "RightHand": [
+    6.5,
+    242
+   ],
+   "LeftFoot": [
+    8.4,
+    240
+   ],
+   "RightFoot": [
+    4.8,
+    322
+   ]
+  },
+  "tiron_giro_grados": [
+   1.8,
+   "LeftToes",
+   240
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.55,
+   266
+  ]
+ },
+ "Capsule_Sad_Pace_Line": {
+  "empieza": [
+   "Capsule_Sad_Pace_Line",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Pace_Line",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 9.33,
+  "entra_piso_mm": [
+   -0.7,
+   85
+  ],
+  "flota_mm": [
+   1.3,
+   1105
+  ],
+  "desliza_mm_cuadro": [
+   6.99,
+   997
+  ],
+  "coleta_radio_m": 0.663,
+  "radio_max_m": [
+   0.931,
+   70
+  ],
+  "alto_max_m": 1.62,
+  "roces_mm": {
+   "armL>legL": [
+    6,
+    294,
+    0.0
+   ],
+   "armR>legR": [
+    3,
+    306,
+    0.0
+   ],
+   "legL>legR": [
+    29,
+    372,
+    0.12
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   78
+  ],
+  "codo": [
+   17,
+   52
+  ],
+  "acel_g": {
+   "Hips": [
+    0.5,
+    713
+   ],
+   "Head": [
+    0.7,
+    91
+   ],
+   "LeftHand": [
+    4.4,
+    201
+   ],
+   "RightHand": [
+    6.8,
+    485
+   ],
+   "LeftFoot": [
+    13.1,
+    210
+   ],
+   "RightFoot": [
+    13.8,
+    599
+   ]
+  },
+  "tiron_giro_grados": [
+   4.4,
+   "RightFoot",
+   599
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.76,
+   156
+  ]
+ },
+ "Capsule_Sad_Pace_Line_Start": {
+  "empieza": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Pace_Line",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 2.35,
+  "entra_piso_mm": [
+   1.4,
+   268
+  ],
+  "flota_mm": [
+   1.2,
+   255
+  ],
+  "desliza_mm_cuadro": [
+   8.02,
+   155
+  ],
+  "coleta_radio_m": 0.462,
+  "radio_max_m": [
+   0.64,
+   282
+  ],
+  "alto_max_m": 1.64,
+  "roces_mm": {
+   "armL>legL": [
+    4,
+    168,
+    0.0
+   ],
+   "legL>legR": [
+    27,
+    198,
+    0.35
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   78
+  ],
+  "codo": [
+   13,
+   38
+  ],
+  "acel_g": {
+   "Hips": [
+    0.5,
+    259
+   ],
+   "Head": [
+    0.6,
+    256
+   ],
+   "LeftHand": [
+    3.3,
+    250
+   ],
+   "RightHand": [
+    8.9,
+    109
+   ],
+   "LeftFoot": [
+    9.9,
+    259
+   ],
+   "RightFoot": [
+    6.5,
+    255
+   ]
+  },
+  "tiron_giro_grados": [
+   2.8,
+   "LeftFoot",
+   259
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.04,
+   252
+  ]
+ },
+ "Capsule_Sad_Pace_Line_Stop": {
+  "empieza": [
+   "Capsule_Sad_Pace_Line",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro -180.0"
+  ],
+  "s": 3.23,
+  "entra_piso_mm": [
+   -0.3,
+   13
+  ],
+  "flota_mm": [
+   1.0,
+   26
+  ],
+  "desliza_mm_cuadro": [
+   7.93,
+   16
+  ],
+  "coleta_radio_m": 0.663,
+  "radio_max_m": [
+   0.935,
+   58
+  ],
+  "alto_max_m": 1.64,
+  "roces_mm": {
+   "armL>legL": [
+    6,
+    96,
+    0.0
+   ],
+   "armR>legR": [
+    11,
+    12,
+    0.02
+   ],
+   "legL>legR": [
+    37,
+    66,
+    0.18
+   ],
+   "brazo>cuerpo": [
+    11,
+    12,
+    0.02
+   ]
+  },
+  "rodilla": [
+   18,
+   77
+  ],
+  "codo": [
+   13,
+   52
+  ],
+  "acel_g": {
+   "Hips": [
+    0.4,
+    25
+   ],
+   "Head": [
+    0.8,
+    77
+   ],
+   "LeftHand": [
+    4.0,
+    174
+   ],
+   "RightHand": [
+    1.4,
+    92
+   ],
+   "LeftFoot": [
+    9.5,
+    214
+   ],
+   "RightFoot": [
+    5.2,
+    34
+   ]
+  },
+  "tiron_giro_grados": [
+   2.8,
+   "LeftFoot",
+   214
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.31,
+   289
+  ]
+ },
+ "Capsule_Sad_Pace_R": {
+  "empieza": [
+   "Capsule_Sad_Pace_R",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Pace_R",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 9.0,
+  "entra_piso_mm": [
+   2.0,
+   1059
+  ],
+  "flota_mm": [
+   2.7,
+   779
+  ],
+  "desliza_mm_cuadro": [
+   7.31,
+   1050
+  ],
+  "coleta_radio_m": 0.709,
+  "radio_max_m": [
+   0.915,
+   247
+  ],
+  "alto_max_m": 1.61,
+  "roces_mm": {
+   "armL>legL": [
+    5,
+    186,
+    0.0
+   ],
+   "armR>legR": [
+    4,
+    570,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    7,
+    66,
+    0.0
+   ]
+  },
+  "rodilla": [
+   20,
+   71
+  ],
+  "codo": [
+   14,
+   47
+  ],
+  "acel_g": {
+   "Hips": [
+    0.5,
+    822
+   ],
+   "Head": [
+    0.5,
+    822
+   ],
+   "LeftHand": [
+    1.5,
+    1009
+   ],
+   "RightHand": [
+    3.1,
+    927
+   ],
+   "LeftFoot": [
+    4.8,
+    270
+   ],
+   "RightFoot": [
+    5.7,
+    1060
+   ]
+  },
+  "tiron_giro_grados": [
+   1.7,
+   "RightToes",
+   249
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.26,
+   246
+  ]
+ },
+ "Capsule_Sad_Pace_R_Start": {
+  "empieza": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro -139.23"
+  ],
+  "termina": [
+   "Capsule_Sad_Pace_R",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 4.54,
+  "entra_piso_mm": [
+   1.5,
+   543
+  ],
+  "flota_mm": [
+   2.7,
+   270
+  ],
+  "desliza_mm_cuadro": [
+   7.67,
+   198
+  ],
+  "coleta_radio_m": 0.703,
+  "radio_max_m": [
+   0.905,
+   509
+  ],
+  "alto_max_m": 1.64,
+  "roces_mm": {
+   "armL>legL": [
+    6,
+    210,
+    0.0
+   ],
+   "armR>legR": [
+    6,
+    156,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    5,
+    186,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   73
+  ],
+  "codo": [
+   13,
+   43
+  ],
+  "acel_g": {
+   "Hips": [
+    0.5,
+    521
+   ],
+   "Head": [
+    0.6,
+    521
+   ],
+   "LeftHand": [
+    1.5,
+    494
+   ],
+   "RightHand": [
+    1.7,
+    189
+   ],
+   "LeftFoot": [
+    4.7,
+    424
+   ],
+   "RightFoot": [
+    4.7,
+    519
+   ]
+  },
+  "tiron_giro_grados": [
+   1.9,
+   "RightToes",
+   518
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.94,
+   162
+  ]
+ },
+ "Capsule_Sad_Pace_R_Stop": {
+  "empieza": [
+   "Capsule_Sad_Pace_R",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro -139.23"
+  ],
+  "s": 2.99,
+  "entra_piso_mm": [
+   1.8,
+   237
+  ],
+  "flota_mm": [
+   1.5,
+   157
+  ],
+  "desliza_mm_cuadro": [
+   5.91,
+   296
+  ],
+  "coleta_radio_m": 0.609,
+  "radio_max_m": [
+   0.853,
+   0
+  ],
+  "alto_max_m": 1.64,
+  "roces_mm": {
+   "armR>legR": [
+    9,
+    234,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    4,
+    234,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   70
+  ],
+  "codo": [
+   13,
+   43
+  ],
+  "acel_g": {
+   "Hips": [
+    0.4,
+    265
+   ],
+   "Head": [
+    0.5,
+    275
+   ],
+   "LeftHand": [
+    1.9,
+    152
+   ],
+   "RightHand": [
+    6.0,
+    233
+   ],
+   "LeftFoot": [
+    5.2,
+    298
+   ],
+   "RightFoot": [
+    4.1,
+    238
+   ]
+  },
+  "tiron_giro_grados": [
+   1.8,
+   "RightToes",
+   239
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.51,
+   255
+  ]
+ },
+ "Capsule_Sad_Sit_Down": {
+  "empieza": [
+   "Idle",
+   0.0,
+   0.001,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 5.17,
+  "entra_piso_mm": [
+   5.5,
+   491
+  ],
+  "flota_mm": [
+   1.0,
+   18
+  ],
+  "desliza_mm_cuadro": [
+   6.74,
+   419
+  ],
+  "coleta_radio_m": 0.706,
+  "radio_max_m": [
+   0.746,
+   357
+  ],
+  "alto_max_m": 1.69,
+  "roces_mm": {
+   "armL>legL": [
+    10,
+    168,
+    0.0
+   ],
+   "armR>legR": [
+    12,
+    468,
+    0.01
+   ],
+   "brazo>cuerpo": [
+    6,
+    468,
+    0.0
+   ]
+  },
+  "rodilla": [
+   14,
+   154
+  ],
+  "codo": [
+   13,
+   114
+  ],
+  "acel_g": {
+   "Hips": [
+    0.9,
+    525
+   ],
+   "Head": [
+    1.0,
+    49
+   ],
+   "LeftHand": [
+    3.9,
+    253
+   ],
+   "RightHand": [
+    6.0,
+    487
+   ],
+   "LeftFoot": [
+    4.1,
+    419
+   ],
+   "RightFoot": [
+    3.4,
+    486
+   ]
+  },
+  "tiron_giro_grados": [
+   2.8,
+   "LeftToes",
+   417
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handL",
+    "floor",
+    -0.7,
+    -0.5,
+    -0.4
+   ],
+   [
+    "seat",
+    "floor",
+    -5.300000190734863,
+    5.400000095367432
+   ],
+   [
+    "foreL",
+    "legs",
+    -1.2,
+    -1.1,
+    -1.0
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 2.69,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.94,
+   538
+  ]
+ },
+ "Capsule_Sad_Sit_Down_Sad": {
+  "empieza": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 5.17,
+  "entra_piso_mm": [
+   5.5,
+   491
+  ],
+  "flota_mm": [
+   1.0,
+   5
+  ],
+  "desliza_mm_cuadro": [
+   6.74,
+   419
+  ],
+  "coleta_radio_m": 0.706,
+  "radio_max_m": [
+   0.746,
+   357
+  ],
+  "alto_max_m": 1.64,
+  "roces_mm": {
+   "armL>legL": [
+    10,
+    168,
+    0.0
+   ],
+   "armR>legR": [
+    12,
+    468,
+    0.01
+   ],
+   "brazo>cuerpo": [
+    6,
+    468,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   154
+  ],
+  "codo": [
+   13,
+   114
+  ],
+  "acel_g": {
+   "Hips": [
+    0.9,
+    525
+   ],
+   "Head": [
+    0.9,
+    525
+   ],
+   "LeftHand": [
+    3.9,
+    253
+   ],
+   "RightHand": [
+    6.0,
+    487
+   ],
+   "LeftFoot": [
+    4.1,
+    419
+   ],
+   "RightFoot": [
+    3.4,
+    486
+   ]
+  },
+  "tiron_giro_grados": [
+   2.8,
+   "LeftToes",
+   417
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handL",
+    "floor",
+    -0.7,
+    -0.5,
+    -0.4
+   ],
+   [
+    "seat",
+    "floor",
+    -5.300000190734863,
+    5.400000095367432
+   ],
+   [
+    "foreL",
+    "legs",
+    -1.2,
+    -1.1,
+    -1.0
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 2.69,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.94,
+   538
+  ]
+ },
+ "Capsule_Sad_Sit_Glass_Idle": {
+  "empieza": [
+   "Capsule_Sad_Sit_Glass_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Glass_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 10.0,
+  "entra_piso_mm": [
+   5.1,
+   528
+  ],
+  "flota_mm": [
+   -4.5,
+   776
+  ],
+  "desliza_mm_cuadro": [
+   0.05,
+   1067
+  ],
+  "coleta_radio_m": 1.025,
+  "radio_max_m": [
+   1.004,
+   1085
+  ],
+  "alto_max_m": 0.89,
+  "roces_mm": {
+   "armL>legL": [
+    6,
+    954,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   102,
+   120
+  ],
+  "codo": [
+   23,
+   77
+  ],
+  "acel_g": {
+   "Hips": [
+    0.2,
+    1088
+   ],
+   "Head": [
+    0.2,
+    1015
+   ],
+   "LeftHand": [
+    0.2,
+    1155
+   ],
+   "RightHand": [
+    0.3,
+    1123
+   ],
+   "LeftFoot": [
+    0.0,
+    487
+   ],
+   "RightFoot": [
+    0.0,
+    1088
+   ]
+  },
+  "tiron_giro_grados": [
+   0.3,
+   "Neck",
+   1180
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "foreL",
+    "legL",
+    -1.4,
+    -0.7,
+    1.6
+   ],
+   [
+    "foreR",
+    "legR",
+    -1.1,
+    -0.2,
+    0.6
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 0.6,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.0,
+   1066
+  ]
+ },
+ "Capsule_Sad_Sit_Hold_Head": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 8.49,
+  "entra_piso_mm": [
+   4.6,
+   673
+  ],
+  "flota_mm": [
+   -4.6,
+   0
+  ],
+  "desliza_mm_cuadro": [
+   0.0,
+   769
+  ],
+  "coleta_radio_m": 0.274,
+  "radio_max_m": [
+   0.636,
+   260
+  ],
+  "alto_max_m": 0.89,
+  "roces_mm": {
+   "armL>armR": [
+    9,
+    36,
+    0.0
+   ],
+   "armR>legR": [
+    4,
+    48,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    45,
+    600,
+    0.15
+   ]
+  },
+  "rodilla": [
+   111,
+   122
+  ],
+  "codo": [
+   93,
+   137
+  ],
+  "acel_g": {
+   "Hips": [
+    0.0,
+    906
+   ],
+   "Head": [
+    1.1,
+    880
+   ],
+   "LeftHand": [
+    2.0,
+    632
+   ],
+   "RightHand": [
+    1.9,
+    632
+   ],
+   "LeftFoot": [
+    0.0,
+    1008
+   ],
+   "RightFoot": [
+    0.0,
+    906
+   ]
+  },
+  "tiron_giro_grados": [
+   0.5,
+   "WeaponSocket_L",
+   648
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handL",
+    "head",
+    -6.9,
+    -1.5,
+    4.5
+   ],
+   [
+    "handR",
+    "head",
+    -10.2,
+    -1.5,
+    0.5
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 0.01,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.0,
+   768
+  ]
+ },
+ "Capsule_Sad_Sit_Idle": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 11.0,
+  "entra_piso_mm": [
+   4.6,
+   1038
+  ],
+  "flota_mm": [
+   -4.6,
+   530
+  ],
+  "desliza_mm_cuadro": [
+   0.0,
+   1278
+  ],
+  "coleta_radio_m": 0.154,
+  "radio_max_m": [
+   0.636,
+   0
+  ],
+  "alto_max_m": 0.88,
+  "roces_mm": {
+   "armL>legL": [
+    3,
+    840,
+    0.0
+   ],
+   "armR>legR": [
+    7,
+    546,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    8,
+    486,
+    0.0
+   ]
+  },
+  "rodilla": [
+   111,
+   122
+  ],
+  "codo": [
+   89,
+   125
+  ],
+  "acel_g": {
+   "Hips": [
+    0.0,
+    1250
+   ],
+   "Head": [
+    0.2,
+    650
+   ],
+   "LeftHand": [
+    0.4,
+    163
+   ],
+   "RightHand": [
+    0.0,
+    1297
+   ],
+   "LeftFoot": [
+    0.0,
+    537
+   ],
+   "RightFoot": [
+    0.0,
+    1250
+   ]
+  },
+  "tiron_giro_grados": [
+   0.5,
+   "Head",
+   632
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "foreL",
+    "legL",
+    -1.7,
+    -0.6,
+    1.0
+   ],
+   [
+    "foreR",
+    "legR",
+    -1.8,
+    -1.3,
+    -0.6
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 0.0,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.0,
+   1272
+  ]
+ },
+ "Capsule_Sad_Sit_Look_Out": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 7.83,
+  "entra_piso_mm": [
+   4.7,
+   739
+  ],
+  "flota_mm": [
+   -4.6,
+   0
+  ],
+  "desliza_mm_cuadro": [
+   0.04,
+   929
+  ],
+  "coleta_radio_m": 0.184,
+  "radio_max_m": [
+   0.636,
+   925
+  ],
+  "alto_max_m": 0.91,
+  "roces_mm": {
+   "armL>legL": [
+    9,
+    864,
+    0.0
+   ],
+   "armR>legR": [
+    11,
+    336,
+    0.02
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   111,
+   122
+  ],
+  "codo": [
+   70,
+   125
+  ],
+  "acel_g": {
+   "Hips": [
+    0.1,
+    16
+   ],
+   "Head": [
+    1.3,
+    775
+   ],
+   "LeftHand": [
+    1.1,
+    781
+   ],
+   "RightHand": [
+    0.5,
+    345
+   ],
+   "LeftFoot": [
+    0.0,
+    929
+   ],
+   "RightFoot": [
+    0.0,
+    936
+   ]
+  },
+  "tiron_giro_grados": [
+   0.3,
+   "Head",
+   632
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "foreL",
+    "legL",
+    -3.1,
+    -1.4,
+    4.8
+   ],
+   [
+    "foreR",
+    "legR",
+    -13.1,
+    -2.3,
+    4.3
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 0.01,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.0,
+   931
+  ]
+ },
+ "Capsule_Sad_Sit_Shift_Legs": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 7.49,
+  "entra_piso_mm": [
+   4.7,
+   109
+  ],
+  "flota_mm": [
+   -1.3,
+   697
+  ],
+  "desliza_mm_cuadro": [
+   1.08,
+   180
+  ],
+  "coleta_radio_m": 0.196,
+  "radio_max_m": [
+   0.858,
+   188
+  ],
+  "alto_max_m": 0.89,
+  "roces_mm": {
+   "armL>legL": [
+    5,
+    690,
+    0.0
+   ],
+   "armR>legR": [
+    5,
+    486,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    7,
+    252,
+    0.0
+   ]
+  },
+  "rodilla": [
+   63,
+   122
+  ],
+  "codo": [
+   76,
+   131
+  ],
+  "acel_g": {
+   "Hips": [
+    0.2,
+    150
+   ],
+   "Head": [
+    0.2,
+    150
+   ],
+   "LeftHand": [
+    1.8,
+    621
+   ],
+   "RightHand": [
+    0.5,
+    335
+   ],
+   "LeftFoot": [
+    0.5,
+    115
+   ],
+   "RightFoot": [
+    0.4,
+    734
+   ]
+  },
+  "tiron_giro_grados": [
+   0.3,
+   "Head",
+   632
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handL",
+    "legL",
+    -10.0,
+    -0.9,
+    4.0
+   ],
+   [
+    "foreR",
+    "legR",
+    -13.4,
+    -2.2,
+    -0.5
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 0.3,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.59,
+   720
+  ]
+ },
+ "Capsule_Sad_Sit_Sigh": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 6.33,
+  "entra_piso_mm": [
+   4.8,
+   540
+  ],
+  "flota_mm": [
+   -4.6,
+   348
+  ],
+  "desliza_mm_cuadro": [
+   0.05,
+   749
+  ],
+  "coleta_radio_m": 0.332,
+  "radio_max_m": [
+   0.636,
+   534
+  ],
+  "alto_max_m": 0.93,
+  "roces_mm": {
+   "armR>legR": [
+    10,
+    390,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   111,
+   122
+  ],
+  "codo": [
+   59,
+   136
+  ],
+  "acel_g": {
+   "Hips": [
+    0.1,
+    4
+   ],
+   "Head": [
+    0.1,
+    688
+   ],
+   "LeftHand": [
+    0.2,
+    171
+   ],
+   "RightHand": [
+    0.4,
+    393
+   ],
+   "LeftFoot": [
+    0.0,
+    749
+   ],
+   "RightFoot": [
+    0.0,
+    4
+   ]
+  },
+  "tiron_giro_grados": [
+   0.2,
+   "Head",
+   632
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "foreL",
+    "legL",
+    -5.7,
+    -2.4,
+    0.3
+   ],
+   [
+    "foreR",
+    "legR",
+    -13.2,
+    -1.4,
+    0.3
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 0.03,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.0,
+   752
+  ]
+ },
+ "Capsule_Sad_Sit_Sob": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 8.16,
+  "entra_piso_mm": [
+   4.7,
+   886
+  ],
+  "flota_mm": [
+   -4.6,
+   1
+  ],
+  "desliza_mm_cuadro": [
+   0.04,
+   969
+  ],
+  "coleta_radio_m": 0.218,
+  "radio_max_m": [
+   0.636,
+   872
+  ],
+  "alto_max_m": 0.91,
+  "roces_mm": {
+   "armL>armR": [
+    25,
+    78,
+    0.07
+   ],
+   "armL>legL": [
+    32,
+    696,
+    0.65
+   ],
+   "armR>legR": [
+    5,
+    966,
+    0.0
+   ],
+   "armL>legR": [
+    15,
+    324,
+    0.46
+   ],
+   "brazo>cuerpo": [
+    14,
+    726,
+    0.4
+   ]
+  },
+  "rodilla": [
+   111,
+   122
+  ],
+  "codo": [
+   46,
+   114
+  ],
+  "acel_g": {
+   "Hips": [
+    0.1,
+    4
+   ],
+   "Head": [
+    2.4,
+    778
+   ],
+   "LeftHand": [
+    0.9,
+    511
+   ],
+   "RightHand": [
+    2.6,
+    85
+   ],
+   "LeftFoot": [
+    0.0,
+    969
+   ],
+   "RightFoot": [
+    0.0,
+    4
+   ]
+  },
+  "tiron_giro_grados": [
+   0.6,
+   "Head",
+   639
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "foreL",
+    "legs",
+    -4.7,
+    -1.6,
+    -0.8
+   ],
+   [
+    "foreR",
+    "armL",
+    9.0,
+    18.4,
+    27.4
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 0.05,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.0,
+   971
+  ]
+ },
+ "Capsule_Sad_Sit_Touch_Floor": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 7.33,
+  "entra_piso_mm": [
+   4.7,
+   524
+  ],
+  "flota_mm": [
+   -4.6,
+   0
+  ],
+  "desliza_mm_cuadro": [
+   0.04,
+   869
+  ],
+  "coleta_radio_m": 0.152,
+  "radio_max_m": [
+   0.636,
+   865
+  ],
+  "alto_max_m": 0.88,
+  "roces_mm": {
+   "armR>legR": [
+    9,
+    84,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    5,
+    696,
+    0.0
+   ]
+  },
+  "rodilla": [
+   111,
+   122
+  ],
+  "codo": [
+   24,
+   131
+  ],
+  "acel_g": {
+   "Hips": [
+    0.1,
+    863
+   ],
+   "Head": [
+    0.2,
+    700
+   ],
+   "LeftHand": [
+    0.2,
+    69
+   ],
+   "RightHand": [
+    1.0,
+    121
+   ],
+   "LeftFoot": [
+    0.0,
+    869
+   ],
+   "RightFoot": [
+    0.0,
+    876
+   ]
+  },
+  "tiron_giro_grados": [
+   0.3,
+   "Head",
+   632
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handR",
+    "floor",
+    -0.6,
+    -0.5,
+    -0.4
+   ],
+   [
+    "foreL",
+    "legL",
+    -5.2,
+    -2.7,
+    -0.2
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 0.01,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.0,
+   871
+  ]
+ },
+ "Capsule_Sad_Sit_Wipe_Face": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 5.99,
+  "entra_piso_mm": [
+   4.7,
+   158
+  ],
+  "flota_mm": [
+   -4.6,
+   0
+  ],
+  "desliza_mm_cuadro": [
+   0.04,
+   709
+  ],
+  "coleta_radio_m": 0.214,
+  "radio_max_m": [
+   0.636,
+   14
+  ],
+  "alto_max_m": 0.88,
+  "roces_mm": {
+   "armR>legR": [
+    21,
+    480,
+    0.14
+   ],
+   "brazo>cuerpo": [
+    10,
+    450,
+    0.01
+   ]
+  },
+  "rodilla": [
+   111,
+   122
+  ],
+  "codo": [
+   92,
+   139
+  ],
+  "acel_g": {
+   "Hips": [
+    0.1,
+    4
+   ],
+   "Head": [
+    0.8,
+    543
+   ],
+   "LeftHand": [
+    0.5,
+    245
+   ],
+   "RightHand": [
+    1.6,
+    100
+   ],
+   "LeftFoot": [
+    0.0,
+    709
+   ],
+   "RightFoot": [
+    0.0,
+    3
+   ]
+  },
+  "tiron_giro_grados": [
+   0.5,
+   "RightHand",
+   276
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "foreL",
+    "legL",
+    -2.1,
+    -1.4,
+    2.0
+   ],
+   [
+    "handR",
+    "head",
+    -10.9,
+    -1.4,
+    0.7
+   ],
+   [
+    "handR",
+    "head",
+    -1.8,
+    -1.2,
+    -0.9
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 0.0,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.0,
+   711
+  ]
+ },
+ "Capsule_Sad_Stand_Enter": {
+  "empieza": [
+   "Idle",
+   0.0,
+   0.001,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 1.57,
+  "entra_piso_mm": [
+   0.0,
+   0
+  ],
+  "flota_mm": [
+   1.0,
+   105
+  ],
+  "desliza_mm_cuadro": [
+   0.18,
+   7
+  ],
+  "coleta_radio_m": 0.188,
+  "radio_max_m": [
+   0.397,
+   21
+  ],
+  "alto_max_m": 1.7,
+  "roces_mm": {
+   "armL>legL": [
+    5,
+    132,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    6,
+    102,
+    0.0
+   ]
+  },
+  "rodilla": [
+   14,
+   33
+  ],
+  "codo": [
+   13,
+   16
+  ],
+  "acel_g": {
+   "Hips": [
+    0.0,
+    29
+   ],
+   "Head": [
+    0.2,
+    188
+   ],
+   "LeftHand": [
+    0.2,
+    188
+   ],
+   "RightHand": [
+    0.2,
+    188
+   ],
+   "LeftFoot": [
+    0.3,
+    13
+   ],
+   "RightFoot": [
+    0.3,
+    13
+   ]
+  },
+  "tiron_giro_grados": [
+   0.1,
+   "LeftUpperLeg",
+   3
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.07,
+   8
+  ]
+ },
+ "Capsule_Sad_Stand_Exit": {
+  "empieza": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Idle",
+   0.0,
+   0.001,
+   "giro -0.0"
+  ],
+  "s": 1.24,
+  "entra_piso_mm": [
+   0.0,
+   149
+  ],
+  "flota_mm": [
+   1.0,
+   16
+  ],
+  "desliza_mm_cuadro": [
+   0.17,
+   140
+  ],
+  "coleta_radio_m": 0.196,
+  "radio_max_m": [
+   0.419,
+   101
+  ],
+  "alto_max_m": 1.69,
+  "roces_mm": {
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   14,
+   33
+  ],
+  "codo": [
+   13,
+   16
+  ],
+  "acel_g": {
+   "Hips": [
+    0.1,
+    23
+   ],
+   "Head": [
+    0.2,
+    78
+   ],
+   "LeftHand": [
+    0.2,
+    78
+   ],
+   "RightHand": [
+    0.1,
+    117
+   ],
+   "LeftFoot": [
+    0.3,
+    136
+   ],
+   "RightFoot": [
+    0.3,
+    136
+   ]
+  },
+  "tiron_giro_grados": [
+   0.1,
+   "LeftUpperLeg",
+   146
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.08,
+   140
+  ]
+ },
+ "Capsule_Sad_Stand_Idle": {
+  "empieza": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 8.33,
+  "entra_piso_mm": [
+   -0.9,
+   747
+  ],
+  "flota_mm": [
+   1.0,
+   976
+  ],
+  "desliza_mm_cuadro": [
+   0.05,
+   972
+  ],
+  "coleta_radio_m": 0.116,
+  "radio_max_m": [
+   0.416,
+   181
+  ],
+  "alto_max_m": 1.65,
+  "roces_mm": {
+   "armR>legR": [
+    19,
+    798,
+    0.01
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   34
+  ],
+  "codo": [
+   11,
+   18
+  ],
+  "acel_g": {
+   "Hips": [
+    0.3,
+    987
+   ],
+   "Head": [
+    0.2,
+    412
+   ],
+   "LeftHand": [
+    1.9,
+    503
+   ],
+   "RightHand": [
+    1.9,
+    247
+   ],
+   "LeftFoot": [
+    0.0,
+    992
+   ],
+   "RightFoot": [
+    0.0,
+    992
+   ]
+  },
+  "tiron_giro_grados": [
+   0.9,
+   "RightUpperArm",
+   503
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.03,
+   971
+  ]
+ },
+ "Capsule_Sad_Stand_Look_Out": {
+  "empieza": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 5.99,
+  "entra_piso_mm": [
+   -0.9,
+   638
+  ],
+  "flota_mm": [
+   1.0,
+   75
+  ],
+  "desliza_mm_cuadro": [
+   0.05,
+   689
+  ],
+  "coleta_radio_m": 0.214,
+  "radio_max_m": [
+   0.486,
+   249
+  ],
+  "alto_max_m": 1.71,
+  "roces_mm": {
+   "armR>legR": [
+    48,
+    384,
+    0.05
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   37
+  ],
+  "codo": [
+   13,
+   33
+  ],
+  "acel_g": {
+   "Hips": [
+    0.4,
+    22
+   ],
+   "Head": [
+    0.5,
+    22
+   ],
+   "LeftHand": [
+    0.8,
+    7
+   ],
+   "RightHand": [
+    0.5,
+    187
+   ],
+   "LeftFoot": [
+    0.0,
+    684
+   ],
+   "RightFoot": [
+    0.0,
+    5
+   ]
+  },
+  "tiron_giro_grados": [
+   0.2,
+   "Head",
+   27
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [],
+  "cola_desliza_mm_cuadro": null,
+  "bucle": true,
+  "pie_apoyado_desliza_mm_cuadro": [
+   0.04,
+   689
+  ]
+ },
+ "Capsule_Sad_Stand_Up": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Idle",
+   0.0,
+   0.001,
+   "giro 0.0"
+  ],
+  "s": 3.92,
+  "entra_piso_mm": [
+   5.9,
+   150
+  ],
+  "flota_mm": [
+   1.0,
+   439
+  ],
+  "desliza_mm_cuadro": [
+   6.28,
+   161
+  ],
+  "coleta_radio_m": 0.507,
+  "radio_max_m": [
+   0.687,
+   362
+  ],
+  "alto_max_m": 1.69,
+  "roces_mm": {
+   "armL>armR": [
+    7,
+    30,
+    0.0
+   ],
+   "armL>legL": [
+    5,
+    96,
+    0.0
+   ],
+   "armR>legR": [
+    7,
+    60,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   14,
+   157
+  ],
+  "codo": [
+   13,
+   144
+  ],
+  "acel_g": {
+   "Hips": [
+    2.1,
+    155
+   ],
+   "Head": [
+    2.1,
+    155
+   ],
+   "LeftHand": [
+    6.6,
+    113
+   ],
+   "RightHand": [
+    7.8,
+    150
+   ],
+   "LeftFoot": [
+    6.1,
+    164
+   ],
+   "RightFoot": [
+    5.5,
+    88
+   ]
+  },
+  "tiron_giro_grados": [
+   7.3,
+   "RightLowerArm",
+   181
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handR",
+    "floor",
+    -0.5,
+    -0.5,
+    -0.4
+   ],
+   [
+    "seat",
+    "floor",
+    -5.400000095367432,
+    2.700000047683716
+   ],
+   [
+    "handL",
+    "legL",
+    -9.4,
+    -1.5,
+    -0.1
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 1.84,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.18,
+   57
+  ]
+ },
+ "Capsule_Sad_Stand_Up_Sad": {
+  "empieza": [
+   "Capsule_Sad_Sit_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "termina": [
+   "Capsule_Sad_Stand_Idle",
+   0.0,
+   0.0,
+   "giro 0.0"
+  ],
+  "s": 3.92,
+  "entra_piso_mm": [
+   5.9,
+   150
+  ],
+  "flota_mm": [
+   1.0,
+   74
+  ],
+  "desliza_mm_cuadro": [
+   6.28,
+   161
+  ],
+  "coleta_radio_m": 0.521,
+  "radio_max_m": [
+   0.694,
+   367
+  ],
+  "alto_max_m": 1.64,
+  "roces_mm": {
+   "armL>armR": [
+    7,
+    30,
+    0.0
+   ],
+   "armL>legL": [
+    5,
+    96,
+    0.0
+   ],
+   "armR>legR": [
+    7,
+    60,
+    0.0
+   ],
+   "brazo>cuerpo": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  "rodilla": [
+   18,
+   157
+  ],
+  "codo": [
+   13,
+   144
+  ],
+  "acel_g": {
+   "Hips": [
+    2.1,
+    155
+   ],
+   "Head": [
+    2.1,
+    155
+   ],
+   "LeftHand": [
+    6.6,
+    113
+   ],
+   "RightHand": [
+    7.8,
+    150
+   ],
+   "LeftFoot": [
+    6.1,
+    164
+   ],
+   "RightFoot": [
+    5.5,
+    88
+   ]
+  },
+  "tiron_giro_grados": [
+   7.3,
+   "RightLowerArm",
+   181
+  ],
+  "contacto_mm_min_med_max (+ dentro)": [
+   [
+    "handR",
+    "floor",
+    -0.5,
+    -0.5,
+    -0.4
+   ],
+   [
+    "seat",
+    "floor",
+    -5.400000095367432,
+    2.700000047683716
+   ],
+   [
+    "handL",
+    "legL",
+    -7.7,
+    -1.5,
+    -0.1
+   ]
+  ],
+  "cola_desliza_mm_cuadro": 1.84,
+  "bucle": false,
+  "pie_apoyado_desliza_mm_cuadro": [
+   1.18,
+   57
+  ]
+ }
+}

@@ -1,0 +1,6389 @@
+{
+ "capsula": {
+  "radio_m": 1.0,
+  "alto_m": 2.3,
+  "centro": [
+   0,
+   0
+  ],
+  "punto_vidrio": [
+   0,
+   -0.48
+  ],
+  "nota": "cap0 = (x, y, giro en grados) del Root dentro de la cápsula al empezar; ejes Blender, mira a -Y, izquierda = +X"
+ },
+ "sorteo": {
+  "resignada_sentada": {
+   "base": "Capsule_Sad_Sit_Idle",
+   "espera_s": [
+    6,
+    14
+   ],
+   "variantes": {
+    "Capsule_Sad_Sit_Look_Out": 3,
+    "Capsule_Sad_Sit_Sigh": 3,
+    "Capsule_Sad_Sit_Hold_Head": 2,
+    "Capsule_Sad_Sit_Sob": 2,
+    "Capsule_Sad_Sit_Wipe_Face": 2,
+    "Capsule_Sad_Sit_Shift_Legs": 2,
+    "Capsule_Sad_Sit_Touch_Floor": 2
+   }
+  },
+  "resignada_parada": {
+   "base": "Capsule_Sad_Stand_Idle",
+   "espera_s": [
+    4,
+    9
+   ],
+   "variantes": {
+    "Capsule_Sad_Stand_Look_Out": 2,
+    "Capsule_Sad_Pace_L": 2,
+    "Capsule_Sad_Pace_R": 2,
+    "Capsule_Sad_Pace_Line": 1,
+    "Capsule_Sad_Sit_Down_Sad": 2
+   }
+  },
+  "inquieta": {
+   "base": "Capsule_Rest_Idle",
+   "espera_s": [
+    2,
+    6
+   ],
+   "variantes": {
+    "Capsule_Rest_Neck": 2,
+    "Capsule_Rest_Mouth": 3,
+    "Capsule_Rest_Leg": 2,
+    "Capsule_Rest_Look_Up": 2,
+    "Capsule_Rest_Hug": 2,
+    "Capsule_Rest_Startle": 1,
+    "Capsule_Rest_Crouch": 1,
+    "Capsule_Rest_Turn_L": 1,
+    "Capsule_Rest_Turn_R": 1,
+    "Capsule_Rest_Pace": 3,
+    "Capsule_Rest_Pace_Tight": 3
+   }
+  },
+  "regla": "no repetir ninguna de las dos últimas; a cada una que sale, peso 0 dos turnos y después vuelve de a un tercio; velocidad al azar 0,94 a 1,06; Startle como mucho una vez por minuto; Wipe_Face con peso 6 justo después de Sob",
+  "desesperada": {
+   "punos": {
+    "Capsule_Desp_Fists_Both": 3,
+    "Capsule_Desp_Fists_Alt": 3,
+    "Capsule_Desp_Hammer_R": 3,
+    "Capsule_Desp_Hammer_L": 3,
+    "Capsule_Desp_Palms": 3
+   },
+   "cuerpo": {
+    "Capsule_Desp_Elbow": 1.5,
+    "Capsule_Desp_Shoulder": 1.5,
+    "Capsule_Desp_Push": 2
+   },
+   "piernas": {
+    "Capsule_Desp_Kick_Front": 2,
+    "Capsule_Desp_Kick_Side": 1.5,
+    "Capsule_Desp_Knee": 1.5
+   },
+   "pausa": {
+    "Capsule_Desp_Idle": 1,
+    "Capsule_Desp_Search": 1.5,
+    "Capsule_Desp_Surrender": 0.5,
+    "Capsule_Desp_Scream": 2,
+    "Capsule_Desp_Retreat": 0.7,
+    "Capsule_Desp_Back": 0.7
+   }
+  }
+ },
+ "desesperada": {
+  "Capsule_Desp_Back": {
+   "segundos": 6.658,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "se da vuelta, golpea el vidrio de atrás y vuelve",
+   "captura": "Turn_Left_180, Walk y Turn_Right_180 ya hechos (CMU); golpes 56_08 cuadro 580 y 80_71 cuadro 834; pisadas puestas a mano",
+   "a_mano": [
+    "pisadas y camino de la pelvis",
+    "apoyos"
+   ],
+   "contactos": [
+    {
+     "s": 1.717,
+     "hasta": 1.85,
+     "parte": "palma derecha",
+     "punto": [
+      0.17,
+      1.465,
+      1.46
+     ],
+     "fuerza": 0.35
+    },
+    {
+     "s": 1.85,
+     "hasta": 2.083,
+     "parte": "palma izquierda",
+     "punto": [
+      -0.165,
+      1.466,
+      1.43
+     ],
+     "fuerza": 0.4
+    },
+    {
+     "s": 2.183,
+     "hasta": 2.208,
+     "parte": "canto del puño derecha",
+     "punto": [
+      0.14,
+      1.47,
+      1.5
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 2.75,
+     "hasta": 2.783,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      -0.12,
+      1.473,
+      1.46
+     ],
+     "fuerza": 0.8
+    },
+    {
+     "s": 2.767,
+     "hasta": 2.8,
+     "parte": "canto del puño derecha",
+     "punto": [
+      0.08,
+      1.477,
+      1.49
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 3.067,
+     "hasta": 3.667,
+     "parte": "palma izquierda",
+     "punto": [
+      -0.2,
+      1.46,
+      1.4
+     ],
+     "fuerza": 0.15
+    },
+    {
+     "s": 3.133,
+     "hasta": 3.533,
+     "parte": "palma derecha",
+     "punto": [
+      0.16,
+      1.467,
+      1.5
+     ],
+     "fuerza": 0.15
+    },
+    {
+     "s": 5.433,
+     "hasta": 5.6,
+     "parte": "palma izquierda",
+     "punto": [
+      0.22,
+      -0.495,
+      1.37
+     ],
+     "fuerza": 0.45
+    },
+    {
+     "s": 5.533,
+     "hasta": 6.658,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.5
+    },
+    {
+     "s": 5.967,
+     "hasta": 6.658,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.3,
+     "alarma"
+    ],
+    [
+     1.6,
+     "miedo"
+    ],
+    [
+     2.0,
+     "esfuerzo"
+    ],
+    [
+     2.2,
+     "grito"
+    ],
+    [
+     2.75,
+     "grito"
+    ],
+    [
+     3.1,
+     "angustia, escucha"
+    ],
+    [
+     3.9,
+     "miedo"
+    ],
+    [
+     5.5,
+     "angustia"
+    ]
+   ],
+   "encadena_otro_desde_s": 5.88
+  },
+  "Capsule_Desp_Elbow": {
+   "segundos": 1.775,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "codazo con la izquierda",
+   "captura": "CMU 14_01, gancho del cuadro 2908",
+   "a_mano": [
+    "brazo plegado (direcciones a mano)",
+    "torsión extra del tronco"
+   ],
+   "contactos": [
+    {
+     "s": 0.667,
+     "hasta": 0.708,
+     "parte": "codo / antebrazo izquierdo",
+     "punto": [
+      0.277,
+      -0.479,
+      1.159
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 0.817,
+     "hasta": 1.167,
+     "parte": "palma derecha",
+     "punto": [
+      -0.2,
+      -0.5,
+      1.4
+     ],
+     "fuerza": 0.25
+    },
+    {
+     "s": 1.367,
+     "hasta": 1.775,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.417,
+     "hasta": 1.775,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.35,
+     "esfuerzo"
+    ],
+    [
+     0.67,
+     "grito corto"
+    ],
+    [
+     0.95,
+     "dolor"
+    ],
+    [
+     1.4,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.36
+  },
+  "Capsule_Desp_Enter": {
+   "segundos": 2.075,
+   "bucle": false,
+   "entra": "Idle (centro)",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "del centro al vidrio",
+   "captura": "CMU 82_17, 70 a 300 (llega y golpea un objeto alto)",
+   "a_mano": [
+    "pisadas",
+    "apoyo de la mano izquierda"
+   ],
+   "contactos": [
+    {
+     "s": 0.867,
+     "hasta": 1.433,
+     "parte": "palma derecha",
+     "punto": [
+      -0.19,
+      -0.982,
+      1.47
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 1.033,
+     "hasta": 1.25,
+     "parte": "palma izquierda",
+     "punto": [
+      0.24,
+      -0.971,
+      1.38
+     ],
+     "fuerza": 0.5
+    },
+    {
+     "s": 1.517,
+     "hasta": 2.075,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.983,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.717,
+     "hasta": 2.075,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.985,
+      1.52
+     ],
+     "fuerza": 0.2
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "inquietud"
+    ],
+    [
+     0.7,
+     "miedo"
+    ],
+    [
+     1.0,
+     "miedo fuerte"
+    ]
+   ]
+  },
+  "Capsule_Desp_Exit": {
+   "segundos": 2.158,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Idle (centro)",
+   "que_es": "del vidrio al centro",
+   "captura": "CMU 82_16, 1170 a 1330 (suelta el objeto)",
+   "a_mano": [
+    "pisadas"
+   ],
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.5,
+     "angustia contenida"
+    ],
+    [
+     1.6,
+     "inquietud"
+    ]
+   ]
+  },
+  "Capsule_Desp_Fists_Alt": {
+   "segundos": 2.358,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "cinco puños alternados, ritmo desparejo",
+   "captura": "CMU 80_49 (gorila), golpes 1109, 743, 804 y 571; 56_08 golpe 703",
+   "a_mano": [
+    "tronco enderezado unos grados",
+    "freno y rebote"
+   ],
+   "contactos": [
+    {
+     "s": 0.517,
+     "hasta": 0.542,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.12,
+      -0.513,
+      1.5
+     ],
+     "fuerza": 0.7
+    },
+    {
+     "s": 0.783,
+     "hasta": 0.808,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.1,
+      -0.515,
+      1.47
+     ],
+     "fuerza": 0.75
+    },
+    {
+     "s": 1.017,
+     "hasta": 1.042,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.16,
+      -0.507,
+      1.42
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 1.35,
+     "hasta": 1.375,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.15,
+      -0.509,
+      1.53
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 1.6,
+     "hasta": 1.625,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.07,
+      -0.518,
+      1.49
+     ],
+     "fuerza": 1.0
+    },
+    {
+     "s": 2.058,
+     "hasta": 2.358,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 2.125,
+     "hasta": 2.358,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.35,
+     "esfuerzo"
+    ],
+    [
+     0.7,
+     "grito sostenido"
+    ],
+    [
+     1.5,
+     "angustia"
+    ],
+    [
+     1.9,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.95
+  },
+  "Capsule_Desp_Fists_Both": {
+   "segundos": 2.625,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "tres mazazos con los dos puños",
+   "captura": "CMU 80_71 (hachar leña), golpes de los cuadros 725, 621 y 409",
+   "a_mano": [
+    "manos llevadas al punto del vidrio",
+    "freno y rebote"
+   ],
+   "contactos": [
+    {
+     "s": 0.683,
+     "hasta": 0.708,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.085,
+      -0.516,
+      1.545
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 0.692,
+     "hasta": 0.717,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.075,
+      -0.517,
+      1.555
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 1.383,
+     "hasta": 1.417,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.1,
+      -0.515,
+      1.47
+     ],
+     "fuerza": 1.0
+    },
+    {
+     "s": 1.4,
+     "hasta": 1.425,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.06,
+      -0.518,
+      1.5
+     ],
+     "fuerza": 0.95
+    },
+    {
+     "s": 1.933,
+     "hasta": 1.983,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.1,
+      -0.515,
+      1.42
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 1.942,
+     "hasta": 1.983,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.05,
+      -0.519,
+      1.4
+     ],
+     "fuerza": 0.55
+    },
+    {
+     "s": 2.425,
+     "hasta": 2.625,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 2.475,
+     "hasta": 2.625,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.3,
+     "esfuerzo, dientes apretados"
+    ],
+    [
+     0.68,
+     "grito"
+    ],
+    [
+     1.0,
+     "esfuerzo"
+    ],
+    [
+     1.38,
+     "grito"
+    ],
+    [
+     1.95,
+     "angustia"
+    ],
+    [
+     2.3,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 2.29
+  },
+  "Capsule_Desp_Hammer_L": {
+   "segundos": 2.042,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "tres mazazos con la izquierda, la derecha cambia de apoyo",
+   "captura": "CMU 56_02 golpe 3153 y 56_03 golpe 1619, espejados; 80_49 golpe 804",
+   "a_mano": [
+    "apoyos de la mano derecha"
+   ],
+   "contactos": [
+    {
+     "s": 0.55,
+     "hasta": 0.575,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.15,
+      -0.509,
+      1.45
+     ],
+     "fuerza": 0.75
+    },
+    {
+     "s": 1.167,
+     "hasta": 1.192,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.09,
+      -0.516,
+      1.5
+     ],
+     "fuerza": 0.95
+    },
+    {
+     "s": 1.25,
+     "hasta": 1.633,
+     "parte": "palma derecha",
+     "punto": [
+      -0.21,
+      -0.498,
+      1.42
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 1.433,
+     "hasta": 1.467,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.41
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 1.783,
+     "hasta": 2.042,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.85,
+     "hasta": 2.042,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.3,
+     "esfuerzo"
+    ],
+    [
+     0.55,
+     "bronca"
+    ],
+    [
+     1.1,
+     "grito"
+    ],
+    [
+     1.6,
+     "angustia"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.78
+  },
+  "Capsule_Desp_Hammer_R": {
+   "segundos": 2.175,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "dos mazazos con la derecha, la izquierda apoyada",
+   "captura": "CMU 56_08 (golpear la pared), golpes 580 y 703",
+   "a_mano": [
+    "mano izquierda fija"
+   ],
+   "contactos": [
+    {
+     "s": 0.617,
+     "hasta": 0.642,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.13,
+      -0.512,
+      1.51
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 1.15,
+     "hasta": 2.175,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 1.467,
+     "hasta": 1.5,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.2,
+      -0.5,
+      1.45
+     ],
+     "fuerza": 0.95
+    },
+    {
+     "s": 1.917,
+     "hasta": 2.175,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.35,
+     "esfuerzo"
+    ],
+    [
+     0.62,
+     "bronca"
+    ],
+    [
+     1.0,
+     "angustia"
+    ],
+    [
+     1.35,
+     "grito"
+    ],
+    [
+     1.7,
+     "angustia"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.82
+  },
+  "Capsule_Desp_Idle": {
+   "segundos": 6.208,
+   "bucle": true,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "bucle: apoyada en el vidrio, agitada, mira a los costados",
+   "captura": "CMU 82_16, cuadros 640 a 1180 (golpear un objeto alto), x1,38",
+   "a_mano": [
+    "los dos apoyos que se mueven de lugar",
+    "mirada a los costados",
+    "respiración agitada"
+   ],
+   "contactos": [
+    {
+     "s": 2.383,
+     "hasta": 4.342,
+     "parte": "palma izquierda",
+     "punto": [
+      0.245,
+      -0.49,
+      1.35
+     ],
+     "fuerza": 0.15
+    },
+    {
+     "s": 3.442,
+     "hasta": 3.567,
+     "parte": "palma derecha",
+     "punto": [
+      -0.15,
+      -0.509,
+      1.5
+     ],
+     "fuerza": 0.4
+    },
+    {
+     "s": 3.792,
+     "hasta": 5.208,
+     "parte": "palma derecha",
+     "punto": [
+      -0.155,
+      -0.508,
+      1.515
+     ],
+     "fuerza": 0.45
+    },
+    {
+     "s": 4.808,
+     "hasta": 6.208,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.15
+    },
+    {
+     "s": 5.617,
+     "hasta": 6.208,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo, respira por la boca"
+    ],
+    [
+     1.0,
+     "miedo, busca a la izquierda"
+    ],
+    [
+     2.3,
+     "angustia"
+    ],
+    [
+     3.1,
+     "miedo, busca a la derecha"
+    ],
+    [
+     4.6,
+     "angustia, mira hacia arriba"
+    ],
+    [
+     5.6,
+     "miedo"
+    ]
+   ]
+  },
+  "Capsule_Desp_Kick_Front": {
+   "segundos": 2.175,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "patada con la planta derecha",
+   "captura": "CMU 86_06, patada de frente del cuadro 3498",
+   "a_mano": [
+    "paso atrás previo",
+    "pie llevado al punto del vidrio"
+   ],
+   "contactos": [
+    {
+     "s": 0.767,
+     "hasta": 0.817,
+     "parte": "planta derecha",
+     "punto": [
+      -0.06,
+      -0.518,
+      0.74
+     ],
+     "fuerza": 1.0
+    },
+    {
+     "s": 1.367,
+     "hasta": 1.567,
+     "parte": "palma derecha",
+     "punto": [
+      -0.2,
+      -0.5,
+      1.44
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 1.667,
+     "hasta": 2.175,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.783,
+     "hasta": 2.175,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.35,
+     "esfuerzo"
+    ],
+    [
+     0.77,
+     "grito"
+    ],
+    [
+     1.1,
+     "angustia"
+    ],
+    [
+     1.7,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.7
+  },
+  "Capsule_Desp_Kick_Side": {
+   "segundos": 2.325,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "patada de costado con la izquierda",
+   "captura": "CMU 143_24, patada de costado con la izquierda, cuadro 291",
+   "a_mano": [
+    "paso de apoyo",
+    "pie llevado al punto del vidrio"
+   ],
+   "contactos": [
+    {
+     "s": 0.833,
+     "hasta": 0.875,
+     "parte": "planta izquierda",
+     "punto": [
+      0.03,
+      -0.52,
+      0.66
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 1.733,
+     "hasta": 2.325,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.85,
+     "hasta": 2.325,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.4,
+     "esfuerzo"
+    ],
+    [
+     0.83,
+     "grito"
+    ],
+    [
+     1.2,
+     "bronca"
+    ],
+    [
+     1.9,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.87
+  },
+  "Capsule_Desp_Knee": {
+   "segundos": 1.875,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "rodillazo derecho con las manos apoyadas",
+   "captura": "CMU 86_06, rodillazo del cuadro 6258",
+   "a_mano": [
+    "manos fijas",
+    "paso previo"
+   ],
+   "contactos": [
+    {
+     "s": 0.483,
+     "hasta": 1.217,
+     "parte": "palma izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.64
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 0.7,
+     "hasta": 0.742,
+     "parte": "rodilla derecho",
+     "punto": [
+      -0.019,
+      -0.518,
+      0.816
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 1.467,
+     "hasta": 1.875,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.633,
+     "hasta": 1.875,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.35,
+     "esfuerzo"
+    ],
+    [
+     0.7,
+     "grito corto"
+    ],
+    [
+     0.95,
+     "dolor"
+    ],
+    [
+     1.4,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.4
+  },
+  "Capsule_Desp_Loop_A": {
+   "segundos": 25.0,
+   "bucle": true,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "bucle largo: Fists_Both, Hammer_R, Kick_Front, Search, Fists_Alt, Scream, Shoulder, Palms, Surrender, Knee",
+   "captura": [
+    "Fists_Both @ 0.0 s: CMU 80_71 (hachar leña), golpes de los cuadros 725, 621 y 409",
+    "Hammer_R @ 2.2 s: CMU 56_08 (golpear la pared), golpes 580 y 703",
+    "Kick_Front @ 4.1 s: CMU 86_06, patada de frente del cuadro 3498",
+    "Search @ 6.0 s: CMU 80_50 (limpiar una ventana), 208 a 960",
+    "Fists_Alt @ 10.3 s: CMU 80_49 (gorila), golpes 1109, 743, 804 y 571; 56_08 golpe 703",
+    "Scream @ 12.1 s: CMU 80_48 (discutir), 262 a 640",
+    "Shoulder @ 15.1 s: CMU 14_03, directo de derecha del cuadro 4368: giro y traslado del peso",
+    "Palms @ 16.9 s: CMU 80_71, golpes cortos 111, 164 y 345",
+    "Surrender @ 18.9 s: CMU 80_45 (llanto), 220 a 760",
+    "Knee @ 23.1 s: CMU 86_06, rodillazo del cuadro 6258"
+   ],
+   "a_mano": [
+    "todo lo a mano de cada pieza",
+    "cansancio (altura de pelvis, tronco vencido, respiración)",
+    "mezclas entre piezas"
+   ],
+   "contactos": [
+    {
+     "s": 0.658,
+     "hasta": 0.683,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.085,
+      -0.516,
+      1.545
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 0.667,
+     "hasta": 0.692,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.075,
+      -0.517,
+      1.555
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 1.333,
+     "hasta": 1.367,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.1,
+      -0.515,
+      1.47
+     ],
+     "fuerza": 1.0
+    },
+    {
+     "s": 1.35,
+     "hasta": 1.375,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.06,
+      -0.518,
+      1.5
+     ],
+     "fuerza": 0.95
+    },
+    {
+     "s": 1.858,
+     "hasta": 1.908,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.1,
+      -0.515,
+      1.42
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 1.867,
+     "hasta": 1.908,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.05,
+      -0.519,
+      1.4
+     ],
+     "fuerza": 0.55
+    },
+    {
+     "s": 2.333,
+     "hasta": 2.783,
+     "parte": "palma izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.38
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 2.792,
+     "hasta": 2.817,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.11,
+      -0.514,
+      1.48
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 3.308,
+     "hasta": 4.217,
+     "parte": "palma izquierda",
+     "punto": [
+      0.205,
+      -0.499,
+      1.45
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 3.625,
+     "hasta": 3.658,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.18,
+      -0.504,
+      1.42
+     ],
+     "fuerza": 0.95
+    },
+    {
+     "s": 4.058,
+     "hasta": 4.283,
+     "parte": "palma derecha",
+     "punto": [
+      -0.125,
+      -0.512,
+      1.41
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 4.85,
+     "hasta": 4.9,
+     "parte": "planta derecha",
+     "punto": [
+      -0.06,
+      -0.518,
+      0.74
+     ],
+     "fuerza": 1.0
+    },
+    {
+     "s": 5.45,
+     "hasta": 5.65,
+     "parte": "palma derecha",
+     "punto": [
+      -0.2,
+      -0.5,
+      1.44
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 5.75,
+     "hasta": 7.65,
+     "parte": "palma izquierda",
+     "punto": [
+      0.21,
+      -0.498,
+      1.395
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 5.867,
+     "hasta": 6.175,
+     "parte": "palma derecha",
+     "punto": [
+      -0.195,
+      -0.501,
+      1.47
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 6.442,
+     "hasta": 7.508,
+     "parte": "palma (arrastra) derecha",
+     "punto": [
+      -0.2,
+      -0.5,
+      1.48
+     ],
+     "fuerza": 0.1
+    },
+    {
+     "s": 7.792,
+     "hasta": 8.892,
+     "parte": "palma (arrastra) derecha",
+     "punto": [
+      -0.1,
+      -0.515,
+      1.28
+     ],
+     "fuerza": 0.1
+    },
+    {
+     "s": 7.933,
+     "hasta": 9.267,
+     "parte": "palma (arrastra) izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.38
+     ],
+     "fuerza": 0.1
+    },
+    {
+     "s": 9.208,
+     "hasta": 9.258,
+     "parte": "palma derecha",
+     "punto": [
+      -0.14,
+      -0.51,
+      1.48
+     ],
+     "fuerza": 0.45
+    },
+    {
+     "s": 9.475,
+     "hasta": 9.533,
+     "parte": "palma derecha",
+     "punto": [
+      -0.17,
+      -0.505,
+      1.45
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 9.6,
+     "hasta": 10.058,
+     "parte": "palma (arrastra) izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.28
+     ],
+     "fuerza": 0.1
+    },
+    {
+     "s": 10.342,
+     "hasta": 10.442,
+     "parte": "palma derecha",
+     "punto": [
+      -0.155,
+      -0.508,
+      1.55
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 10.417,
+     "hasta": 10.725,
+     "parte": "palma izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.39
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 10.792,
+     "hasta": 10.817,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.12,
+      -0.513,
+      1.52
+     ],
+     "fuerza": 0.7
+    },
+    {
+     "s": 11.05,
+     "hasta": 11.075,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.1,
+      -0.515,
+      1.49
+     ],
+     "fuerza": 0.75
+    },
+    {
+     "s": 11.267,
+     "hasta": 11.292,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.16,
+      -0.507,
+      1.44
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 11.583,
+     "hasta": 11.608,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.15,
+      -0.509,
+      1.55
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 11.825,
+     "hasta": 11.85,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.07,
+      -0.518,
+      1.51
+     ],
+     "fuerza": 1.0
+    },
+    {
+     "s": 12.258,
+     "hasta": 12.417,
+     "parte": "palma derecha",
+     "punto": [
+      -0.145,
+      -0.509,
+      1.505
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 12.733,
+     "hasta": 13.683,
+     "parte": "palma izquierda",
+     "punto": [
+      0.24,
+      -0.491,
+      1.5
+     ],
+     "fuerza": 0.5
+    },
+    {
+     "s": 12.783,
+     "hasta": 14.55,
+     "parte": "palma derecha",
+     "punto": [
+      -0.22,
+      -0.495,
+      1.46
+     ],
+     "fuerza": 0.45
+    },
+    {
+     "s": 13.833,
+     "hasta": 13.9,
+     "parte": "palma izquierda",
+     "punto": [
+      0.16,
+      -0.507,
+      1.44
+     ],
+     "fuerza": 0.7
+    },
+    {
+     "s": 14.1,
+     "hasta": 14.183,
+     "parte": "palma izquierda",
+     "punto": [
+      0.18,
+      -0.504,
+      1.47
+     ],
+     "fuerza": 0.75
+    },
+    {
+     "s": 14.5,
+     "hasta": 15.242,
+     "parte": "palma izquierda",
+     "punto": [
+      0.21,
+      -0.498,
+      1.46
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 14.883,
+     "hasta": 15.308,
+     "parte": "palma derecha",
+     "punto": [
+      -0.195,
+      -0.501,
+      1.5
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 15.908,
+     "hasta": 15.983,
+     "parte": "hombro derecho",
+     "punto": [
+      0.154,
+      -0.507,
+      1.042
+     ],
+     "fuerza": 0.95
+    },
+    {
+     "s": 16.342,
+     "hasta": 16.508,
+     "parte": "palma izquierda",
+     "punto": [
+      0.24,
+      -0.491,
+      1.4
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 16.65,
+     "hasta": 17.142,
+     "parte": "palma derecha",
+     "punto": [
+      -0.155,
+      -0.508,
+      1.53
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 16.767,
+     "hasta": 17.108,
+     "parte": "palma izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.35
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 17.408,
+     "hasta": 17.467,
+     "parte": "palma izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.33
+     ],
+     "fuerza": 0.42
+    },
+    {
+     "s": 17.442,
+     "hasta": 17.5,
+     "parte": "palma derecha",
+     "punto": [
+      -0.19,
+      -0.502,
+      1.4
+     ],
+     "fuerza": 0.45499999999999996
+    },
+    {
+     "s": 17.9,
+     "hasta": 17.967,
+     "parte": "palma derecha",
+     "punto": [
+      -0.15,
+      -0.509,
+      1.36
+     ],
+     "fuerza": 0.48999999999999994
+    },
+    {
+     "s": 17.925,
+     "hasta": 17.992,
+     "parte": "palma izquierda",
+     "punto": [
+      0.21,
+      -0.498,
+      1.29
+     ],
+     "fuerza": 0.48999999999999994
+    },
+    {
+     "s": 18.458,
+     "hasta": 18.55,
+     "parte": "palma derecha",
+     "punto": [
+      -0.2,
+      -0.5,
+      1.43
+     ],
+     "fuerza": 0.63
+    },
+    {
+     "s": 18.467,
+     "hasta": 18.55,
+     "parte": "palma izquierda",
+     "punto": [
+      0.13,
+      -0.512,
+      1.4
+     ],
+     "fuerza": 0.63
+    },
+    {
+     "s": 18.858,
+     "hasta": 19.567,
+     "parte": "palma derecha",
+     "punto": [
+      -0.145,
+      -0.509,
+      1.48
+     ],
+     "fuerza": 0.08399999999999999
+    },
+    {
+     "s": 18.942,
+     "hasta": 19.35,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.31
+     ],
+     "fuerza": 0.08399999999999999
+    },
+    {
+     "s": 19.617,
+     "hasta": 20.525,
+     "parte": "palma (arrastra) izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.66
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 19.883,
+     "hasta": 22.3,
+     "parte": "palma derecha",
+     "punto": [
+      -0.21,
+      -0.498,
+      1.6
+     ],
+     "fuerza": 0.25
+    },
+    {
+     "s": 20.1,
+     "hasta": 22.217,
+     "parte": "frente",
+     "punto": [
+      0.047,
+      -0.517,
+      1.467
+     ],
+     "fuerza": 0.15
+    },
+    {
+     "s": 20.608,
+     "hasta": 22.4,
+     "parte": "palma (arrastra) izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.6
+     ],
+     "fuerza": 0.05
+    },
+    {
+     "s": 22.617,
+     "hasta": 24.558,
+     "parte": "palma derecha",
+     "punto": [
+      -0.195,
+      -0.501,
+      1.44
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 22.95,
+     "hasta": 23.308,
+     "parte": "palma izquierda",
+     "punto": [
+      0.21,
+      -0.498,
+      1.48
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 23.6,
+     "hasta": 24.358,
+     "parte": "palma izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.64
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 23.825,
+     "hasta": 23.867,
+     "parte": "rodilla derecho",
+     "punto": [
+      -0.017,
+      -0.518,
+      0.818
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 24.608,
+     "hasta": 25.0,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 24.783,
+     "hasta": 25.0,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo"
+    ],
+    [
+     0.29,
+     "esfuerzo, dientes apretados"
+    ],
+    [
+     0.65,
+     "grito"
+    ],
+    [
+     0.96,
+     "esfuerzo"
+    ],
+    [
+     1.33,
+     "grito"
+    ],
+    [
+     1.88,
+     "angustia"
+    ],
+    [
+     2.53,
+     "esfuerzo"
+    ],
+    [
+     2.79,
+     "bronca"
+    ],
+    [
+     3.16,
+     "angustia"
+    ],
+    [
+     3.51,
+     "grito"
+    ],
+    [
+     3.85,
+     "angustia"
+    ],
+    [
+     4.43,
+     "esfuerzo"
+    ],
+    [
+     4.85,
+     "grito"
+    ],
+    [
+     5.18,
+     "angustia"
+    ],
+    [
+     5.78,
+     "miedo"
+    ],
+    [
+     6.44,
+     "concentración ansiosa"
+    ],
+    [
+     9.08,
+     "duda"
+    ],
+    [
+     9.27,
+     "esperanza"
+    ],
+    [
+     9.6,
+     "angustia"
+    ],
+    [
+     10.63,
+     "esfuerzo"
+    ],
+    [
+     10.97,
+     "grito sostenido"
+    ],
+    [
+     11.73,
+     "angustia"
+    ],
+    [
+     12.5,
+     "toma aire"
+    ],
+    [
+     12.73,
+     "grito largo"
+    ],
+    [
+     13.5,
+     "toma aire"
+    ],
+    [
+     13.8,
+     "grito más fuerte"
+    ],
+    [
+     14.65,
+     "angustia"
+    ],
+    [
+     15.36,
+     "decisión"
+    ],
+    [
+     15.65,
+     "esfuerzo"
+    ],
+    [
+     15.91,
+     "grito"
+    ],
+    [
+     16.09,
+     "dolor"
+    ],
+    [
+     16.62,
+     "angustia"
+    ],
+    [
+     17.39,
+     "grito: auxilio"
+    ],
+    [
+     18.07,
+     "angustia"
+    ],
+    [
+     18.44,
+     "grito"
+    ],
+    [
+     19.45,
+     "angustia"
+    ],
+    [
+     20.05,
+     "llanto, ojos cerrados"
+    ],
+    [
+     22.15,
+     "angustia"
+    ],
+    [
+     22.75,
+     "miedo"
+    ],
+    [
+     23.46,
+     "esfuerzo"
+    ],
+    [
+     23.82,
+     "grito corto"
+    ],
+    [
+     24.08,
+     "dolor"
+    ],
+    [
+     24.54,
+     "miedo"
+    ]
+   ],
+   "nota": "cansancio hasta la frente apoyada (unos 20 s) y vuelta a la carga con el rodillazo"
+  },
+  "Capsule_Desp_Loop_B": {
+   "segundos": 27.183,
+   "bucle": true,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "bucle largo: Hammer_L, Palms, Push, Kick_Side, Elbow, Back, Fists_Alt, Retreat, Hammer_R, Fists_Both",
+   "captura": [
+    "Hammer_L @ 0.0 s: CMU 56_02 golpe 3153 y 56_03 golpe 1619, espejados; 80_49 golpe 804",
+    "Palms @ 1.8 s: CMU 80_71, golpes cortos 111, 164 y 345",
+    "Push @ 3.5 s: CMU 81_11, 600 a 1260, espejada (empujar un objeto alto)",
+    "Kick_Side @ 6.7 s: CMU 143_24, patada de costado con la izquierda, cuadro 291",
+    "Elbow @ 8.6 s: CMU 14_01, gancho del cuadro 2908",
+    "Back @ 10.1 s: Turn_Left_180, Walk y Turn_Right_180 ya hechos (CMU); golpes 56_08 cuadro 580 y 80_71 cuadro 834; pisadas puestas a mano",
+    "Fists_Alt @ 16.2 s: CMU 80_49 (gorila), golpes 1109, 743, 804 y 571; 56_08 golpe 703",
+    "Retreat @ 18.1 s: CMU 79_74 (disgusto), 222 a 560",
+    "Hammer_R @ 22.4 s: CMU 56_08 (golpear la pared), golpes 580 y 703",
+    "Fists_Both @ 24.3 s: CMU 80_71 (hachar leña), golpes de los cuadros 725, 621 y 409"
+   ],
+   "a_mano": [
+    "todo lo a mano de cada pieza",
+    "cansancio (altura de pelvis, tronco vencido, respiración)",
+    "mezclas entre piezas"
+   ],
+   "contactos": [
+    {
+     "s": 0.55,
+     "hasta": 0.575,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.15,
+      -0.509,
+      1.45
+     ],
+     "fuerza": 0.75
+    },
+    {
+     "s": 1.167,
+     "hasta": 1.192,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.09,
+      -0.516,
+      1.5
+     ],
+     "fuerza": 0.95
+    },
+    {
+     "s": 1.25,
+     "hasta": 1.633,
+     "parte": "palma derecha",
+     "punto": [
+      -0.21,
+      -0.498,
+      1.42
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 1.433,
+     "hasta": 1.467,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.41
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 1.783,
+     "hasta": 1.958,
+     "parte": "palma izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.38
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.85,
+     "hasta": 1.983,
+     "parte": "palma derecha",
+     "punto": [
+      -0.155,
+      -0.508,
+      1.55
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 2.217,
+     "hasta": 2.275,
+     "parte": "palma izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.44
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 2.25,
+     "hasta": 2.308,
+     "parte": "palma derecha",
+     "punto": [
+      -0.16,
+      -0.507,
+      1.51
+     ],
+     "fuerza": 0.65
+    },
+    {
+     "s": 2.658,
+     "hasta": 2.725,
+     "parte": "palma derecha",
+     "punto": [
+      -0.12,
+      -0.513,
+      1.47
+     ],
+     "fuerza": 0.7
+    },
+    {
+     "s": 2.675,
+     "hasta": 2.742,
+     "parte": "palma izquierda",
+     "punto": [
+      0.24,
+      -0.491,
+      1.4
+     ],
+     "fuerza": 0.7
+    },
+    {
+     "s": 3.15,
+     "hasta": 3.242,
+     "parte": "palma derecha",
+     "punto": [
+      -0.17,
+      -0.505,
+      1.54
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 3.158,
+     "hasta": 3.242,
+     "parte": "palma izquierda",
+     "punto": [
+      0.16,
+      -0.507,
+      1.51
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 3.508,
+     "hasta": 3.892,
+     "parte": "palma derecha",
+     "punto": [
+      -0.115,
+      -0.513,
+      1.48
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 3.583,
+     "hasta": 3.775,
+     "parte": "palma izquierda",
+     "punto": [
+      0.215,
+      -0.497,
+      1.52
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 3.95,
+     "hasta": 4.875,
+     "parte": "palma izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.36
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 4.067,
+     "hasta": 6.142,
+     "parte": "palma derecha",
+     "punto": [
+      -0.19,
+      -0.502,
+      1.38
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 5.025,
+     "hasta": 6.142,
+     "parte": "palma izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.41
+     ],
+     "fuerza": 0.35
+    },
+    {
+     "s": 6.45,
+     "hasta": 6.883,
+     "parte": "palma derecha",
+     "punto": [
+      -0.195,
+      -0.501,
+      1.47
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 6.542,
+     "hasta": 6.817,
+     "parte": "palma izquierda",
+     "punto": [
+      0.21,
+      -0.498,
+      1.395
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 7.5,
+     "hasta": 7.542,
+     "parte": "planta izquierda",
+     "punto": [
+      0.03,
+      -0.52,
+      0.66
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 8.4,
+     "hasta": 8.75,
+     "parte": "palma izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.41
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 8.517,
+     "hasta": 8.892,
+     "parte": "palma derecha",
+     "punto": [
+      -0.155,
+      -0.508,
+      1.57
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 9.267,
+     "hasta": 9.308,
+     "parte": "codo / antebrazo izquierdo",
+     "punto": [
+      0.279,
+      -0.479,
+      1.164
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 9.408,
+     "hasta": 9.75,
+     "parte": "palma derecha",
+     "punto": [
+      -0.2,
+      -0.5,
+      1.4
+     ],
+     "fuerza": 0.25
+    },
+    {
+     "s": 9.942,
+     "hasta": 10.275,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.44
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 9.992,
+     "hasta": 10.358,
+     "parte": "palma derecha",
+     "punto": [
+      -0.145,
+      -0.509,
+      1.485
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 11.767,
+     "hasta": 11.892,
+     "parte": "palma derecha",
+     "punto": [
+      0.17,
+      1.465,
+      1.46
+     ],
+     "fuerza": 0.35
+    },
+    {
+     "s": 11.892,
+     "hasta": 12.117,
+     "parte": "palma izquierda",
+     "punto": [
+      -0.165,
+      1.466,
+      1.43
+     ],
+     "fuerza": 0.4
+    },
+    {
+     "s": 12.217,
+     "hasta": 12.242,
+     "parte": "canto del puño derecha",
+     "punto": [
+      0.14,
+      1.47,
+      1.5
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 12.758,
+     "hasta": 12.792,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      -0.12,
+      1.473,
+      1.46
+     ],
+     "fuerza": 0.8
+    },
+    {
+     "s": 12.775,
+     "hasta": 12.808,
+     "parte": "canto del puño derecha",
+     "punto": [
+      0.08,
+      1.477,
+      1.49
+     ],
+     "fuerza": 0.85
+    },
+    {
+     "s": 13.067,
+     "hasta": 13.642,
+     "parte": "palma izquierda",
+     "punto": [
+      -0.2,
+      1.46,
+      1.4
+     ],
+     "fuerza": 0.15
+    },
+    {
+     "s": 13.133,
+     "hasta": 13.517,
+     "parte": "palma derecha",
+     "punto": [
+      0.16,
+      1.467,
+      1.5
+     ],
+     "fuerza": 0.15
+    },
+    {
+     "s": 15.342,
+     "hasta": 15.5,
+     "parte": "palma izquierda",
+     "punto": [
+      0.22,
+      -0.495,
+      1.37
+     ],
+     "fuerza": 0.45
+    },
+    {
+     "s": 15.433,
+     "hasta": 16.325,
+     "parte": "palma derecha",
+     "punto": [
+      -0.195,
+      -0.501,
+      1.5
+     ],
+     "fuerza": 0.5
+    },
+    {
+     "s": 15.85,
+     "hasta": 16.633,
+     "parte": "palma izquierda",
+     "punto": [
+      0.21,
+      -0.498,
+      1.46
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 16.708,
+     "hasta": 16.733,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.15,
+      -0.509,
+      1.42
+     ],
+     "fuerza": 0.5599999999999999
+    },
+    {
+     "s": 16.983,
+     "hasta": 17.008,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.07,
+      -0.518,
+      1.39
+     ],
+     "fuerza": 0.6000000000000001
+    },
+    {
+     "s": 17.225,
+     "hasta": 17.25,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.19,
+      -0.502,
+      1.34
+     ],
+     "fuerza": 0.48
+    },
+    {
+     "s": 17.575,
+     "hasta": 17.6,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.12,
+      -0.513,
+      1.45
+     ],
+     "fuerza": 0.68
+    },
+    {
+     "s": 17.833,
+     "hasta": 17.858,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.1,
+      -0.515,
+      1.41
+     ],
+     "fuerza": 0.8
+    },
+    {
+     "s": 18.308,
+     "hasta": 18.417,
+     "parte": "palma derecha",
+     "punto": [
+      -0.185,
+      -0.503,
+      1.45
+     ],
+     "fuerza": 0.096
+    },
+    {
+     "s": 22.05,
+     "hasta": 22.592,
+     "parte": "palma derecha",
+     "punto": [
+      -0.145,
+      -0.509,
+      1.55
+     ],
+     "fuerza": 0.4
+    },
+    {
+     "s": 22.15,
+     "hasta": 23.108,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.38
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 23.117,
+     "hasta": 23.142,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.09,
+      -0.516,
+      1.41
+     ],
+     "fuerza": 0.6375
+    },
+    {
+     "s": 23.7,
+     "hasta": 24.542,
+     "parte": "palma izquierda",
+     "punto": [
+      0.25,
+      -0.488,
+      1.38
+     ],
+     "fuerza": 0.22499999999999998
+    },
+    {
+     "s": 24.042,
+     "hasta": 24.075,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.16,
+      -0.507,
+      1.35
+     ],
+     "fuerza": 0.7124999999999999
+    },
+    {
+     "s": 25.042,
+     "hasta": 25.067,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.085,
+      -0.516,
+      1.575
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 25.05,
+     "hasta": 25.075,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.075,
+      -0.517,
+      1.585
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 25.758,
+     "hasta": 25.792,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.1,
+      -0.515,
+      1.5
+     ],
+     "fuerza": 1.0
+    },
+    {
+     "s": 25.775,
+     "hasta": 25.8,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.06,
+      -0.518,
+      1.53
+     ],
+     "fuerza": 0.95
+    },
+    {
+     "s": 26.325,
+     "hasta": 26.375,
+     "parte": "canto del puño derecha",
+     "punto": [
+      -0.1,
+      -0.515,
+      1.45
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 26.333,
+     "hasta": 26.375,
+     "parte": "canto del puño izquierda",
+     "punto": [
+      0.05,
+      -0.519,
+      1.43
+     ],
+     "fuerza": 0.55
+    },
+    {
+     "s": 26.833,
+     "hasta": 27.183,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 26.883,
+     "hasta": 27.183,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo"
+    ],
+    [
+     0.3,
+     "esfuerzo"
+    ],
+    [
+     0.55,
+     "bronca"
+    ],
+    [
+     1.1,
+     "grito"
+    ],
+    [
+     1.6,
+     "angustia"
+    ],
+    [
+     2.2,
+     "grito: auxilio"
+    ],
+    [
+     2.81,
+     "angustia"
+    ],
+    [
+     3.14,
+     "grito"
+    ],
+    [
+     4.12,
+     "esfuerzo máximo"
+    ],
+    [
+     4.75,
+     "toma aire"
+    ],
+    [
+     4.99,
+     "esfuerzo máximo"
+    ],
+    [
+     5.52,
+     "toma aire"
+    ],
+    [
+     5.77,
+     "grito de esfuerzo"
+    ],
+    [
+     6.25,
+     "angustia"
+    ],
+    [
+     7.07,
+     "esfuerzo"
+    ],
+    [
+     7.5,
+     "grito"
+    ],
+    [
+     7.87,
+     "bronca"
+    ],
+    [
+     8.96,
+     "esfuerzo"
+    ],
+    [
+     9.27,
+     "grito corto"
+    ],
+    [
+     9.54,
+     "dolor"
+    ],
+    [
+     10.41,
+     "alarma"
+    ],
+    [
+     11.66,
+     "miedo"
+    ],
+    [
+     12.04,
+     "esfuerzo"
+    ],
+    [
+     12.23,
+     "grito"
+    ],
+    [
+     12.76,
+     "grito"
+    ],
+    [
+     13.1,
+     "angustia, escucha"
+    ],
+    [
+     13.87,
+     "miedo"
+    ],
+    [
+     15.41,
+     "angustia"
+    ],
+    [
+     16.53,
+     "esfuerzo"
+    ],
+    [
+     16.9,
+     "grito sostenido"
+    ],
+    [
+     17.73,
+     "angustia"
+    ],
+    [
+     18.63,
+     "angustia"
+    ],
+    [
+     19.23,
+     "desesperación, ojos cerrados"
+    ],
+    [
+     20.33,
+     "llanto"
+    ],
+    [
+     20.83,
+     "miedo, busca"
+    ],
+    [
+     21.63,
+     "angustia"
+    ],
+    [
+     22.13,
+     "miedo"
+    ],
+    [
+     22.83,
+     "esfuerzo"
+    ],
+    [
+     23.12,
+     "bronca"
+    ],
+    [
+     23.54,
+     "angustia"
+    ],
+    [
+     23.92,
+     "grito"
+    ],
+    [
+     24.64,
+     "esfuerzo, dientes apretados"
+    ],
+    [
+     25.03,
+     "grito"
+    ],
+    [
+     25.36,
+     "esfuerzo"
+    ],
+    [
+     25.76,
+     "grito"
+    ],
+    [
+     26.34,
+     "angustia"
+    ],
+    [
+     26.7,
+     "miedo"
+    ]
+   ],
+   "nota": "cruza la capsula y golpea atras; retrocede con las manos en la cabeza y vuelve a la carga"
+  },
+  "Capsule_Desp_Palms": {
+   "segundos": 2.175,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "tres palmadas dobles, los dedos llegan después",
+   "captura": "CMU 80_71, golpes cortos 111, 164 y 345",
+   "a_mano": [
+    "retardo entre manos",
+    "dedos"
+   ],
+   "contactos": [
+    {
+     "s": 0.467,
+     "hasta": 0.525,
+     "parte": "palma izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.4
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 0.5,
+     "hasta": 0.558,
+     "parte": "palma derecha",
+     "punto": [
+      -0.19,
+      -0.502,
+      1.47
+     ],
+     "fuerza": 0.65
+    },
+    {
+     "s": 0.933,
+     "hasta": 1.0,
+     "parte": "palma derecha",
+     "punto": [
+      -0.15,
+      -0.509,
+      1.43
+     ],
+     "fuerza": 0.7
+    },
+    {
+     "s": 0.958,
+     "hasta": 1.025,
+     "parte": "palma izquierda",
+     "punto": [
+      0.21,
+      -0.498,
+      1.36
+     ],
+     "fuerza": 0.7
+    },
+    {
+     "s": 1.467,
+     "hasta": 1.558,
+     "parte": "palma derecha",
+     "punto": [
+      -0.2,
+      -0.5,
+      1.5
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 1.475,
+     "hasta": 1.558,
+     "parte": "palma izquierda",
+     "punto": [
+      0.13,
+      -0.512,
+      1.47
+     ],
+     "fuerza": 0.9
+    },
+    {
+     "s": 1.842,
+     "hasta": 2.175,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.925,
+     "hasta": 2.175,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.45,
+     "grito: auxilio"
+    ],
+    [
+     1.1,
+     "angustia"
+    ],
+    [
+     1.45,
+     "grito"
+    ],
+    [
+     1.8,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.83
+  },
+  "Capsule_Desp_Push": {
+   "segundos": 3.492,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "empuja con las dos manos y todo el cuerpo, tres veces",
+   "captura": "CMU 81_11, 600 a 1260, espejada (empujar un objeto alto)",
+   "a_mano": [
+    "los tres empujes (balanceo de pelvis y tronco)",
+    "paso atrás"
+   ],
+   "contactos": [
+    {
+     "s": 0.433,
+     "hasta": 1.383,
+     "parte": "palma izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.36
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 0.55,
+     "hasta": 2.683,
+     "parte": "palma derecha",
+     "punto": [
+      -0.19,
+      -0.502,
+      1.38
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 1.533,
+     "hasta": 2.683,
+     "parte": "palma izquierda",
+     "punto": [
+      0.17,
+      -0.505,
+      1.41
+     ],
+     "fuerza": 0.35
+    },
+    {
+     "s": 3.0,
+     "hasta": 3.492,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 3.1,
+     "hasta": 3.492,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.6,
+     "esfuerzo máximo"
+    ],
+    [
+     1.25,
+     "toma aire"
+    ],
+    [
+     1.5,
+     "esfuerzo máximo"
+    ],
+    [
+     2.05,
+     "toma aire"
+    ],
+    [
+     2.3,
+     "grito de esfuerzo"
+    ],
+    [
+     2.8,
+     "angustia"
+    ]
+   ],
+   "encadena_otro_desde_s": 3.24
+  },
+  "Capsule_Desp_Retreat": {
+   "segundos": 4.658,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "retrocede agarrándose la cabeza, se dobla y vuelve",
+   "captura": "CMU 79_74 (disgusto), 222 a 560",
+   "a_mano": [
+    "pisadas"
+   ],
+   "contactos": [
+    {
+     "s": 3.917,
+     "hasta": 4.658,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.4
+    },
+    {
+     "s": 4.017,
+     "hasta": 4.658,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.5,
+     "angustia"
+    ],
+    [
+     1.1,
+     "desesperación, ojos cerrados"
+    ],
+    [
+     2.2,
+     "llanto"
+    ],
+    [
+     2.7,
+     "miedo, busca"
+    ],
+    [
+     3.5,
+     "angustia"
+    ],
+    [
+     4.0,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.37
+  },
+  "Capsule_Desp_Scream": {
+   "segundos": 3.492,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "grita hacia afuera con las manos en el vidrio",
+   "captura": "CMU 80_48 (discutir), 262 a 640",
+   "a_mano": [
+    "empujes del tronco en cada grito",
+    "apoyos"
+   ],
+   "contactos": [
+    {
+     "s": 0.683,
+     "hasta": 1.633,
+     "parte": "palma izquierda",
+     "punto": [
+      0.24,
+      -0.491,
+      1.5
+     ],
+     "fuerza": 0.5
+    },
+    {
+     "s": 0.733,
+     "hasta": 2.5,
+     "parte": "palma derecha",
+     "punto": [
+      -0.22,
+      -0.495,
+      1.46
+     ],
+     "fuerza": 0.45
+    },
+    {
+     "s": 1.783,
+     "hasta": 1.85,
+     "parte": "palma izquierda",
+     "punto": [
+      0.16,
+      -0.507,
+      1.44
+     ],
+     "fuerza": 0.7
+    },
+    {
+     "s": 2.05,
+     "hasta": 2.133,
+     "parte": "palma izquierda",
+     "punto": [
+      0.18,
+      -0.504,
+      1.47
+     ],
+     "fuerza": 0.75
+    },
+    {
+     "s": 2.45,
+     "hasta": 3.492,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 2.833,
+     "hasta": 3.492,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.45,
+     "toma aire"
+    ],
+    [
+     0.68,
+     "grito largo"
+    ],
+    [
+     1.45,
+     "toma aire"
+    ],
+    [
+     1.75,
+     "grito más fuerte"
+    ],
+    [
+     2.6,
+     "angustia"
+    ],
+    [
+     3.1,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 2.4
+  },
+  "Capsule_Desp_Search": {
+   "segundos": 5.158,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "recorre el vidrio con las dos manos buscando una junta y prueba dos veces",
+   "captura": "CMU 80_50 (limpiar una ventana), 208 a 960",
+   "a_mano": [
+    "recorrido de las manos",
+    "mirada"
+   ],
+   "contactos": [
+    {
+     "s": 0.5,
+     "hasta": 1.633,
+     "parte": "palma (arrastra) derecha",
+     "punto": [
+      -0.2,
+      -0.5,
+      1.5
+     ],
+     "fuerza": 0.1
+    },
+    {
+     "s": 1.933,
+     "hasta": 3.1,
+     "parte": "palma (arrastra) derecha",
+     "punto": [
+      -0.1,
+      -0.515,
+      1.3
+     ],
+     "fuerza": 0.1
+    },
+    {
+     "s": 2.083,
+     "hasta": 3.5,
+     "parte": "palma (arrastra) izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.4
+     ],
+     "fuerza": 0.1
+    },
+    {
+     "s": 3.433,
+     "hasta": 3.483,
+     "parte": "palma derecha",
+     "punto": [
+      -0.14,
+      -0.51,
+      1.5
+     ],
+     "fuerza": 0.45
+    },
+    {
+     "s": 3.717,
+     "hasta": 3.775,
+     "parte": "palma derecha",
+     "punto": [
+      -0.17,
+      -0.505,
+      1.47
+     ],
+     "fuerza": 0.6
+    },
+    {
+     "s": 3.85,
+     "hasta": 4.333,
+     "parte": "palma (arrastra) izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.3
+     ],
+     "fuerza": 0.1
+    },
+    {
+     "s": 4.633,
+     "hasta": 5.158,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 4.717,
+     "hasta": 5.158,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.5,
+     "concentración ansiosa"
+    ],
+    [
+     3.3,
+     "duda"
+    ],
+    [
+     3.5,
+     "esperanza"
+    ],
+    [
+     3.85,
+     "angustia"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.07
+  },
+  "Capsule_Desp_Shoulder": {
+   "segundos": 2.075,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "toma medio paso y carga con el hombro derecho",
+   "captura": "CMU 14_03, directo de derecha del cuadro 4368: giro y traslado del peso",
+   "a_mano": [
+    "brazo derecho plegado",
+    "pasos",
+    "torsión extra del tronco"
+   ],
+   "contactos": [
+    {
+     "s": 0.867,
+     "hasta": 0.942,
+     "parte": "hombro derecho",
+     "punto": [
+      0.131,
+      -0.51,
+      1.062
+     ],
+     "fuerza": 0.95
+    },
+    {
+     "s": 1.317,
+     "hasta": 1.483,
+     "parte": "palma izquierda",
+     "punto": [
+      0.24,
+      -0.491,
+      1.4
+     ],
+     "fuerza": 0.3
+    },
+    {
+     "s": 1.633,
+     "hasta": 2.075,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.75,
+     "hasta": 2.075,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.3,
+     "decisión"
+    ],
+    [
+     0.6,
+     "esfuerzo"
+    ],
+    [
+     0.87,
+     "grito"
+    ],
+    [
+     1.05,
+     "dolor"
+    ],
+    [
+     1.6,
+     "angustia"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.68
+  },
+  "Capsule_Desp_Surrender": {
+   "segundos": 4.658,
+   "bucle": false,
+   "entra": "Capsule_Desp_Idle cuadro 0",
+   "sale": "Capsule_Desp_Idle cuadro 0",
+   "que_es": "apoya la frente y las manos, se rinde, y vuelve",
+   "captura": "CMU 80_45 (llanto), 220 a 760",
+   "a_mano": [
+    "frente llevada al vidrio",
+    "la mano izquierda baja resbalando"
+   ],
+   "contactos": [
+    {
+     "s": 0.767,
+     "hasta": 1.75,
+     "parte": "palma (arrastra) izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.66
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 1.033,
+     "hasta": 3.45,
+     "parte": "palma derecha",
+     "punto": [
+      -0.21,
+      -0.498,
+      1.6
+     ],
+     "fuerza": 0.25
+    },
+    {
+     "s": 1.25,
+     "hasta": 3.367,
+     "parte": "frente",
+     "punto": [
+      0.05,
+      -0.517,
+      1.498
+     ],
+     "fuerza": 0.15
+    },
+    {
+     "s": 1.758,
+     "hasta": 3.55,
+     "parte": "palma (arrastra) izquierda",
+     "punto": [
+      0.2,
+      -0.5,
+      1.6
+     ],
+     "fuerza": 0.05
+    },
+    {
+     "s": 3.767,
+     "hasta": 4.658,
+     "parte": "palma derecha",
+     "punto": [
+      -0.175,
+      -0.505,
+      1.52
+     ],
+     "fuerza": 0.12
+    },
+    {
+     "s": 4.1,
+     "hasta": 4.658,
+     "parte": "palma izquierda",
+     "punto": [
+      0.185,
+      -0.503,
+      1.43
+     ],
+     "fuerza": 0.12
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "miedo"
+    ],
+    [
+     0.6,
+     "angustia"
+    ],
+    [
+     1.2,
+     "llanto, ojos cerrados"
+    ],
+    [
+     3.3,
+     "angustia"
+    ],
+    [
+     3.9,
+     "miedo"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.41
+  }
+ },
+ "resignada": {
+  "Capsule_Sad_Sit_Idle": {
+   "segundos": 11.0,
+   "bucle": true,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "Sentada en el piso, rodillas arriba, antebrazos apoyados, cabeza caída; respira y suspira",
+   "captura": "82_05 (20-1500), deriva de tronco y cabeza",
+   "a_mano": [
+    "pose sentada (pelvis y pies de 114_16 rehechos)",
+    "brazos sobre las rodillas",
+    "respiración",
+    "dedos"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 0.0,
+     "hasta": 11.0,
+     "parte": "antebrazo izquierdo",
+     "sobre": "pierna izquierda",
+     "punto_m": [
+      0.185,
+      -0.184,
+      0.426
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    },
+    {
+     "segundo": 0.0,
+     "hasta": 11.0,
+     "parte": "antebrazo derecho",
+     "sobre": "pierna derecha",
+     "punto_m": [
+      -0.145,
+      -0.208,
+      0.432
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "resignación vacía, mirada al piso"
+    ],
+    [
+     4.3,
+     "angustia leve, traga"
+    ],
+    [
+     7.3,
+     "suspiro, párpados pesados"
+    ],
+    [
+     9.5,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": null
+  },
+  "Capsule_Sad_Sit_Sob": {
+   "segundos": 8.158,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "Cruza los antebrazos sobre las rodillas, esconde la cara y solloza; se recompone",
+   "captura": "79_72 (60-880), sacudidas de tronco, cuello y hombros",
+   "a_mano": [
+    "brazos cruzados",
+    "inclinación del tronco",
+    "ritmo de la respiración"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.58,
+     "hasta": 6.5,
+     "parte": "antebrazo izquierdo",
+     "sobre": "rodillas",
+     "punto_m": [
+      0.055,
+      -0.136,
+      0.429
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    },
+    {
+     "segundo": 1.58,
+     "hasta": 6.5,
+     "parte": "antebrazo derecho",
+     "sobre": "brazo izquierdo",
+     "punto_m": [
+      -0.009,
+      -0.173,
+      0.495
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.1
+    },
+    {
+     "segundo": 1.67,
+     "hasta": 6.33,
+     "parte": "cara",
+     "sobre": "brazos",
+     "punto_m": [
+      0.007,
+      0.057,
+      0.717
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.2
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "angustia, llanto contenido"
+    ],
+    [
+     1.2,
+     "llanto (cara tapada)"
+    ],
+    [
+     6.6,
+     "llanto que se corta, ojos húmedos"
+    ],
+    [
+     7.5,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 8.1
+  },
+  "Capsule_Sad_Sit_Hold_Head": {
+   "segundos": 8.492,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "Se agarra la cabeza con las dos manos y se hamaca",
+   "captura": "79_72 (60-870), tronco y cabeza",
+   "a_mano": [
+    "manos en la cabeza",
+    "vaivén lento"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.33,
+     "hasta": 6.67,
+     "parte": "mano izquierda",
+     "sobre": "cabeza",
+     "punto_m": [
+      0.145,
+      -0.18,
+      0.764
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.15
+    },
+    {
+     "segundo": 1.58,
+     "hasta": 6.92,
+     "parte": "mano derecha",
+     "sobre": "cabeza",
+     "punto_m": [
+      -0.032,
+      -0.179,
+      0.765
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.15
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "angustia"
+    ],
+    [
+     1.3,
+     "angustia fuerte, ojos apretados, dientes juntos"
+    ],
+    [
+     5.0,
+     "llanto contenido"
+    ],
+    [
+     7.2,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 8.45
+  },
+  "Capsule_Sad_Sit_Look_Out": {
+   "segundos": 7.825,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "Levanta la vista hacia afuera, mira a un lado y al otro, la baja",
+   "captura": "82_05 (272-1960) entera: tronco, cuello y cabeza, acelerada 1,8 veces",
+   "a_mano": [
+    "altura de la mirada",
+    "brazos"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 0.0,
+     "hasta": 7.83,
+     "parte": "antebrazo izquierdo",
+     "sobre": "pierna izquierda",
+     "punto_m": [
+      0.185,
+      -0.184,
+      0.426
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    },
+    {
+     "segundo": 0.0,
+     "hasta": 7.83,
+     "parte": "antebrazo derecho",
+     "sobre": "pierna derecha",
+     "punto_m": [
+      -0.145,
+      -0.208,
+      0.432
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     0.8,
+     "esperanza mínima, cejas arriba, mira afuera"
+    ],
+    [
+     3.2,
+     "busca, angustia leve"
+    ],
+    [
+     6.0,
+     "alivio que no llega: se apaga"
+    ],
+    [
+     7.2,
+     "resignación vacía, mirada al piso"
+    ]
+   ],
+   "encadena_otro_desde_s": 7.75
+  },
+  "Capsule_Sad_Sit_Sigh": {
+   "segundos": 6.325,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "Cabeza atrás, aire, lo sostiene, suspira largo y se hunde",
+   "captura": "82_05 (1200-1680) al 50 %",
+   "a_mano": [
+    "cabeza atrás y respiración"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 0.0,
+     "hasta": 6.33,
+     "parte": "antebrazo izquierdo",
+     "sobre": "pierna izquierda",
+     "punto_m": [
+      0.185,
+      -0.184,
+      0.426
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    },
+    {
+     "segundo": 0.0,
+     "hasta": 6.33,
+     "parte": "antebrazo derecho",
+     "sobre": "pierna derecha",
+     "punto_m": [
+      -0.145,
+      -0.208,
+      0.432
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "cansancio"
+    ],
+    [
+     1.5,
+     "ojos cerrados, aire por la nariz"
+    ],
+    [
+     3.2,
+     "boca entreabierta, suelta el aire"
+    ],
+    [
+     4.8,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 6.24
+  },
+  "Capsule_Sad_Sit_Wipe_Face": {
+   "segundos": 5.992,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "Se seca una mejilla y la otra con la mano derecha, sorbe",
+   "captura": "79_71 (80-480) al 35 %, tronco y cabeza",
+   "a_mano": [
+    "camino de la mano",
+    "sorbidas"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 0.0,
+     "hasta": 5.99,
+     "parte": "antebrazo izquierdo",
+     "sobre": "pierna izquierda",
+     "punto_m": [
+      0.185,
+      -0.184,
+      0.426
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    },
+    {
+     "segundo": 1.1,
+     "hasta": 1.95,
+     "parte": "mano derecha",
+     "sobre": "cabeza",
+     "punto_m": [
+      -0.006,
+      -0.174,
+      0.749
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.15
+    },
+    {
+     "segundo": 2.7,
+     "hasta": 3.65,
+     "parte": "mano derecha",
+     "sobre": "cabeza",
+     "punto_m": [
+      0.067,
+      -0.191,
+      0.787
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.15
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "llanto contenido, ojos húmedos"
+    ],
+    [
+     1.0,
+     "ojos cerrados bajo la mano"
+    ],
+    [
+     3.9,
+     "sorbe, labio inferior tenso"
+    ],
+    [
+     5.0,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 5.91
+  },
+  "Capsule_Sad_Sit_Shift_Legs": {
+   "segundos": 7.492,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "Se le va la pierna izquierda hacia adelante, apoya la mano en el muslo; después la junta",
+   "captura": "114_16 (810-930), tiempo del pie; 82_05, tronco",
+   "a_mano": [
+    "recorrido del pie",
+    "mano al muslo",
+    "pie derecho"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.88,
+     "hasta": 4.83,
+     "parte": "mano izquierda",
+     "sobre": "pierna izquierda",
+     "punto_m": [
+      0.104,
+      -0.17,
+      0.317
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    },
+    {
+     "segundo": 0.0,
+     "hasta": 7.49,
+     "parte": "antebrazo derecho",
+     "sobre": "pierna derecha",
+     "punto_m": [
+      -0.145,
+      -0.208,
+      0.432
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     1.0,
+     "molestia, cansancio"
+    ],
+    [
+     3.0,
+     "suspiro, mirada perdida"
+    ],
+    [
+     5.2,
+     "esfuerzo leve"
+    ],
+    [
+     6.5,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 7.4
+  },
+  "Capsule_Sad_Sit_Touch_Floor": {
+   "segundos": 7.325,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "Baja la mano derecha al piso y arrastra la palma despacio, mirándola",
+   "captura": "82_05 (300-1100) al 30 %, tronco",
+   "a_mano": [
+    "brazo derecho y arrastre (resbala a propósito entre 1,6 y 4,9 s)"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.5,
+     "hasta": 4.92,
+     "parte": "mano derecha",
+     "sobre": "piso",
+     "punto_m": [
+      -0.334,
+      0.058,
+      0.001
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    },
+    {
+     "segundo": 0.0,
+     "hasta": 7.33,
+     "parte": "antebrazo izquierdo",
+     "sobre": "pierna izquierda",
+     "punto_m": [
+      0.185,
+      -0.184,
+      0.426
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     0.8,
+     "mirada a la mano, ausente"
+    ],
+    [
+     4.0,
+     "tristeza, cejas juntas"
+    ],
+    [
+     6.0,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 7.21
+  },
+  "Capsule_Sad_Sit_Down": {
+   "segundos": 5.167,
+   "bucle": false,
+   "entra": "Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "De parada (Idle) al piso: se agacha, apoya la mano izquierda atrás, se sienta, acomoda los pies",
+   "captura": "114_16 (335-830), cuerpo entero",
+   "a_mano": [
+    "mano que apoya, puesta al alcance",
+    "pasos finales de los pies",
+    "brazos a las rodillas"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.32
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 2.25,
+     "hasta": 3.75,
+     "parte": "mano izquierda",
+     "sobre": "piso",
+     "punto_m": [
+      0.534,
+      0.33,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    },
+    {
+     "segundo": 3.33,
+     "hasta": 5.17,
+     "parte": "cola",
+     "sobre": "piso",
+     "punto_m": [
+      0.027,
+      0.342,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    },
+    {
+     "segundo": 4.84,
+     "hasta": 5.17,
+     "parte": "antebrazo izquierdo",
+     "sobre": "rodillas",
+     "punto_m": [
+      0.208,
+      0.158,
+      0.417
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "cansancio"
+    ],
+    [
+     1.5,
+     "esfuerzo"
+    ],
+    [
+     3.0,
+     "suelta el aire"
+    ],
+    [
+     4.2,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.89
+  },
+  "Capsule_Sad_Stand_Up": {
+   "segundos": 3.917,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Idle",
+   "que_es": "Del piso a parada (Idle): junta los pies, mano derecha al piso, se levanta pesada",
+   "captura": "140_09 (340-590), cuerpo entero",
+   "a_mano": [
+    "mano que apoya, puesta al alcance",
+    "pies a las huellas de Idle",
+    "rodillas menos abiertas"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    -0.32
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 0.87,
+     "hasta": 1.13,
+     "parte": "mano derecha",
+     "sobre": "piso",
+     "punto_m": [
+      -0.384,
+      0.092,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    },
+    {
+     "segundo": 0.0,
+     "hasta": 0.96,
+     "parte": "cola",
+     "sobre": "piso",
+     "punto_m": [
+      0.027,
+      0.022,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    },
+    {
+     "segundo": 1.21,
+     "hasta": 2.33,
+     "parte": "mano izquierda",
+     "sobre": "pierna izquierda",
+     "punto_m": [
+      0.181,
+      -0.114,
+      0.483
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     0.5,
+     "esfuerzo, labios apretados"
+    ],
+    [
+     2.5,
+     "suelta el aire, mareo leve"
+    ],
+    [
+     3.4,
+     "cansancio"
+    ]
+   ],
+   "encadena_otro_desde_s": 3.84
+  },
+  "Capsule_Sad_Stand_Idle": {
+   "segundos": 8.333,
+   "bucle": true,
+   "entra": "Capsule_Sad_Stand_Idle",
+   "sale": "Capsule_Sad_Stand_Idle",
+   "que_es": "Parada, vencida: hombros caídos, cabeza gacha, peso que cambia",
+   "captura": "111_28 (860-1905), cuerpo entero",
+   "a_mano": [
+    "encorvado",
+    "respiración"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía, mirada al piso"
+    ],
+    [
+     4.5,
+     "angustia leve"
+    ],
+    [
+     7.0,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": null
+  },
+  "Capsule_Sad_Stand_Enter": {
+   "segundos": 1.575,
+   "bucle": false,
+   "entra": "Idle",
+   "sale": "Capsule_Sad_Stand_Idle",
+   "que_es": "De Idle a la postura vencida",
+   "captura": "142_05 (70-300), vaivén del tronco",
+   "a_mano": [
+    "paso de una pose a la otra"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "neutra"
+    ],
+    [
+     0.6,
+     "se apaga"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.02
+  },
+  "Capsule_Sad_Stand_Exit": {
+   "segundos": 1.242,
+   "bucle": false,
+   "entra": "Capsule_Sad_Stand_Idle",
+   "sale": "Idle",
+   "que_es": "De la postura vencida a Idle",
+   "captura": "142_05 (70-250), vaivén del tronco",
+   "a_mano": [
+    "paso de una pose a la otra"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     0.6,
+     "neutra, cansada"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.18
+  },
+  "Capsule_Sad_Stand_Look_Out": {
+   "segundos": 5.992,
+   "bucle": false,
+   "entra": "Capsule_Sad_Stand_Idle",
+   "sale": "Capsule_Sad_Stand_Idle",
+   "que_es": "Parada: levanta la vista, mira afuera a un lado y arriba, baja la cabeza con un suspiro",
+   "captura": "111_28 (580-1290), cuerpo",
+   "a_mano": [
+    "mirada",
+    "respiración"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     0.9,
+     "esperanza mínima, mira afuera"
+    ],
+    [
+     3.0,
+     "súplica, mirada arriba"
+    ],
+    [
+     4.3,
+     "alivio que no llega, cierra los ojos"
+    ],
+    [
+     5.2,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 5.9
+  },
+  "Capsule_Sad_Lean_Glass": {
+   "segundos": 8.492,
+   "bucle": false,
+   "entra": "Capsule_Sad_Stand_Idle",
+   "sale": "Capsule_Sad_Stand_Idle",
+   "que_es": "Contra el vidrio: antebrazo izquierdo y frente apoyados, respira, se separa",
+   "captura": "111_28 (870-1880), vaivén del cuerpo",
+   "a_mano": [
+    "inclinación, apoyo de la frente y del brazo"
+   ],
+   "cap0": [
+    0.0,
+    -0.48,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.58,
+     "hasta": 6.25,
+     "parte": "antebrazo y mano izquierdo",
+     "sobre": "vidrio",
+     "punto_m": [
+      0.276,
+      -0.476,
+      1.501
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.4
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     1.5,
+     "ojos cerrados contra el vidrio"
+    ],
+    [
+     3.5,
+     "llanto contenido"
+    ],
+    [
+     6.0,
+     "suspiro, abre los ojos"
+    ],
+    [
+     7.5,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 8.46
+  },
+  "Capsule_Sad_Give_Up": {
+   "segundos": 5.325,
+   "bucle": false,
+   "entra": "Capsule_Sad_Stand_Idle",
+   "sale": "Capsule_Sad_Sit_Glass_Idle",
+   "que_es": "De espaldas al vidrio: se apoya, las piernas ceden, se desliza hasta sentarse",
+   "captura": "111_28 (870-1510), vaivén; el resto a mano",
+   "a_mano": [
+    "todo el descenso, pasos y palmas en el vidrio"
+   ],
+   "cap0": [
+    0.0,
+    0.723,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    -0.025
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.08,
+     "hasta": 3.08,
+     "parte": "mano izquierda",
+     "sobre": "vidrio",
+     "punto_m": [
+      0.412,
+      0.188,
+      0.713
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.4
+    },
+    {
+     "segundo": 1.17,
+     "hasta": 3.17,
+     "parte": "mano derecha",
+     "sobre": "vidrio",
+     "punto_m": [
+      -0.414,
+      0.187,
+      0.715
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.4
+    },
+    {
+     "segundo": 3.75,
+     "hasta": 5.33,
+     "parte": "cola",
+     "sobre": "piso",
+     "punto_m": [
+      0.023,
+      0.019,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "angustia"
+    ],
+    [
+     1.2,
+     "ojos cerrados, rendición"
+    ],
+    [
+     2.0,
+     "llanto contenido"
+    ],
+    [
+     4.0,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.77
+  },
+  "Capsule_Sad_Sit_Glass_Idle": {
+   "segundos": 10.0,
+   "bucle": true,
+   "entra": "Capsule_Sad_Sit_Glass_Idle",
+   "sale": "Capsule_Sad_Sit_Glass_Idle",
+   "que_es": "Sentada con la espalda en el vidrio, respira y suspira",
+   "captura": "82_05 (700-2200), deriva de tronco y cabeza",
+   "a_mano": [
+    "pose",
+    "respiración"
+   ],
+   "cap0": [
+    0.0,
+    0.699,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 0.0,
+     "hasta": 10.0,
+     "parte": "antebrazo izquierdo",
+     "sobre": "pierna izquierda",
+     "punto_m": [
+      0.19,
+      -0.195,
+      0.436
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    },
+    {
+     "segundo": 0.0,
+     "hasta": 10.0,
+     "parte": "antebrazo derecho",
+     "sobre": "pierna derecha",
+     "punto_m": [
+      -0.116,
+      -0.191,
+      0.459
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     4.2,
+     "suspiro largo, ojos cerrados"
+    ],
+    [
+     7.0,
+     "mirada perdida"
+    ]
+   ],
+   "encadena_otro_desde_s": null
+  },
+  "Capsule_Sad_Glass_Up": {
+   "segundos": 4.6,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Glass_Idle",
+   "sale": "Capsule_Sad_Stand_Idle",
+   "que_es": "Se levanta empujando con las piernas y las palmas contra el vidrio",
+   "captura": "ninguna entera: es el recorrido de Give_Up al revés con otro tiempo",
+   "a_mano": [
+    "todo"
+   ],
+   "cap0": [
+    0.0,
+    0.699,
+    0.0
+   ],
+   "avance_m": [
+    -0.0,
+    0.025
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     0.8,
+     "esfuerzo"
+    ],
+    [
+     3.5,
+     "cansancio, angustia"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.49
+  },
+  "Capsule_Sad_Pace_L": {
+   "segundos": 9.0,
+   "bucle": true,
+   "entra": "Capsule_Sad_Pace_L",
+   "sale": "Capsule_Sad_Pace_L",
+   "que_es": "Arrastra los pies en círculo de 0,50 m hacia su izquierda; 4 zancadas (8 pasos) = una vuelta exacta",
+   "captura": "142_05 (caminar deprimido), cuatro zancadas seguidas y distintas",
+   "a_mano": [
+    "camino curvado, tronco y cabeza adelantados al giro",
+    "2 cm más de separación de pies"
+   ],
+   "cap0": [
+    -0.541,
+    0.005,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    -0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía, mirada al piso"
+    ],
+    [
+     4.5,
+     "angustia"
+    ],
+    [
+     7.0,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": null
+  },
+  "Capsule_Sad_Pace_L_Start": {
+   "segundos": 4.542,
+   "bucle": false,
+   "entra": "Capsule_Sad_Stand_Idle",
+   "sale": "Capsule_Sad_Pace_L",
+   "que_es": "Desde el centro, primer paso dudoso y espiral hasta el círculo",
+   "captura": "142_05 (186 en adelante), su propio arranque",
+   "a_mano": [
+    "camino en espiral"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    -0.541,
+    0.005
+   ],
+   "giro_inicio": -220.7,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     2.0,
+     "angustia leve"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.52
+  },
+  "Capsule_Sad_Pace_L_Stop": {
+   "segundos": 2.992,
+   "bucle": false,
+   "entra": "Capsule_Sad_Pace_L",
+   "sale": "Capsule_Sad_Stand_Idle",
+   "que_es": "Del círculo al centro; junta los pies",
+   "captura": "142_05, una zancada, frenada a mano",
+   "a_mano": [
+    "frenada y junta de pies"
+   ],
+   "cap0": [
+    -0.541,
+    0.005,
+    0.0
+   ],
+   "avance_m": [
+    0.541,
+    -0.005
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": -220.7,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     2.2,
+     "suspiro"
+    ]
+   ],
+   "encadena_otro_desde_s": 2.7
+  },
+  "Capsule_Sad_Pace_Line": {
+   "segundos": 9.333,
+   "bucle": true,
+   "entra": "Capsule_Sad_Pace_Line",
+   "sale": "Capsule_Sad_Pace_Line",
+   "que_es": "Ida y vuelta vencida dentro de la cápsula",
+   "captura": "143_29 (pacing) a dos tercios de velocidad, encorvada",
+   "a_mano": [
+    "encorvado",
+    "escala del recorrido"
+   ],
+   "cap0": [
+    -0.05,
+    -0.334,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     4.5,
+     "angustia"
+    ],
+    [
+     7.5,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": null
+  },
+  "Capsule_Sad_Pace_Line_Start": {
+   "segundos": 2.35,
+   "bucle": false,
+   "entra": "Capsule_Sad_Stand_Idle",
+   "sale": "Capsule_Sad_Pace_Line",
+   "que_es": "Del centro al recorrido de ida y vuelta",
+   "captura": "143_29, su propio arranque",
+   "a_mano": [
+    "lugar y giro corregidos"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    -0.05,
+    -0.334
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 2.33
+  },
+  "Capsule_Sad_Pace_Line_Stop": {
+   "segundos": 3.233,
+   "bucle": false,
+   "entra": "Capsule_Sad_Pace_Line",
+   "sale": "Capsule_Sad_Stand_Idle",
+   "que_es": "Del recorrido al centro, queda mirando al otro lado (180°)",
+   "captura": "143_29, final a mano",
+   "a_mano": [
+    "frenada"
+   ],
+   "cap0": [
+    -0.05,
+    -0.334,
+    0.0
+   ],
+   "avance_m": [
+    0.05,
+    0.334
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 180.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     2.0,
+     "suspiro"
+    ]
+   ],
+   "encadena_otro_desde_s": 3.08
+  },
+  "Capsule_Sad_Loop_A": {
+   "segundos": 40.1,
+   "bucle": true,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "Lazo listo: sentada se agarra la cabeza, se para, da una vuelta, mira afuera, vuelve a sentarse",
+   "captura": "suma de los clips de «secuencia»",
+   "a_mano": [
+    "ver cada clip"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": "los de cada clip de «secuencia», sumando su segundo",
+   "cara": [
+    [
+     0.0,
+     "angustia"
+    ],
+    [
+     1.3,
+     "angustia fuerte, ojos apretados, dientes juntos"
+    ],
+    [
+     5.0,
+     "llanto contenido"
+    ],
+    [
+     7.2,
+     "resignación vacía"
+    ],
+    [
+     8.49,
+     "resignación vacía"
+    ],
+    [
+     8.99,
+     "esfuerzo, labios apretados"
+    ],
+    [
+     10.99,
+     "suelta el aire, mareo leve"
+    ],
+    [
+     11.89,
+     "cansancio"
+    ],
+    [
+     12.41,
+     "resignación vacía"
+    ],
+    [
+     14.41,
+     "angustia leve"
+    ],
+    [
+     16.95,
+     "resignación vacía, mirada al piso"
+    ],
+    [
+     21.45,
+     "angustia"
+    ],
+    [
+     23.95,
+     "resignación vacía"
+    ],
+    [
+     25.95,
+     "resignación vacía"
+    ],
+    [
+     28.15,
+     "suspiro"
+    ],
+    [
+     28.94,
+     "resignación vacía"
+    ],
+    [
+     29.84,
+     "esperanza mínima, mira afuera"
+    ],
+    [
+     31.94,
+     "súplica, mirada arriba"
+    ],
+    [
+     33.24,
+     "alivio que no llega, cierra los ojos"
+    ],
+    [
+     34.14,
+     "resignación vacía"
+    ],
+    [
+     34.93,
+     "cansancio"
+    ],
+    [
+     36.43,
+     "esfuerzo"
+    ],
+    [
+     37.93,
+     "suelta el aire"
+    ],
+    [
+     39.13,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": null,
+   "secuencia": [
+    [
+     0.0,
+     "Capsule_Sad_Sit_Hold_Head"
+    ],
+    [
+     8.492,
+     "Capsule_Sad_Stand_Up_Sad"
+    ],
+    [
+     12.408,
+     "Capsule_Sad_Pace_L_Start"
+    ],
+    [
+     16.95,
+     "Capsule_Sad_Pace_L"
+    ],
+    [
+     25.95,
+     "Capsule_Sad_Pace_L_Stop"
+    ],
+    [
+     28.942,
+     "Capsule_Sad_Stand_Look_Out"
+    ],
+    [
+     34.933,
+     "Capsule_Sad_Sit_Down_Sad"
+    ]
+   ]
+  },
+  "Capsule_Sad_Pace_R": {
+   "segundos": 9.0,
+   "bucle": true,
+   "entra": "Capsule_Sad_Pace_R",
+   "sale": "Capsule_Sad_Pace_R",
+   "que_es": "Arrastra los pies en círculo de 0,50 m hacia su derecha; 4 zancadas (8 pasos) = una vuelta exacta",
+   "captura": "142_05 (caminar deprimido), cuatro zancadas seguidas y distintas (toma espejada)",
+   "a_mano": [
+    "camino curvado, tronco y cabeza adelantados al giro",
+    "2 cm más de separación de pies"
+   ],
+   "cap0": [
+    0.541,
+    0.005,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    -0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía, mirada al piso"
+    ],
+    [
+     4.5,
+     "angustia"
+    ],
+    [
+     7.0,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": null
+  },
+  "Capsule_Sad_Pace_R_Start": {
+   "segundos": 4.542,
+   "bucle": false,
+   "entra": "Capsule_Sad_Stand_Idle",
+   "sale": "Capsule_Sad_Pace_R",
+   "que_es": "Desde el centro, primer paso dudoso y espiral hasta el círculo",
+   "captura": "142_05 (186 en adelante), su propio arranque (toma espejada)",
+   "a_mano": [
+    "camino en espiral"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.541,
+    0.005
+   ],
+   "giro_inicio": 220.8,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     2.0,
+     "angustia leve"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.53
+  },
+  "Capsule_Sad_Pace_R_Stop": {
+   "segundos": 2.992,
+   "bucle": false,
+   "entra": "Capsule_Sad_Pace_R",
+   "sale": "Capsule_Sad_Stand_Idle",
+   "que_es": "Del círculo al centro; junta los pies",
+   "captura": "142_05, una zancada, frenada a mano (toma espejada)",
+   "a_mano": [
+    "frenada y junta de pies"
+   ],
+   "cap0": [
+    0.541,
+    0.005,
+    0.0
+   ],
+   "avance_m": [
+    -0.541,
+    -0.005
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 220.8,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     2.2,
+     "suspiro"
+    ]
+   ],
+   "encadena_otro_desde_s": 2.78
+  },
+  "Capsule_Sad_Sit_Down_Sad": {
+   "segundos": 5.167,
+   "bucle": false,
+   "entra": "Capsule_Sad_Stand_Idle",
+   "sale": "Capsule_Sad_Sit_Idle",
+   "que_es": "De parada vencida (Stand_Idle) al piso: se agacha, apoya la mano izquierda atrás, se sienta, acomoda los pies",
+   "captura": "114_16 (335-830), cuerpo entero",
+   "a_mano": [
+    "mano que apoya, puesta al alcance",
+    "pasos finales de los pies",
+    "brazos a las rodillas"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.32
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 2.25,
+     "hasta": 3.75,
+     "parte": "mano izquierda",
+     "sobre": "piso",
+     "punto_m": [
+      0.534,
+      0.33,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    },
+    {
+     "segundo": 3.33,
+     "hasta": 5.17,
+     "parte": "cola",
+     "sobre": "piso",
+     "punto_m": [
+      0.027,
+      0.342,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    },
+    {
+     "segundo": 4.84,
+     "hasta": 5.17,
+     "parte": "antebrazo izquierdo",
+     "sobre": "rodillas",
+     "punto_m": [
+      0.208,
+      0.158,
+      0.417
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "cansancio"
+    ],
+    [
+     1.5,
+     "esfuerzo"
+    ],
+    [
+     3.0,
+     "suelta el aire"
+    ],
+    [
+     4.2,
+     "resignación vacía"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.89
+  },
+  "Capsule_Sad_Stand_Up_Sad": {
+   "segundos": 3.917,
+   "bucle": false,
+   "entra": "Capsule_Sad_Sit_Idle",
+   "sale": "Capsule_Sad_Stand_Idle",
+   "que_es": "Del piso a parada vencida (Stand_Idle): junta los pies, mano derecha al piso, se levanta pesada",
+   "captura": "140_09 (340-590), cuerpo entero",
+   "a_mano": [
+    "mano que apoya, puesta al alcance",
+    "pies a las huellas de Idle",
+    "rodillas menos abiertas"
+   ],
+   "cap0": [
+    0.0,
+    0.32,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    -0.32
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 0.87,
+     "hasta": 1.13,
+     "parte": "mano derecha",
+     "sobre": "piso",
+     "punto_m": [
+      -0.384,
+      0.092,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    },
+    {
+     "segundo": 0.0,
+     "hasta": 0.96,
+     "parte": "cola",
+     "sobre": "piso",
+     "punto_m": [
+      0.027,
+      0.022,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    },
+    {
+     "segundo": 1.21,
+     "hasta": 2.33,
+     "parte": "mano izquierda",
+     "sobre": "pierna izquierda",
+     "punto_m": [
+      0.181,
+      -0.114,
+      0.483
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.3
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "resignación vacía"
+    ],
+    [
+     0.5,
+     "esfuerzo, labios apretados"
+    ],
+    [
+     2.5,
+     "suelta el aire, mareo leve"
+    ],
+    [
+     3.4,
+     "cansancio"
+    ]
+   ],
+   "encadena_otro_desde_s": 3.55
+  }
+ },
+ "inquieta": {
+  "Capsule_Rest_Idle": {
+   "segundos": 8.667,
+   "bucle": true,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Inquieta: cambia el peso, da pasitos, mira alrededor, se frota las manos",
+   "captura": "137_28 (1758-2850) cuerpo entero; frotado 80_41",
+   "a_mano": [
+    "manos juntas adelante",
+    "respiración corta"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 0.0,
+     "hasta": 8.67,
+     "parte": "mano derecha",
+     "sobre": "brazo izquierdo",
+     "punto_m": [
+      0.141,
+      -0.323,
+      1.001
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.1
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "ansiedad, mirada que salta"
+    ],
+    [
+     2.0,
+     "ansiedad, labios apretados"
+    ],
+    [
+     4.5,
+     "escucha algo, ojos abiertos"
+    ],
+    [
+     6.5,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": null
+  },
+  "Capsule_Rest_Neck": {
+   "segundos": 4.583,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Se frota la nuca con la mano derecha, mira al piso",
+   "captura": "137_28 (232-700), cuerpo entero",
+   "a_mano": [
+    "brazos"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.02,
+     "hasta": 2.88,
+     "parte": "mano derecha",
+     "sobre": "cuerpo",
+     "punto_m": [
+      -0.159,
+      -0.062,
+      1.455
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.15
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ],
+    [
+     1.0,
+     "ojos cerrados, tensión"
+    ],
+    [
+     3.3,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.52
+  },
+  "Capsule_Rest_Mouth": {
+   "segundos": 5.833,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Nudillos en la boca, el otro brazo cruzado; mira a un lado y al otro",
+   "captura": "40_10 (70-700), cuerpo entero",
+   "a_mano": [
+    "brazos"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.04,
+     "hasta": 4.35,
+     "parte": "mano derecha",
+     "sobre": "cabeza",
+     "punto_m": [
+      0.101,
+      -0.115,
+      1.45
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.15
+    },
+    {
+     "segundo": 1.29,
+     "hasta": 4.42,
+     "parte": "mano izquierda",
+     "sobre": "cuerpo",
+     "punto_m": [
+      -0.001,
+      -0.14,
+      0.975
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.15
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ],
+    [
+     1.0,
+     "preocupación, muerde los nudillos"
+    ],
+    [
+     3.5,
+     "mira de golpe al otro lado, ojos abiertos"
+    ],
+    [
+     4.8,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 5.77
+  },
+  "Capsule_Rest_Leg": {
+   "segundos": 5.167,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Pierna nerviosa: el talón derecho golpetea en dos tandas",
+   "captura": "40_10 (4580-5200), cuerpo",
+   "a_mano": [
+    "golpeteo del talón",
+    "brazos"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 0.17,
+     "hasta": 5.01,
+     "parte": "mano derecha",
+     "sobre": "brazo izquierdo",
+     "punto_m": [
+      0.022,
+      -0.344,
+      0.996
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.1
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ],
+    [
+     0.6,
+     "impaciencia, mandíbula tensa"
+    ],
+    [
+     4.6,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 5.11
+  },
+  "Capsule_Rest_Tap_Glass": {
+   "segundos": 6.325,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Contra el vidrio: palma izquierda apoyada, golpea con los nudillos en dos tandas, mira afuera",
+   "captura": "40_11 (10-640), cuerpo",
+   "a_mano": [
+    "brazos y golpes"
+   ],
+   "cap0": [
+    0.0,
+    -0.48,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.04,
+     "hasta": 4.6,
+     "parte": "mano izquierda",
+     "sobre": "vidrio",
+     "punto_m": [
+      0.222,
+      -0.497,
+      1.303
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.4
+    },
+    {
+     "segundo": 1.43,
+     "hasta": null,
+     "parte": "mano derecha",
+     "sobre": "vidrio",
+     "punto_m": [
+      -0.124,
+      -0.512,
+      1.388
+     ],
+     "tipo": "golpe",
+     "fuerza_sugerida": 0.35
+    },
+    {
+     "segundo": 1.69,
+     "hasta": null,
+     "parte": "mano derecha",
+     "sobre": "vidrio",
+     "punto_m": [
+      -0.124,
+      -0.512,
+      1.388
+     ],
+     "tipo": "golpe",
+     "fuerza_sugerida": 0.35
+    },
+    {
+     "segundo": 1.96,
+     "hasta": null,
+     "parte": "mano derecha",
+     "sobre": "vidrio",
+     "punto_m": [
+      -0.1,
+      -0.515,
+      1.41
+     ],
+     "tipo": "golpe",
+     "fuerza_sugerida": 0.35
+    },
+    {
+     "segundo": 3.1,
+     "hasta": null,
+     "parte": "mano derecha",
+     "sobre": "vidrio",
+     "punto_m": [
+      -0.098,
+      -0.515,
+      1.398
+     ],
+     "tipo": "golpe",
+     "fuerza_sugerida": 0.35
+    },
+    {
+     "segundo": 3.3,
+     "hasta": null,
+     "parte": "mano derecha",
+     "sobre": "vidrio",
+     "punto_m": [
+      -0.098,
+      -0.515,
+      1.398
+     ],
+     "tipo": "golpe",
+     "fuerza_sugerida": 0.35
+    },
+    {
+     "segundo": 3.49,
+     "hasta": null,
+     "parte": "mano derecha",
+     "sobre": "vidrio",
+     "punto_m": [
+      -0.098,
+      -0.515,
+      1.399
+     ],
+     "tipo": "golpe",
+     "fuerza_sugerida": 0.35
+    },
+    {
+     "segundo": 3.72,
+     "hasta": null,
+     "parte": "mano derecha",
+     "sobre": "vidrio",
+     "punto_m": [
+      -0.098,
+      -0.515,
+      1.399
+     ],
+     "tipo": "golpe",
+     "fuerza_sugerida": 0.35
+    },
+    {
+     "segundo": 3.92,
+     "hasta": null,
+     "parte": "mano derecha",
+     "sobre": "vidrio",
+     "punto_m": [
+      -0.098,
+      -0.515,
+      1.399
+     ],
+     "tipo": "golpe",
+     "fuerza_sugerida": 0.35
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ],
+    [
+     1.3,
+     "súplica, «¿hay alguien?»"
+    ],
+    [
+     2.1,
+     "espera, ojos abiertos"
+    ],
+    [
+     3.1,
+     "desesperación contenida"
+    ],
+    [
+     4.3,
+     "alivio que no llega"
+    ],
+    [
+     5.4,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 6.26
+  },
+  "Capsule_Rest_Startle": {
+   "segundos": 4.325,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Se sobresalta, mira atrás, se queda dura, mira al otro lado, afloja",
+   "captura": "79_73 (48-470), cuerpo entero",
+   "a_mano": [
+    "sacudida inicial de hombros y cabeza",
+    "manos adelante"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "sobresalto: ojos muy abiertos, boca abierta"
+    ],
+    [
+     0.4,
+     "miedo, mira atrás"
+    ],
+    [
+     1.6,
+     "miedo contenido, respiración corta"
+    ],
+    [
+     3.3,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.21
+  },
+  "Capsule_Rest_Look_Up": {
+   "segundos": 5.5,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Busca una salida arriba, de un lado al otro, se rinde",
+   "captura": "40_11 (20-650), cuerpo",
+   "a_mano": [
+    "mirada, brazos"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ],
+    [
+     0.8,
+     "mira arriba, boca entreabierta, busca"
+    ],
+    [
+     3.9,
+     "alivio que no llega"
+    ],
+    [
+     4.8,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 5.43
+  },
+  "Capsule_Rest_Hug": {
+   "segundos": 6.825,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Se abraza, se frota los brazos, se encoge",
+   "captura": "79_68 (92-905), cuerpo",
+   "a_mano": [
+    "brazos; frotado de 80_41"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.17,
+     "hasta": 5.17,
+     "parte": "mano izquierda",
+     "sobre": "brazo derecho",
+     "punto_m": [
+      -0.091,
+      -0.193,
+      1.078
+     ],
+     "tipo": "roce",
+     "fuerza_sugerida": 0.1
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ],
+    [
+     1.0,
+     "miedo contenido, labios apretados"
+    ],
+    [
+     3.5,
+     "llanto contenido"
+    ],
+    [
+     5.5,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 6.75
+  },
+  "Capsule_Rest_Crouch": {
+   "segundos": 4.908,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Se agacha, mira la junta del piso con el vidrio, toca el piso, se para",
+   "captura": "139_06 (54-560), cuerpo entero",
+   "a_mano": [
+    "más abajo que la captura",
+    "mano al piso"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [
+    {
+     "segundo": 1.58,
+     "hasta": 2.27,
+     "parte": "mano derecha",
+     "sobre": "piso",
+     "punto_m": [
+      -0.448,
+      -0.281,
+      0.0
+     ],
+     "tipo": "apoyo",
+     "fuerza_sugerida": 0.5
+    }
+   ],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ],
+    [
+     1.0,
+     "concentrada, busca"
+    ],
+    [
+     2.5,
+     "nada: frustración"
+    ],
+    [
+     4.0,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 4.83
+  },
+  "Capsule_Rest_Turn_L": {
+   "segundos": 2.5,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Media vuelta nerviosa en el lugar hacia su izquierda (180°)",
+   "captura": "69_16 (120-640), cuerpo",
+   "a_mano": [
+    "ajuste del ángulo, brazos"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 180.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "ansiedad, los ojos van primero a la izquierda"
+    ]
+   ],
+   "encadena_otro_desde_s": 2.44
+  },
+  "Capsule_Rest_Turn_R": {
+   "segundos": 2.183,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Media vuelta nerviosa en el lugar hacia su derecha (180°)",
+   "captura": "69_18 (296-630), cuerpo",
+   "a_mano": [
+    "ajuste del ángulo, brazos"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": -180.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "ansiedad, los ojos van primero a la derecha"
+    ]
+   ],
+   "encadena_otro_desde_s": 2.12
+  },
+  "Capsule_Rest_Pace": {
+   "segundos": 6.5,
+   "bucle": true,
+   "entra": "Capsule_Rest_Pace",
+   "sale": "Capsule_Rest_Pace",
+   "que_es": "Ida y vuelta nerviosa con una vuelta cerrada en el medio",
+   "captura": "143_29 (pacing, 217-961), cuerpo entero",
+   "a_mano": [
+    "recorrido achicado a 0,69",
+    "cierre del lazo"
+   ],
+   "cap0": [
+    -0.056,
+    -0.333,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ],
+    [
+     2.2,
+     "piensa, mirada al piso"
+    ],
+    [
+     4.0,
+     "ansiedad, mira afuera"
+    ],
+    [
+     5.5,
+     "impaciencia"
+    ]
+   ],
+   "encadena_otro_desde_s": null
+  },
+  "Capsule_Rest_Pace_Enter": {
+   "segundos": 1.825,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Pace",
+   "que_es": "Desde el centro al primer cuadro de Pace",
+   "captura": "143_29 (6-217), su arranque",
+   "a_mano": [
+    "lugar corregido"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    -0.056,
+    -0.333
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.81
+  },
+  "Capsule_Rest_Pace_Exit": {
+   "segundos": 2.283,
+   "bucle": false,
+   "entra": "Capsule_Rest_Pace",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "De Pace al centro; queda mirando al otro lado (180°)",
+   "captura": "143_29 (217-365)",
+   "a_mano": [
+    "frenada y junta de pies"
+   ],
+   "cap0": [
+    -0.056,
+    -0.333,
+    0.0
+   ],
+   "avance_m": [
+    0.056,
+    0.333
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 180.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ],
+    [
+     1.6,
+     "suelta el aire, no alcanza"
+    ]
+   ],
+   "encadena_otro_desde_s": 2.18
+  },
+  "Capsule_Rest_Pace_Tight": {
+   "segundos": 6.0,
+   "bucle": true,
+   "entra": "Capsule_Rest_Pace_Tight",
+   "sale": "Capsule_Rest_Pace_Tight",
+   "que_es": "Vueltas cortas, amagos y cambios de idea en menos de un metro",
+   "captura": "17_02 (walk with anger, frustration, 2959-3643), cuerpo entero",
+   "a_mano": [
+    "cierre del lazo"
+   ],
+   "cap0": [
+    0.328,
+    -0.194,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "frustración"
+    ],
+    [
+     2.0,
+     "angustia, mirada que salta"
+    ],
+    [
+     4.0,
+     "frustración, dientes apretados"
+    ]
+   ],
+   "encadena_otro_desde_s": null
+  },
+  "Capsule_Rest_Pace_Tight_Enter": {
+   "segundos": 0.833,
+   "bucle": false,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Pace_Tight",
+   "que_es": "Del centro a Pace_Tight",
+   "captura": "17_02, final de su propio lazo",
+   "a_mano": [
+    "lugar y giro corregidos"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.328,
+    -0.194
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 0.82
+  },
+  "Capsule_Rest_Pace_Tight_Exit": {
+   "segundos": 1.492,
+   "bucle": false,
+   "entra": "Capsule_Rest_Pace_Tight",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "De Pace_Tight al centro; queda mirando a -75°",
+   "captura": "17_02, comienzo de su lazo, frenada a mano",
+   "a_mano": [
+    "frenada"
+   ],
+   "cap0": [
+    0.328,
+    -0.194,
+    0.0
+   ],
+   "avance_m": [
+    -0.328,
+    0.194
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": -75.0,
+   "contactos": [],
+   "cara": [
+    [
+     0,
+     "frustración"
+    ],
+    [
+     0.9,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": 1.38
+  },
+  "Capsule_Rest_Loop_A": {
+   "segundos": 33.35,
+   "bucle": true,
+   "entra": "Capsule_Rest_Idle",
+   "sale": "Capsule_Rest_Idle",
+   "que_es": "Lazo listo: nudillos en la boca, camina, busca arriba, se sobresalta, gira, se frota la nuca",
+   "captura": "suma de los clips de «secuencia»",
+   "a_mano": [
+    "ver cada clip"
+   ],
+   "cap0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "avance_m": [
+    0.0,
+    0.0
+   ],
+   "giro_inicio": 0.0,
+   "giro_fin": 0.0,
+   "contactos": "los de cada clip de «secuencia», sumando su segundo",
+   "cara": [
+    [
+     0.0,
+     "ansiedad"
+    ],
+    [
+     1.0,
+     "preocupación, muerde los nudillos"
+    ],
+    [
+     3.5,
+     "mira de golpe al otro lado, ojos abiertos"
+    ],
+    [
+     4.8,
+     "ansiedad"
+    ],
+    [
+     5.83,
+     "ansiedad"
+    ],
+    [
+     7.66,
+     "ansiedad"
+    ],
+    [
+     9.86,
+     "piensa, mirada al piso"
+    ],
+    [
+     11.66,
+     "ansiedad, mira afuera"
+    ],
+    [
+     13.16,
+     "impaciencia"
+    ],
+    [
+     14.16,
+     "ansiedad"
+    ],
+    [
+     15.76,
+     "suelta el aire, no alcanza"
+    ],
+    [
+     16.44,
+     "ansiedad"
+    ],
+    [
+     17.24,
+     "mira arriba, boca entreabierta, busca"
+    ],
+    [
+     20.34,
+     "alivio que no llega"
+    ],
+    [
+     21.24,
+     "ansiedad"
+    ],
+    [
+     21.94,
+     "sobresalto: ojos muy abiertos, boca abierta"
+    ],
+    [
+     22.34,
+     "miedo, mira atrás"
+    ],
+    [
+     23.54,
+     "miedo contenido, respiración corta"
+    ],
+    [
+     25.24,
+     "ansiedad"
+    ],
+    [
+     26.27,
+     "ansiedad, los ojos van primero a la izquierda"
+    ],
+    [
+     28.77,
+     "ansiedad"
+    ],
+    [
+     29.77,
+     "ojos cerrados, tensión"
+    ],
+    [
+     32.07,
+     "ansiedad"
+    ]
+   ],
+   "encadena_otro_desde_s": null,
+   "secuencia": [
+    [
+     0.0,
+     "Capsule_Rest_Mouth"
+    ],
+    [
+     5.833,
+     "Capsule_Rest_Pace_Enter"
+    ],
+    [
+     7.658,
+     "Capsule_Rest_Pace"
+    ],
+    [
+     14.158,
+     "Capsule_Rest_Pace_Exit"
+    ],
+    [
+     16.442,
+     "Capsule_Rest_Look_Up"
+    ],
+    [
+     21.942,
+     "Capsule_Rest_Startle"
+    ],
+    [
+     26.267,
+     "Capsule_Rest_Turn_L"
+    ],
+    [
+     28.767,
+     "Capsule_Rest_Neck"
+    ]
+   ]
+  }
+ }
+}
