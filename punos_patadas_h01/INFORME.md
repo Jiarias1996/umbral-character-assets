@@ -35,6 +35,7 @@ Fecha: 01/01/2027. Rama: `punos-patadas-h01`, que sale de `caminata-captura-real
   - La altura de los golpes de puño y de la patada baja. Los directos pegaban a la altura del pecho y los subí a la cara, girando el hombro hasta 14 grados. En `Punch_Desperate`, 34.
   - El brazo que no pega, que en la captura bajaba de más y acá vuelve en parte a cubrir.
   - La mirada, que sigue al rival, y el giro del pie de apoyo en las patadas.
+  - Dónde apoyan los pies en los golpes en guardia. En las tomas de boxeo la pisada es más abierta; acá quedan en la huella de la guardia para no patinar, y las piernas se acomodan a eso.
   - Algunas partes van más rápido que en la toma, hasta 2 veces, en la vuelta del rodillazo.
 
 ## 3. Comprobado
@@ -51,6 +52,7 @@ Fecha: 01/01/2027. Rama: `punos-patadas-h01`, que sale de `caminata-captura-real
 - Los puños en guardia salen de un boxeador. Pega mejor que una persona común.
 - `Punch_Desperate` es el más retocado: en la toma, la mano iba más abajo.
 - `Knee_Strike` es lento (3 m/s) y le falta la otra mitad: el rival agarrado.
+- `Punch_Hook` es un gancho abierto: barre de costado, pero con el codo a 130 grados, no a 90.
 - `Punch_Combo` arranca con un primer golpe corto, con el codo doblado.
 - Solo pega con las manos vacías. No hay culatazo ni golpes con un arma en la mano.
 - No hay pasos en guardia: para acercarse o alejarse hay que pasar por `Fight_Exit`.
@@ -66,5 +68,6 @@ Fecha: 01/01/2027. Rama: `punos-patadas-h01`, que sale de `caminata-captura-real
 ## 6. Archivos
 
 - `videos/humano01_punos_patadas.mp4`: los golpes viejos contra los nuevos, cada golpe al lado de su captura, y una pelea encadenada.
+- `img/golpes_en_el_contacto.jpg`: los once golpes en el momento en que llegan.
 - `COMO_USARLO_EN_GODOT.md`, `LICENCIAS.md`, `datos/eventos.json`.
 - `MOVIMIENTOS_FALTANTES.md`: la lista puesta al día. Salen `Punch` y `Kick`; quedan 132, 30 imprescindibles.
