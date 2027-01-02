@@ -1,0 +1,310 @@
+{
+ "heridos": {
+  "Injured_Enter": {
+   "variante": "01 (limpR1)",
+   "fuente": "ritmo con que se dobla o endereza: CMU 77_24 cuadros 30-150; poses: Idle e Injured_Idle",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 7, 5, 8; mezcla entre las dos poses, camino de la mano; mano apoyada en la ropa: derecha en el tronco"
+  },
+  "Injured_Idle": {
+   "variante": "01 (limpR1)",
+   "fuente": "vaiven: 100STYLE LimpRight_ID cuadros 470 en adelante, 5.0 s (ganancia 2.2); postura: promedio de CMU 91_24 cuadros 947-1383",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 7, 5, 8; respiracion corta; puntada de dolor; peso sobre la pierna sana y talon levantado; mano apoyada en la ropa: derecha en el tronco"
+  },
+  "Injured_Exit": {
+   "variante": "01 (limpR1)",
+   "fuente": "ritmo con que se dobla o endereza: CMU 77_22 cuadros 1310-1425; poses: Idle e Injured_Idle",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 7, 5, 8; mezcla entre las dos poses, camino de la mano; mano apoyada en la ropa: derecha en el tronco"
+  },
+  "Injured_Walk_Start": {
+   "variante": "01 (limpR1)",
+   "fuente": "CMU 91_24 cuadros 947-1383",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 7, 5, 8; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo; mano apoyada en la ropa: derecha en el tronco"
+  },
+  "Injured_Walk": {
+   "variante": "01 (limpR1)",
+   "fuente": "CMU 91_24 cuadros 947-1383",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 7, 5, 8; mano apoyada en la ropa: derecha en el tronco"
+  },
+  "Injured_Walk_Stop": {
+   "variante": "01 (limpR1)",
+   "fuente": "CMU 91_24 cuadros 947-1383",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 7, 5, 8; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo; mano apoyada en la ropa: derecha en el tronco"
+  },
+  "Injured_Stumble": {
+   "variante": "01 (limpR1)",
+   "fuente": "CMU 91_24 cuadros 947-1383; la pierna que cede: CMU 77_20 cuadros 1222-1335",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 7, 5, 8; brazos que se abren; mano apoyada en la ropa: derecha en el tronco"
+  },
+  "Limp_Walk_Start": {
+   "variante": "01 (xdragR)",
+   "fuente": "100STYLE DragRightLeg_FW cuadros 3125-3311",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 6, 4, 6; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo"
+  },
+  "Limp_Walk": {
+   "variante": "01 (xdragR)",
+   "fuente": "100STYLE DragRightLeg_FW cuadros 3125-3311",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 6, 4, 6"
+  },
+  "Limp_Walk_Stop": {
+   "variante": "01 (xdragR)",
+   "fuente": "100STYLE DragRightLeg_FW cuadros 3125-3311",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 6, 4, 6; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo"
+  },
+  "Limp_Run_Start": {
+   "variante": "01 (rlimpR)",
+   "fuente": "100STYLE LimpRight_FR cuadros 4219-4311",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 6, 3, 3; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo"
+  },
+  "Limp_Run": {
+   "variante": "01 (rlimpR)",
+   "fuente": "100STYLE LimpRight_FR cuadros 4219-4311",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 6, 3, 3"
+  },
+  "Limp_Run_Stop": {
+   "variante": "01 (rlimpR)",
+   "fuente": "100STYLE LimpRight_FR cuadros 4219-4311",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 6, 3, 3; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo"
+  }
+ },
+ "muertes": {
+  "Death_Back": {
+   "variante": "atras_gira:1013",
+   "como": "el golpe le da en un hombro: gira y cae de costado",
+   "fuente": "CMU 76_11 cuadros 60-218, hasta el cuadro 17 del clip; despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": false,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida)"
+  },
+  "Death_Front": {
+   "variante": "frente_tropieza:1020",
+   "como": "sale a los tropezones y cae a lo largo",
+   "fuente": "CMU 142_02 cuadros 284-452, hasta el cuadro 34 del clip; despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": false,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida)"
+  },
+  "Death_Left": {
+   "variante": "lado_cruza:1015",
+   "como": "cruza los pies y cae de lado",
+   "fuente": "CMU 19_03 cuadros 210-372, hasta el cuadro 43 del clip; despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": true,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida)"
+  },
+  "Death_Collapse": {
+   "variante": "col_torcido:1012",
+   "como": "falla primero una pierna y cae girando sobre ella",
+   "fuente": "el Idle de la persona (sin pasos); despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": false,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida)"
+  },
+  "Death_Slow": {
+   "variante": "lenta_lado:1015",
+   "como": "se arrodilla, aguanta y cae de costado",
+   "fuente": "CMU 76_11 cuadros 60-218, hasta el cuadro 35 del clip; despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": false,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida); equilibrio de rodillas ayudado"
+  },
+  "Hit_Front": {
+   "variante": "a",
+   "fuente": "CMU 76_11 cuadros 60-218; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": false,
+   "a_mano": "fuerza 1.0, empuje 62 N s (para 75 kg), ritmo 1.0"
+  },
+  "Hit_Back": {
+   "variante": "a",
+   "fuente": "CMU 19_05 cuadros 169-297; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": false,
+   "a_mano": "fuerza 1.0, empuje 60 N s (para 75 kg), ritmo 1.0"
+  },
+  "Hit_Left": {
+   "variante": "a",
+   "fuente": "CMU 19_06 cuadros 130-286; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": false,
+   "a_mano": "fuerza 1.0, empuje 55 N s (para 75 kg), ritmo 1.0"
+  },
+  "Hit_Right": {
+   "variante": "b",
+   "fuente": "CMU 19_03 cuadros 210-372; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": true,
+   "a_mano": "fuerza 1.0, empuje 55 N s (para 75 kg), ritmo 1.0"
+  },
+  "Stagger_Back": {
+   "variante": "a",
+   "fuente": "CMU 76_11 cuadros 59-347; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": false,
+   "a_mano": "fuerza 1.0, empuje 70 N s (para 75 kg), ritmo 1.0"
+  },
+  "Knockdown_Back": {
+   "variante": "Hit_Front>a",
+   "fuente": "CMU 76_11 cuadros 60-218 (arranque); despues simulacion fisica de un cuerpo despierto que termina en su Down_Back_Idle",
+   "espejo": false,
+   "a_mano": "empuje, brazos que buscan el piso, medio segundo final llevado a la pose exacta"
+  },
+  "Down_Back_Idle": {
+   "variante": "a",
+   "fuente": "pose de CMU 140_08 asentada en el simulador sobre su cuerpo + temblor minimo de CMU 113_08",
+   "espejo": false,
+   "a_mano": "respiracion con claves"
+  },
+  "GetUp_Back": {
+   "variante": "a",
+   "fuente": "CMU 140_08 cuadros 120-657",
+   "espejo": false,
+   "a_mano": "apoyo de manos, codos, rodillas y pies en el piso"
+  },
+  "Knockdown_Front": {
+   "variante": "Hit_Back>a",
+   "fuente": "CMU 19_05 cuadros 169-297 (arranque); despues simulacion fisica de un cuerpo despierto que termina en su Down_Front_Idle",
+   "espejo": false,
+   "a_mano": "empuje, brazos que buscan el piso, medio segundo final llevado a la pose exacta"
+  },
+  "Down_Front_Idle": {
+   "variante": "a",
+   "fuente": "pose de CMU 140_01 asentada en el simulador sobre su cuerpo + temblor minimo de CMU 114_02",
+   "espejo": false,
+   "a_mano": "respiracion con claves"
+  },
+  "GetUp_Front": {
+   "variante": "a",
+   "fuente": "CMU 140_01 cuadros 114-627",
+   "espejo": false,
+   "a_mano": "apoyo de manos, codos, rodillas y pies en el piso"
+  }
+ },
+ "estados": {
+  "Idle": {
+   "variante": "113_21",
+   "fuente": "CMU 113_21 cuadros 10-1350 (a 120 Hz)",
+   "espejo": false,
+   "a_mano": "respiracion, dedos, 0,67 s de mezcla con la pose de Idle en cada extremo, amplitud bajada"
+  },
+  "Idle_Gesture_A": {
+   "variante": "reloj",
+   "fuente": "CMU 40_10 cuadros 560-800",
+   "espejo": false,
+   "a_mano": "dedos, mezcla de entrada y salida, manos apoyadas en la ropa de cada uno"
+  },
+  "Idle_Gesture_B": {
+   "variante": "pelo",
+   "fuente": "CMU 79_84 cuadros 50-350 y 640-874",
+   "espejo": false,
+   "a_mano": "dedos, mezcla de entrada y salida, manos apoyadas en la ropa de cada uno"
+  },
+  "Idle_Gesture_C": {
+   "variante": "frio2",
+   "fuente": "CMU 80_42 cuadros 90-480 y 1000-1230",
+   "espejo": false,
+   "a_mano": "dedos, mezcla de entrada y salida, manos apoyadas en la ropa de cada uno"
+  },
+  "Idle_Look_Around": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 77_04",
+   "espejo": false,
+   "a_mano": ""
+  },
+  "Scared_Enter": {
+   "variante": "mira",
+   "fuente": "CMU 79_73 cuadros 30-136",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Scared_Idle": {
+   "variante": "mira",
+   "fuente": "CMU 79_73 cuadros 136-640 a 1.0 de velocidad",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Scared_Exit": {
+   "variante": "mira",
+   "fuente": "CMU 79_73 cuadros 640-800",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Idle_Alert_Enter": {
+   "variante": "tensa",
+   "fuente": "CMU 40_10 cuadros 120-205",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Idle_Alert": {
+   "variante": "tensa",
+   "fuente": "CMU 40_10 cuadros 205-555 a 0.8 de velocidad",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Idle_Alert_Exit": {
+   "variante": "tensa",
+   "fuente": "CMU 40_10 cuadros sigue el bucle y afloja",
+   "espejo": false,
+   "a_mano": "la salida es una mezcla de 0,95 a 1,1 s desde el bucle hasta Idle; dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Cower_Enter": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 77_09",
+   "espejo": false,
+   "a_mano": ""
+  },
+  "Cower_Idle": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 77_09",
+   "espejo": false,
+   "a_mano": ""
+  },
+  "Cower_Exit": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 77_09",
+   "espejo": false,
+   "a_mano": ""
+  },
+  "Scared_Walk": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 142_17",
+   "espejo": false,
+   "a_mano": ""
+  },
+  "Scared_Walk_Start": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 142_17",
+   "espejo": false,
+   "a_mano": ""
+  },
+  "Scared_Walk_Stop": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 142_17",
+   "espejo": false,
+   "a_mano": ""
+  },
+  "Scared_Run": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 09_07 y 100STYLE Followed_FR",
+   "espejo": false,
+   "a_mano": ""
+  },
+  "Scared_Run_Start": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 09_07 y 100STYLE Followed_FR",
+   "espejo": false,
+   "a_mano": ""
+  },
+  "Scared_Run_Stop": {
+   "variante": "la de la tanda anterior (no se toca)",
+   "fuente": "CMU 09_07 y 100STYLE Followed_FR",
+   "espejo": false,
+   "a_mano": ""
+  }
+ },
+ "marcha_y_armas": {
+  "nota": "las tomas están en las carpetas *_h01"
+ }
+}

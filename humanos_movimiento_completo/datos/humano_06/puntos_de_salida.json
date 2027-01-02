@@ -5,11 +5,12 @@
   "exacto": "la pose coincide (menos de 0,05 mm): se corta sin cruce",
   "con_armas": "la misma tabla vale con el prefijo Pistol_Low_, Shotgun_Low_ y, menos en lo que corre, Pistol_Aim_ y Shotgun_Aim_",
   "ciclos": {
-   "Walk": 2.4167,
-   "Run": 0.7833,
-   "Idle": 7.0667,
+   "Walk": 2.417,
+   "Run": 0.783,
+   "Idle": 12.033,
    "Walk_Back": 3.1
-  }
+  },
+  "empalmes_exactos": "la pose coincide: se corta sin cruce. Salida y entrada en segundos de cada clip de esta persona. Lo que entra a Idle o sale de Idle coincide en su cuadro 0; desde otro momento del Idle hace falta un cruce de 0,15 a 0,25 s"
  },
  "salidas_por_ciclo": {
   "Walk": {
@@ -29,43 +30,7 @@
    "espera_maxima_s": 0.4
   }
  },
- "transiciones": [
-  {
-   "desde": "Run",
-   "salida_s": 0.0,
-   "a": "Run_Stop",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run_Stop",
-   "salida_s": 2.2166,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run",
-   "salida_s": 0.0,
-   "a": "Run_To_Walk",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run_To_Walk",
-   "salida_s": 2.25,
-   "a": "Walk",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
+ "cruces": [
   {
    "desde": "Idle",
    "salida_s": "cualquiera",
@@ -74,15 +39,6 @@
    "pie": null,
    "cruce_s": 0.15,
    "tipo": "pies iguales en todo el ciclo"
-  },
-  {
-   "desde": "Turn_Left_180",
-   "salida_s": 1.8,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
   },
   {
    "desde": "Idle",
@@ -94,15 +50,6 @@
    "tipo": "pies iguales en todo el ciclo"
   },
   {
-   "desde": "Turn_Left_90",
-   "salida_s": 1.8333,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
    "desde": "Idle",
    "salida_s": "cualquiera",
    "a": "Turn_Right_180",
@@ -110,15 +57,6 @@
    "pie": null,
    "cruce_s": 0.15,
    "tipo": "pies iguales en todo el ciclo"
-  },
-  {
-   "desde": "Turn_Right_180",
-   "salida_s": 1.8166,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
   },
   {
    "desde": "Idle",
@@ -130,15 +68,6 @@
    "tipo": "pies iguales en todo el ciclo"
   },
   {
-   "desde": "Turn_Right_90",
-   "salida_s": 1.9833,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
    "desde": "Idle",
    "salida_s": "cualquiera",
    "a": "Walk_Start",
@@ -146,123 +75,6 @@
    "pie": null,
    "cruce_s": 0.15,
    "tipo": "pies iguales en todo el ciclo"
-  },
-  {
-   "desde": "Walk_Start",
-   "salida_s": 2.9667,
-   "a": "Walk",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.0,
-   "a": "Walk_Stop",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Stop",
-   "salida_s": 3.6833,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.0,
-   "a": "Walk_To_Run",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_To_Run",
-   "salida_s": 1.2333,
-   "a": "Run",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.0,
-   "a": "Walk_Turn_Left_180",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Left_180",
-   "salida_s": 3.4667,
-   "a": "Walk",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.0,
-   "a": "Walk_Turn_Left_90",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Left_90",
-   "salida_s": 2.6,
-   "a": "Walk",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.0,
-   "a": "Walk_Turn_Right_180",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Right_180",
-   "salida_s": 3.7,
-   "a": "Walk",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.0,
-   "a": "Walk_Turn_Right_90",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Right_90",
-   "salida_s": 2.45,
-   "a": "Walk",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
   },
   {
    "desde": "Idle",
@@ -274,87 +86,6 @@
    "tipo": "pies iguales en todo el ciclo"
   },
   {
-   "desde": "Run_Start",
-   "salida_s": 0.9167,
-   "a": "Run",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run",
-   "salida_s": 0.4,
-   "a": "Run_Stop_L1",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run_Stop_L1",
-   "salida_s": 2.2,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run",
-   "salida_s": 0.4,
-   "a": "Run_Stop_Quick_L1",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run_Stop_Quick_L1",
-   "salida_s": 1.2166,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run",
-   "salida_s": 0.0,
-   "a": "Run_Stop_Quick_R1",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run_Stop_Quick_R1",
-   "salida_s": 1.2333,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run",
-   "salida_s": 0.4,
-   "a": "Run_To_Walk_L1",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Run_To_Walk_L1",
-   "salida_s": 2.1833,
-   "a": "Walk",
-   "entrada_s": 0.55,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
    "desde": "Idle",
    "salida_s": "cualquiera",
    "a": "Walk_Start_Quick",
@@ -362,813 +93,6 @@
    "pie": null,
    "cruce_s": 0.15,
    "tipo": "pies iguales en todo el ciclo"
-  },
-  {
-   "desde": "Walk_Start_Quick",
-   "salida_s": 2.1333,
-   "a": "Walk",
-   "entrada_s": 1.7833,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.55,
-   "a": "Walk_Stop_Quick_L1",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Stop_Quick_L1",
-   "salida_s": 2.15,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.7833,
-   "a": "Walk_Stop_Quick_L2",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Stop_Quick_L2",
-   "salida_s": 2.1667,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.0,
-   "a": "Walk_Stop_Quick_R1",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Stop_Quick_R1",
-   "salida_s": 2.1333,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.1667,
-   "a": "Walk_Stop_Quick_R2",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Stop_Quick_R2",
-   "salida_s": 2.15,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "pie": null,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.55,
-   "a": "Walk_To_Run_L1",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_To_Run_L1",
-   "salida_s": 1.25,
-   "a": "Run",
-   "entrada_s": 0.4,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.7833,
-   "a": "Walk_To_Run_L2",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_To_Run_L2",
-   "salida_s": 1.2667,
-   "a": "Run",
-   "entrada_s": 0.4,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.1667,
-   "a": "Walk_To_Run_R2",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_To_Run_R2",
-   "salida_s": 1.25,
-   "a": "Run",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.55,
-   "a": "Walk_Turn_Left_180_L1",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Left_180_L1",
-   "salida_s": 3.6833,
-   "a": "Walk",
-   "entrada_s": 0.55,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.7833,
-   "a": "Walk_Turn_Left_180_L2",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Left_180_L2",
-   "salida_s": 3.7,
-   "a": "Walk",
-   "entrada_s": 1.7833,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.1667,
-   "a": "Walk_Turn_Left_180_R2",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Left_180_R2",
-   "salida_s": 3.4,
-   "a": "Walk",
-   "entrada_s": 1.1667,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.55,
-   "a": "Walk_Turn_Left_90_L1",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Left_90_L1",
-   "salida_s": 2.4167,
-   "a": "Walk",
-   "entrada_s": 0.55,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.7833,
-   "a": "Walk_Turn_Left_90_L2",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Left_90_L2",
-   "salida_s": 2.45,
-   "a": "Walk",
-   "entrada_s": 1.7833,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.1667,
-   "a": "Walk_Turn_Left_90_R2",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Left_90_R2",
-   "salida_s": 2.5333,
-   "a": "Walk",
-   "entrada_s": 1.1667,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.55,
-   "a": "Walk_Turn_Right_180_L1",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Right_180_L1",
-   "salida_s": 3.4333,
-   "a": "Walk",
-   "entrada_s": 0.55,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.7833,
-   "a": "Walk_Turn_Right_180_L2",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Right_180_L2",
-   "salida_s": 3.4667,
-   "a": "Walk",
-   "entrada_s": 1.7833,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.1667,
-   "a": "Walk_Turn_Right_180_R2",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Right_180_R2",
-   "salida_s": 3.65,
-   "a": "Walk",
-   "entrada_s": 1.1667,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 0.55,
-   "a": "Walk_Turn_Right_90_L1",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Right_90_L1",
-   "salida_s": 2.5666,
-   "a": "Walk",
-   "entrada_s": 0.55,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.7833,
-   "a": "Walk_Turn_Right_90_L2",
-   "entrada_s": 0.0,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Right_90_L2",
-   "salida_s": 2.6,
-   "a": "Walk",
-   "entrada_s": 1.7833,
-   "pie": "izquierdo",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk",
-   "salida_s": 1.1667,
-   "a": "Walk_Turn_Right_90_R2",
-   "entrada_s": 0.0,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Turn_Right_90_R2",
-   "salida_s": 2.3833,
-   "a": "Walk",
-   "entrada_s": 1.1667,
-   "pie": "derecho",
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Walk_Back_Start",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Back_Start",
-   "salida_s": 2.3833,
-   "a": "Walk_Back",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Back",
-   "salida_s": 0.0,
-   "a": "Walk_Back_Stop",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Walk_Back_Stop",
-   "salida_s": 1.6,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Hit_Front",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Hit_Front",
-   "salida_s": 1.1,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Hit_Back",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Hit_Back",
-   "salida_s": 1.0833,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Hit_Left",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Hit_Left",
-   "salida_s": 1.1167,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Hit_Right",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Hit_Right",
-   "salida_s": 1.0667,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Stagger_Back",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Stagger_Back",
-   "salida_s": 2.15,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Idle_Look_Around",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle_Look_Around",
-   "salida_s": 4.3166,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Knockdown_Back",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Knockdown_Back",
-   "salida_s": 1.7166,
-   "a": "Down_Back_Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Down_Back_Idle",
-   "salida_s": 0.0,
-   "a": "GetUp_Back",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "GetUp_Back",
-   "salida_s": 4.0667,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Death_Front",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Death_Front",
-   "salida_s": 1.9333,
-   "a": "Down_Front_Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Down_Front_Idle",
-   "salida_s": 0.0,
-   "a": "GetUp_Front",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "GetUp_Front",
-   "salida_s": 4.0667,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Death_Back",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Idle_Alert_Enter",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle_Alert_Enter",
-   "salida_s": 0.6167,
-   "a": "Idle_Alert",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle_Alert",
-   "salida_s": 0.0,
-   "a": "Idle_Alert_Exit",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle_Alert_Exit",
-   "salida_s": 0.6167,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Injured_Enter",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Injured_Enter",
-   "salida_s": 0.7833,
-   "a": "Injured_Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Injured_Idle",
-   "salida_s": 0.0,
-   "a": "Injured_Exit",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Injured_Exit",
-   "salida_s": 0.7833,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Injured_Idle",
-   "salida_s": 0.0,
-   "a": "Injured_Walk_Start",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Injured_Walk_Start",
-   "salida_s": 1.7667,
-   "a": "Injured_Walk",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Injured_Walk",
-   "salida_s": 0.0,
-   "a": "Injured_Walk_Stop",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Injured_Walk_Stop",
-   "salida_s": 1.8166,
-   "a": "Injured_Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Scared_Walk_Start",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Scared_Walk_Start",
-   "salida_s": 1.7666,
-   "a": "Scared_Walk",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Scared_Walk",
-   "salida_s": 0.0,
-   "a": "Scared_Walk_Stop",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Scared_Walk_Stop",
-   "salida_s": 1.9333,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Limp_Run_Start",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Limp_Run_Start",
-   "salida_s": 1.8,
-   "a": "Limp_Run",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Limp_Run",
-   "salida_s": 0.0,
-   "a": "Limp_Run_Stop",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Limp_Run_Stop",
-   "salida_s": 1.6166,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Scared_Run_Start",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Scared_Run_Start",
-   "salida_s": 0.9167,
-   "a": "Scared_Run",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Scared_Run",
-   "salida_s": 0.0,
-   "a": "Scared_Run_Stop",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Scared_Run_Stop",
-   "salida_s": 2.2166,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Scared_Enter",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Scared_Enter",
-   "salida_s": 2.45,
-   "a": "Scared_Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Scared_Idle",
-   "salida_s": 2.55,
-   "a": "Scared_Exit",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Scared_Exit",
-   "salida_s": 2.0667,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Idle",
-   "salida_s": 0.0,
-   "a": "Cower_Enter",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Cower_Enter",
-   "salida_s": 1.1333,
-   "a": "Cower_Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Cower_Idle",
-   "salida_s": 1.7,
-   "a": "Cower_Exit",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
-  },
-  {
-   "desde": "Cower_Exit",
-   "salida_s": 1.45,
-   "a": "Idle",
-   "entrada_s": 0.0,
-   "cruce_s": 0.0,
-   "tipo": "exacto"
   }
  ],
  "durante_el_clip": {
@@ -1520,5 +444,3445 @@
    ],
    "de_s": 2.6
   }
- }
+ },
+ "empalmes_exactos": [
+  {
+   "desde": "Cower_Enter",
+   "salida_s": 3.267,
+   "a": "Cower_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Cower_Exit",
+   "salida_s": 4.683,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Cower_Idle",
+   "salida_s": 5.583,
+   "a": "Cower_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Cower_Idle",
+   "salida_s": 2.783,
+   "a": "Cower_Exit",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Down_Back_Idle",
+   "salida_s": 4.883,
+   "a": "Down_Back_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Down_Back_Idle",
+   "salida_s": 0.0,
+   "a": "GetUp_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Down_Front_Idle",
+   "salida_s": 4.883,
+   "a": "Down_Front_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Down_Front_Idle",
+   "salida_s": 0.0,
+   "a": "GetUp_Front",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Block",
+   "salida_s": 0.85,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Dodge_Back",
+   "salida_s": 0.883,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Enter",
+   "salida_s": 0.783,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Exit",
+   "salida_s": 0.967,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Fight_Block",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Fight_Dodge_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Fight_Exit",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Fight_Idle",
+   "entrada_s": 3.067
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Fight_Step_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Fight_Step_Fwd",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Fight_Step_Left",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Fight_Step_Right",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Kick_Front",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Kick_Front_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Kick_Low",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Kick_Low_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Kick_Round",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Kick_Round_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Knee_Strike",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Knee_Strike_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Combo",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Combo_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Cross",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Cross_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Hook",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Hook_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Jab",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Jab_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Uppercut",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Uppercut_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Step_Back",
+   "salida_s": 0.517,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Step_Fwd",
+   "salida_s": 0.5,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Step_Left",
+   "salida_s": 0.517,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Fight_Step_Right",
+   "salida_s": 0.517,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "GetUp_Back",
+   "salida_s": 4.067,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "GetUp_Front",
+   "salida_s": 4.067,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Hit_Back",
+   "salida_s": 0.867,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Hit_Front",
+   "salida_s": 0.867,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Hit_Left",
+   "salida_s": 0.867,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Hit_Right",
+   "salida_s": 0.867,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 12.033,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Cower_Enter",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Death_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Death_Collapse",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Death_Front",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Death_Right",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Death_Slow",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Fight_Enter",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Hit_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Hit_Front",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Hit_Left",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Hit_Right",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Idle",
+   "entrada_s": 12.033
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Idle_Alert_Enter",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Idle_Gesture_A",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Idle_Gesture_B",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Idle_Gesture_C",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Idle_Look_Around",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Injured_Enter",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Kick_Shove",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Kick_Shove_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Enter",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Knockdown_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Knockdown_Front",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Limp_Run_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Limp_Walk_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Desperate",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Punch_Desperate_Impact",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Scared_Enter",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Scared_Run_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Scared_Walk_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Stagger_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Walk_Back_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle",
+   "salida_s": 0.0,
+   "a": "Walk_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle_Alert",
+   "salida_s": 4.05,
+   "a": "Idle_Alert",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle_Alert",
+   "salida_s": 0.0,
+   "a": "Idle_Alert_Exit",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle_Alert_Enter",
+   "salida_s": 0.783,
+   "a": "Idle_Alert",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle_Alert_Exit",
+   "salida_s": 1.05,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle_Gesture_A",
+   "salida_s": 2.8,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle_Gesture_B",
+   "salida_s": 4.633,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle_Gesture_C",
+   "salida_s": 2.483,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Idle_Look_Around",
+   "salida_s": 5.8,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Injured_Enter",
+   "salida_s": 1.45,
+   "a": "Injured_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Injured_Exit",
+   "salida_s": 1.45,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Injured_Idle",
+   "salida_s": 0.0,
+   "a": "Injured_Exit",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Injured_Idle",
+   "salida_s": 0.0,
+   "a": "Injured_Idle",
+   "entrada_s": 6.0
+  },
+  {
+   "desde": "Injured_Idle",
+   "salida_s": 0.0,
+   "a": "Injured_Walk_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Injured_Stumble",
+   "salida_s": 4.467,
+   "a": "Injured_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Injured_Walk",
+   "salida_s": 0.0,
+   "a": "Injured_Stumble",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Injured_Walk",
+   "salida_s": 0.0,
+   "a": "Injured_Walk",
+   "entrada_s": 4.267
+  },
+  {
+   "desde": "Injured_Walk",
+   "salida_s": 0.0,
+   "a": "Injured_Walk_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Injured_Walk_Start",
+   "salida_s": 2.95,
+   "a": "Injured_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Injured_Walk_Stop",
+   "salida_s": 2.067,
+   "a": "Injured_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Kick_Front",
+   "salida_s": 1.05,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Kick_Front_Impact",
+   "salida_s": 1.05,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Kick_Low",
+   "salida_s": 0.967,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Kick_Low_Impact",
+   "salida_s": 0.967,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Kick_Round",
+   "salida_s": 1.15,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Kick_Round_Impact",
+   "salida_s": 1.15,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Kick_Shove",
+   "salida_s": 1.183,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Kick_Shove_Impact",
+   "salida_s": 1.183,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knee_Strike",
+   "salida_s": 0.933,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knee_Strike_Impact",
+   "salida_s": 0.933,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Combo",
+   "salida_s": 1.55,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Desperate",
+   "salida_s": 2.15,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Down_Stab",
+   "salida_s": 1.7,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Enter",
+   "salida_s": 1.033,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Exit",
+   "salida_s": 1.217,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Combo",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Desperate",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Down_Stab",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Exit",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Idle",
+   "entrada_s": 5.783
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Lunge",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Overhead",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Slash",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Slash_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Stab",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Stab_Grab",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Stab_Up",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Step_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Step_Fwd",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Idle",
+   "salida_s": 0.0,
+   "a": "Knife_Threat",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Lunge",
+   "salida_s": 1.35,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Overhead",
+   "salida_s": 0.933,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Slash",
+   "salida_s": 0.817,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Slash_Back",
+   "salida_s": 0.867,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Stab",
+   "salida_s": 0.817,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Stab_Grab",
+   "salida_s": 1.4,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Stab_Up",
+   "salida_s": 0.9,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Step_Back",
+   "salida_s": 0.883,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Step_Fwd",
+   "salida_s": 0.85,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knife_Threat",
+   "salida_s": 1.817,
+   "a": "Knife_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knockdown_Back",
+   "salida_s": 2.717,
+   "a": "Down_Back_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knockdown_Back",
+   "salida_s": 2.717,
+   "a": "GetUp_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knockdown_Front",
+   "salida_s": 2.667,
+   "a": "Down_Front_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Knockdown_Front",
+   "salida_s": 2.667,
+   "a": "GetUp_Front",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Limp_Run",
+   "salida_s": 0.0,
+   "a": "Limp_Run",
+   "entrada_s": 1.55
+  },
+  {
+   "desde": "Limp_Run",
+   "salida_s": 0.0,
+   "a": "Limp_Run_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Limp_Run_Start",
+   "salida_s": 1.9,
+   "a": "Limp_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Limp_Run_Stop",
+   "salida_s": 1.3,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Limp_Walk",
+   "salida_s": 0.0,
+   "a": "Limp_Walk",
+   "entrada_s": 3.0
+  },
+  {
+   "desde": "Limp_Walk",
+   "salida_s": 0.0,
+   "a": "Limp_Walk_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Limp_Walk_Start",
+   "salida_s": 1.65,
+   "a": "Limp_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Limp_Walk_Stop",
+   "salida_s": 1.967,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Fire",
+   "salida_s": 0.5,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Fire",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 7.067
+  },
+  {
+   "desde": "Pistol_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Reload",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Back_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Lower",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Reload",
+   "salida_s": 1.85,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Stealth",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Stealth_Fire",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Stealth",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Stealth_Reload",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Stealth_Fire",
+   "salida_s": 1.333,
+   "a": "Pistol_Aim_Stealth",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Stealth_Reload",
+   "salida_s": 2.667,
+   "a": "Pistol_Aim_Stealth",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Strafe_Left",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Strafe_Left_Fire",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Strafe_Left",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Strafe_Left_Reload",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Strafe_Left_Fire",
+   "salida_s": 1.133,
+   "a": "Pistol_Aim_Strafe_Left",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Strafe_Left_Reload",
+   "salida_s": 2.267,
+   "a": "Pistol_Aim_Strafe_Left",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Strafe_Right",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Strafe_Right_Fire",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Strafe_Right",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Strafe_Right_Reload",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Strafe_Right_Fire",
+   "salida_s": 1.133,
+   "a": "Pistol_Aim_Strafe_Right",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Strafe_Right_Reload",
+   "salida_s": 2.267,
+   "a": "Pistol_Aim_Strafe_Right",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Turn_Left_180",
+   "salida_s": 1.8,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Turn_Left_90",
+   "salida_s": 1.833,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Turn_Right_180",
+   "salida_s": 1.817,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Turn_Right_90",
+   "salida_s": 1.983,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Fire",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Reload",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Stop_Quick_R1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Turn_Left_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Turn_Left_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Turn_Right_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Turn_Right_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Aim_Walk_Stop_Quick_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Aim_Walk_Turn_Left_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Aim_Walk_Turn_Left_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Aim_Walk_Turn_Right_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Aim_Walk_Turn_Right_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Aim_Walk_Stop_Quick_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Aim_Walk_Turn_Left_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Aim_Walk_Turn_Left_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Aim_Walk_Turn_Right_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Aim_Walk_Turn_Right_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Aim_Walk_Stop_Quick_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Aim_Walk_Turn_Left_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Aim_Walk_Turn_Left_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Aim_Walk_Turn_Right_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Aim_Walk_Turn_Right_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Back",
+   "entrada_s": 3.1
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Back_Fire",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Back_Reload",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Pistol_Aim_Walk_Back_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Back_Fire",
+   "salida_s": 3.1,
+   "a": "Pistol_Aim_Walk_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Back_Reload",
+   "salida_s": 3.1,
+   "a": "Pistol_Aim_Walk_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Back_Start",
+   "salida_s": 2.383,
+   "a": "Pistol_Aim_Walk_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Back_Stop",
+   "salida_s": 1.6,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Fire",
+   "salida_s": 2.417,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Reload",
+   "salida_s": 2.417,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Start",
+   "salida_s": 2.967,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Start_Quick",
+   "salida_s": 2.133,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Stop",
+   "salida_s": 3.683,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Stop_Quick_L1",
+   "salida_s": 2.15,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Stop_Quick_L2",
+   "salida_s": 2.167,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Stop_Quick_R1",
+   "salida_s": 2.133,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Stop_Quick_R2",
+   "salida_s": 2.15,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Left_180",
+   "salida_s": 3.467,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Left_180_L1",
+   "salida_s": 3.683,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Left_180_L2",
+   "salida_s": 3.7,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Left_180_R2",
+   "salida_s": 3.4,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Left_90",
+   "salida_s": 2.6,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Left_90_L1",
+   "salida_s": 2.417,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Left_90_L2",
+   "salida_s": 2.45,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Left_90_R2",
+   "salida_s": 2.533,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Right_180",
+   "salida_s": 3.7,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Right_180_L1",
+   "salida_s": 3.433,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Right_180_L2",
+   "salida_s": 3.467,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Right_180_R2",
+   "salida_s": 3.65,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Right_90",
+   "salida_s": 2.45,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Right_90_L1",
+   "salida_s": 2.567,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Right_90_L2",
+   "salida_s": 2.6,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Aim_Walk_Turn_Right_90_R2",
+   "salida_s": 2.383,
+   "a": "Pistol_Aim_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Pistol_Injured_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Injured_Idle",
+   "entrada_s": 6.0
+  },
+  {
+   "desde": "Pistol_Injured_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Injured_Walk_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Injured_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Injured_Walk",
+   "entrada_s": 4.267
+  },
+  {
+   "desde": "Pistol_Injured_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Injured_Walk_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Injured_Walk_Start",
+   "salida_s": 2.95,
+   "a": "Pistol_Injured_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Injured_Walk_Stop",
+   "salida_s": 2.067,
+   "a": "Pistol_Injured_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 7.067
+  },
+  {
+   "desde": "Pistol_Low_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_Back_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Idle",
+   "salida_s": 0.0,
+   "a": "Pistol_Raise",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Run_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Run_Stop_Quick_R1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Run_To_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run",
+   "salida_s": 0.4,
+   "a": "Pistol_Low_Run_Stop_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run",
+   "salida_s": 0.4,
+   "a": "Pistol_Low_Run_Stop_Quick_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run",
+   "salida_s": 0.4,
+   "a": "Pistol_Low_Run_To_Walk_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run_Start",
+   "salida_s": 0.917,
+   "a": "Pistol_Low_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run_Stop",
+   "salida_s": 2.217,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run_Stop_L1",
+   "salida_s": 2.2,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run_Stop_Quick_L1",
+   "salida_s": 1.217,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run_Stop_Quick_R1",
+   "salida_s": 1.233,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run_To_Walk",
+   "salida_s": 2.25,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Run_To_Walk_L1",
+   "salida_s": 2.183,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Pistol_Low_Turn_Left_180",
+   "salida_s": 1.8,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Turn_Left_90",
+   "salida_s": 1.833,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Turn_Right_180",
+   "salida_s": 1.817,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Turn_Right_90",
+   "salida_s": 1.983,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_Stop_Quick_R1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_To_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_Turn_Left_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_Turn_Left_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_Turn_Right_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_Turn_Right_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Low_Walk_Stop_Quick_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Low_Walk_To_Run_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Low_Walk_Turn_Left_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Low_Walk_Turn_Left_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Low_Walk_Turn_Right_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Pistol_Low_Walk_Turn_Right_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Low_Walk_Stop_Quick_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Low_Walk_To_Run_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Low_Walk_Turn_Left_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Low_Walk_Turn_Left_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Low_Walk_Turn_Right_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Pistol_Low_Walk_Turn_Right_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Low_Walk_Stop_Quick_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Low_Walk_To_Run_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Low_Walk_Turn_Left_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Low_Walk_Turn_Left_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Low_Walk_Turn_Right_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Pistol_Low_Walk_Turn_Right_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_Back",
+   "entrada_s": 3.1
+  },
+  {
+   "desde": "Pistol_Low_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Pistol_Low_Walk_Back_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Back_Start",
+   "salida_s": 2.383,
+   "a": "Pistol_Low_Walk_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Back_Stop",
+   "salida_s": 1.6,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Start",
+   "salida_s": 2.967,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Start_Quick",
+   "salida_s": 2.133,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Low_Walk_Stop",
+   "salida_s": 3.683,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Stop_Quick_L1",
+   "salida_s": 2.15,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Stop_Quick_L2",
+   "salida_s": 2.167,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Stop_Quick_R1",
+   "salida_s": 2.133,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Stop_Quick_R2",
+   "salida_s": 2.15,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_To_Run",
+   "salida_s": 1.233,
+   "a": "Pistol_Low_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_To_Run_L1",
+   "salida_s": 1.25,
+   "a": "Pistol_Low_Run",
+   "entrada_s": 0.4
+  },
+  {
+   "desde": "Pistol_Low_Walk_To_Run_L2",
+   "salida_s": 1.267,
+   "a": "Pistol_Low_Run",
+   "entrada_s": 0.4
+  },
+  {
+   "desde": "Pistol_Low_Walk_To_Run_R2",
+   "salida_s": 1.25,
+   "a": "Pistol_Low_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Left_180",
+   "salida_s": 3.467,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Left_180_L1",
+   "salida_s": 3.683,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Left_180_L2",
+   "salida_s": 3.7,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Left_180_R2",
+   "salida_s": 3.4,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Left_90",
+   "salida_s": 2.6,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Left_90_L1",
+   "salida_s": 2.417,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Left_90_L2",
+   "salida_s": 2.45,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Left_90_R2",
+   "salida_s": 2.533,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Right_180",
+   "salida_s": 3.7,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Right_180_L1",
+   "salida_s": 3.433,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Right_180_L2",
+   "salida_s": 3.467,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Right_180_R2",
+   "salida_s": 3.65,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Right_90",
+   "salida_s": 2.45,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Right_90_L1",
+   "salida_s": 2.567,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Right_90_L2",
+   "salida_s": 2.6,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Pistol_Low_Walk_Turn_Right_90_R2",
+   "salida_s": 2.383,
+   "a": "Pistol_Low_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Pistol_Lower",
+   "salida_s": 0.567,
+   "a": "Pistol_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Pistol_Raise",
+   "salida_s": 0.55,
+   "a": "Pistol_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Combo",
+   "salida_s": 1.05,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Combo_Impact",
+   "salida_s": 1.05,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Cross",
+   "salida_s": 0.833,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Cross_Impact",
+   "salida_s": 0.833,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Desperate",
+   "salida_s": 1.15,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Desperate_Impact",
+   "salida_s": 1.15,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Hook",
+   "salida_s": 0.867,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Hook_Impact",
+   "salida_s": 0.867,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Jab",
+   "salida_s": 0.617,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Jab_Impact",
+   "salida_s": 0.617,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Uppercut",
+   "salida_s": 0.95,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Punch_Uppercut_Impact",
+   "salida_s": 0.95,
+   "a": "Fight_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run",
+   "salida_s": 0.0,
+   "a": "Run_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run",
+   "salida_s": 0.0,
+   "a": "Run_Stop_Quick_R1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run",
+   "salida_s": 0.0,
+   "a": "Run_To_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run",
+   "salida_s": 0.4,
+   "a": "Run_Stop_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run",
+   "salida_s": 0.4,
+   "a": "Run_Stop_Quick_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run",
+   "salida_s": 0.4,
+   "a": "Run_To_Walk_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run_Start",
+   "salida_s": 0.917,
+   "a": "Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run_Stop",
+   "salida_s": 2.217,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run_Stop_L1",
+   "salida_s": 2.2,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run_Stop_Quick_L1",
+   "salida_s": 1.217,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run_Stop_Quick_R1",
+   "salida_s": 1.233,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run_To_Walk",
+   "salida_s": 2.25,
+   "a": "Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Run_To_Walk_L1",
+   "salida_s": 2.183,
+   "a": "Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Scared_Enter",
+   "salida_s": 1.567,
+   "a": "Scared_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Exit",
+   "salida_s": 1.217,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Idle",
+   "salida_s": 5.183,
+   "a": "Scared_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Idle",
+   "salida_s": 2.783,
+   "a": "Scared_Exit",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Run",
+   "salida_s": 1.583,
+   "a": "Scared_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Run",
+   "salida_s": 0.0,
+   "a": "Scared_Run_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Run_Start",
+   "salida_s": 0.917,
+   "a": "Scared_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Run_Stop",
+   "salida_s": 2.217,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Walk",
+   "salida_s": 5.067,
+   "a": "Scared_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Walk",
+   "salida_s": 0.0,
+   "a": "Scared_Walk_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Walk_Start",
+   "salida_s": 1.767,
+   "a": "Scared_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Scared_Walk_Stop",
+   "salida_s": 1.933,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Fire",
+   "salida_s": 0.45,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Fire",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 7.067
+  },
+  {
+   "desde": "Shotgun_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Load",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Pump",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Back_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Idle",
+   "salida_s": 0.0,
+   "a": "Shotgun_Lower",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Load",
+   "salida_s": 1.883,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Pump",
+   "salida_s": 0.55,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Stealth",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Stealth_Fire_Pump",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Stealth",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Stealth_Load",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Stealth_Fire_Pump",
+   "salida_s": 1.333,
+   "a": "Shotgun_Aim_Stealth",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Stealth_Load",
+   "salida_s": 2.667,
+   "a": "Shotgun_Aim_Stealth",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Strafe_Left",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Strafe_Left_Fire_Pump",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Strafe_Left",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Strafe_Left_Load",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Strafe_Left_Fire_Pump",
+   "salida_s": 1.133,
+   "a": "Shotgun_Aim_Strafe_Left",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Strafe_Left_Load",
+   "salida_s": 2.267,
+   "a": "Shotgun_Aim_Strafe_Left",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Strafe_Right",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Strafe_Right_Fire_Pump",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Strafe_Right",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Strafe_Right_Load",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Strafe_Right_Fire_Pump",
+   "salida_s": 1.133,
+   "a": "Shotgun_Aim_Strafe_Right",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Strafe_Right_Load",
+   "salida_s": 2.267,
+   "a": "Shotgun_Aim_Strafe_Right",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Turn_Left_180",
+   "salida_s": 1.8,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Turn_Left_90",
+   "salida_s": 1.833,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Turn_Right_180",
+   "salida_s": 1.817,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Turn_Right_90",
+   "salida_s": 1.983,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Fire_Pump",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Load",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Stop_Quick_R1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Turn_Left_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Turn_Left_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Turn_Right_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Turn_Right_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Aim_Walk_Stop_Quick_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Aim_Walk_Turn_Left_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Aim_Walk_Turn_Left_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Aim_Walk_Turn_Right_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Aim_Walk_Turn_Right_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Aim_Walk_Stop_Quick_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Aim_Walk_Turn_Left_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Aim_Walk_Turn_Left_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Aim_Walk_Turn_Right_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Aim_Walk_Turn_Right_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Aim_Walk_Stop_Quick_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Aim_Walk_Turn_Left_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Aim_Walk_Turn_Left_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Aim_Walk_Turn_Right_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Aim_Walk_Turn_Right_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Back",
+   "entrada_s": 3.1
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Back_Fire_Pump",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Back_Load",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Shotgun_Aim_Walk_Back_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Back_Fire_Pump",
+   "salida_s": 3.1,
+   "a": "Shotgun_Aim_Walk_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Back_Load",
+   "salida_s": 3.1,
+   "a": "Shotgun_Aim_Walk_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Back_Start",
+   "salida_s": 2.383,
+   "a": "Shotgun_Aim_Walk_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Back_Stop",
+   "salida_s": 1.6,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Fire_Pump",
+   "salida_s": 2.417,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Load",
+   "salida_s": 2.417,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Start",
+   "salida_s": 2.967,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Start_Quick",
+   "salida_s": 2.133,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Stop",
+   "salida_s": 3.683,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Stop_Quick_L1",
+   "salida_s": 2.15,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Stop_Quick_L2",
+   "salida_s": 2.167,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Stop_Quick_R1",
+   "salida_s": 2.133,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Stop_Quick_R2",
+   "salida_s": 2.15,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Left_180",
+   "salida_s": 3.467,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Left_180_L1",
+   "salida_s": 3.683,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Left_180_L2",
+   "salida_s": 3.7,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Left_180_R2",
+   "salida_s": 3.4,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Left_90",
+   "salida_s": 2.6,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Left_90_L1",
+   "salida_s": 2.417,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Left_90_L2",
+   "salida_s": 2.45,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Left_90_R2",
+   "salida_s": 2.533,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Right_180",
+   "salida_s": 3.7,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Right_180_L1",
+   "salida_s": 3.433,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Right_180_L2",
+   "salida_s": 3.467,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Right_180_R2",
+   "salida_s": 3.65,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Right_90",
+   "salida_s": 2.45,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Right_90_L1",
+   "salida_s": 2.567,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Right_90_L2",
+   "salida_s": 2.6,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Aim_Walk_Turn_Right_90_R2",
+   "salida_s": 2.383,
+   "a": "Shotgun_Aim_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Shotgun_Low_Idle",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 7.067
+  },
+  {
+   "desde": "Shotgun_Low_Idle",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_Back_Start",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Idle",
+   "salida_s": 0.0,
+   "a": "Shotgun_Raise",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Run_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Run_Stop_Quick_R1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Run_To_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run",
+   "salida_s": 0.4,
+   "a": "Shotgun_Low_Run_Stop_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run",
+   "salida_s": 0.4,
+   "a": "Shotgun_Low_Run_Stop_Quick_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run",
+   "salida_s": 0.4,
+   "a": "Shotgun_Low_Run_To_Walk_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run_Start",
+   "salida_s": 0.917,
+   "a": "Shotgun_Low_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run_Stop",
+   "salida_s": 2.217,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run_Stop_L1",
+   "salida_s": 2.2,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run_Stop_Quick_L1",
+   "salida_s": 1.217,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run_Stop_Quick_R1",
+   "salida_s": 1.233,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run_To_Walk",
+   "salida_s": 2.25,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Run_To_Walk_L1",
+   "salida_s": 2.183,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Shotgun_Low_Turn_Left_180",
+   "salida_s": 1.8,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Turn_Left_90",
+   "salida_s": 1.833,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Turn_Right_180",
+   "salida_s": 1.817,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Turn_Right_90",
+   "salida_s": 1.983,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_Stop_Quick_R1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_To_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_Turn_Left_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_Turn_Left_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_Turn_Right_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_Turn_Right_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Low_Walk_Stop_Quick_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Low_Walk_To_Run_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Low_Walk_Turn_Left_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Low_Walk_Turn_Left_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Low_Walk_Turn_Right_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 0.55,
+   "a": "Shotgun_Low_Walk_Turn_Right_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Low_Walk_Stop_Quick_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Low_Walk_To_Run_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Low_Walk_Turn_Left_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Low_Walk_Turn_Left_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Low_Walk_Turn_Right_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.167,
+   "a": "Shotgun_Low_Walk_Turn_Right_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Low_Walk_Stop_Quick_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Low_Walk_To_Run_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Low_Walk_Turn_Left_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Low_Walk_Turn_Left_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Low_Walk_Turn_Right_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk",
+   "salida_s": 1.783,
+   "a": "Shotgun_Low_Walk_Turn_Right_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_Back",
+   "entrada_s": 3.1
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Back",
+   "salida_s": 0.0,
+   "a": "Shotgun_Low_Walk_Back_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Back_Start",
+   "salida_s": 2.383,
+   "a": "Shotgun_Low_Walk_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Back_Stop",
+   "salida_s": 1.6,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Start",
+   "salida_s": 2.967,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Start_Quick",
+   "salida_s": 2.133,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Stop",
+   "salida_s": 3.683,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Stop_Quick_L1",
+   "salida_s": 2.15,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Stop_Quick_L2",
+   "salida_s": 2.167,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Stop_Quick_R1",
+   "salida_s": 2.133,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Stop_Quick_R2",
+   "salida_s": 2.15,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_To_Run",
+   "salida_s": 1.233,
+   "a": "Shotgun_Low_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_To_Run_L1",
+   "salida_s": 1.25,
+   "a": "Shotgun_Low_Run",
+   "entrada_s": 0.4
+  },
+  {
+   "desde": "Shotgun_Low_Walk_To_Run_L2",
+   "salida_s": 1.267,
+   "a": "Shotgun_Low_Run",
+   "entrada_s": 0.4
+  },
+  {
+   "desde": "Shotgun_Low_Walk_To_Run_R2",
+   "salida_s": 1.25,
+   "a": "Shotgun_Low_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Left_180",
+   "salida_s": 3.467,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Left_180_L1",
+   "salida_s": 3.683,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Left_180_L2",
+   "salida_s": 3.7,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Left_180_R2",
+   "salida_s": 3.4,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Left_90",
+   "salida_s": 2.6,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Left_90_L1",
+   "salida_s": 2.417,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Left_90_L2",
+   "salida_s": 2.45,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Left_90_R2",
+   "salida_s": 2.533,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Right_180",
+   "salida_s": 3.7,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Right_180_L1",
+   "salida_s": 3.433,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Right_180_L2",
+   "salida_s": 3.467,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Right_180_R2",
+   "salida_s": 3.65,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Right_90",
+   "salida_s": 2.45,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Right_90_L1",
+   "salida_s": 2.567,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Right_90_L2",
+   "salida_s": 2.6,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Shotgun_Low_Walk_Turn_Right_90_R2",
+   "salida_s": 2.383,
+   "a": "Shotgun_Low_Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Shotgun_Lower",
+   "salida_s": 0.617,
+   "a": "Shotgun_Low_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Shotgun_Raise",
+   "salida_s": 0.5,
+   "a": "Shotgun_Aim_Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Stagger_Back",
+   "salida_s": 2.167,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Turn_Left_180",
+   "salida_s": 1.8,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Turn_Left_90",
+   "salida_s": 1.833,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Turn_Right_180",
+   "salida_s": 1.817,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Turn_Right_90",
+   "salida_s": 1.983,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.0,
+   "a": "Walk_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.0,
+   "a": "Walk_Stop_Quick_R1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.0,
+   "a": "Walk_To_Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.0,
+   "a": "Walk_Turn_Left_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.0,
+   "a": "Walk_Turn_Left_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.0,
+   "a": "Walk_Turn_Right_180",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.0,
+   "a": "Walk_Turn_Right_90",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.55,
+   "a": "Walk_Stop_Quick_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.55,
+   "a": "Walk_To_Run_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.55,
+   "a": "Walk_Turn_Left_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.55,
+   "a": "Walk_Turn_Left_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.55,
+   "a": "Walk_Turn_Right_180_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 0.55,
+   "a": "Walk_Turn_Right_90_L1",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.167,
+   "a": "Walk_Stop_Quick_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.167,
+   "a": "Walk_To_Run_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.167,
+   "a": "Walk_Turn_Left_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.167,
+   "a": "Walk_Turn_Left_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.167,
+   "a": "Walk_Turn_Right_180_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.167,
+   "a": "Walk_Turn_Right_90_R2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.783,
+   "a": "Walk_Stop_Quick_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.783,
+   "a": "Walk_To_Run_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.783,
+   "a": "Walk_Turn_Left_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.783,
+   "a": "Walk_Turn_Left_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.783,
+   "a": "Walk_Turn_Right_180_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk",
+   "salida_s": 1.783,
+   "a": "Walk_Turn_Right_90_L2",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Back",
+   "salida_s": 0.0,
+   "a": "Walk_Back",
+   "entrada_s": 3.1
+  },
+  {
+   "desde": "Walk_Back",
+   "salida_s": 0.0,
+   "a": "Walk_Back_Stop",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Back_Start",
+   "salida_s": 2.383,
+   "a": "Walk_Back",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Back_Stop",
+   "salida_s": 1.6,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Start",
+   "salida_s": 2.967,
+   "a": "Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Start_Quick",
+   "salida_s": 2.133,
+   "a": "Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Walk_Stop",
+   "salida_s": 3.683,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Stop_Quick_L1",
+   "salida_s": 2.15,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Stop_Quick_L2",
+   "salida_s": 2.167,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Stop_Quick_R1",
+   "salida_s": 2.133,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Stop_Quick_R2",
+   "salida_s": 2.15,
+   "a": "Idle",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_To_Run",
+   "salida_s": 1.233,
+   "a": "Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_To_Run_L1",
+   "salida_s": 1.25,
+   "a": "Run",
+   "entrada_s": 0.4
+  },
+  {
+   "desde": "Walk_To_Run_L2",
+   "salida_s": 1.267,
+   "a": "Run",
+   "entrada_s": 0.4
+  },
+  {
+   "desde": "Walk_To_Run_R2",
+   "salida_s": 1.25,
+   "a": "Run",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Turn_Left_180",
+   "salida_s": 3.467,
+   "a": "Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Turn_Left_180_L1",
+   "salida_s": 3.683,
+   "a": "Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Walk_Turn_Left_180_L2",
+   "salida_s": 3.7,
+   "a": "Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Walk_Turn_Left_180_R2",
+   "salida_s": 3.4,
+   "a": "Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Walk_Turn_Left_90",
+   "salida_s": 2.6,
+   "a": "Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Turn_Left_90_L1",
+   "salida_s": 2.417,
+   "a": "Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Walk_Turn_Left_90_L2",
+   "salida_s": 2.45,
+   "a": "Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Walk_Turn_Left_90_R2",
+   "salida_s": 2.533,
+   "a": "Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Walk_Turn_Right_180",
+   "salida_s": 3.7,
+   "a": "Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Turn_Right_180_L1",
+   "salida_s": 3.433,
+   "a": "Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Walk_Turn_Right_180_L2",
+   "salida_s": 3.467,
+   "a": "Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Walk_Turn_Right_180_R2",
+   "salida_s": 3.65,
+   "a": "Walk",
+   "entrada_s": 1.167
+  },
+  {
+   "desde": "Walk_Turn_Right_90",
+   "salida_s": 2.45,
+   "a": "Walk",
+   "entrada_s": 0.0
+  },
+  {
+   "desde": "Walk_Turn_Right_90_L1",
+   "salida_s": 2.567,
+   "a": "Walk",
+   "entrada_s": 0.55
+  },
+  {
+   "desde": "Walk_Turn_Right_90_L2",
+   "salida_s": 2.6,
+   "a": "Walk",
+   "entrada_s": 1.783
+  },
+  {
+   "desde": "Walk_Turn_Right_90_R2",
+   "salida_s": 2.383,
+   "a": "Walk",
+   "entrada_s": 1.167
+  }
+ ]
 }

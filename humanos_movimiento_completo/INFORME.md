@@ -1,10 +1,23 @@
 # UMBRAL: los 14 humanos con todos los movimientos
 
-Fecha: 02/01/2027. Rama: `caminata-captura-real-h01`, sin pull request.
+Fecha: 02/01/2027, segunda entrega. Rama: `caminata-captura-real-h01`, sin pull request. **Los 42 archivos de `glb/` reemplazan a los anteriores, también los de la 01.**
 
-Los humanos 02 a 14 tienen ahora todo lo que tenía la 01: 98 movimientos sin arma (con los 14 de puños y patadas), 193 con pistola y escopeta, 15 capas que se suman y 26 animaciones de la cara. La 01 está en la misma carpeta, sin cambios, para tener los 14 juntos.
+Cada humano tiene 142 movimientos sin arma, 197 con pistola y escopeta, 15 capas que se suman y 45 animaciones de la cara. Son tres archivos por persona: `humano_NN_locomocion`, `humano_NN_pistola` y `humano_NN_escopeta`. Los 61 huesos y los nombres son iguales en los 14, salvo la muerte de costado: unos tienen `Death_Left` y otros `Death_Right`.
 
-Son tres archivos por persona: `humano_NN_locomocion`, `humano_NN_pistola` y `humano_NN_escopeta`. Los nombres de los movimientos, los 61 huesos y las formas de la cara son iguales en los 14, así que el código que anda con una anda con todos.
+## Qué cambió
+
+- **Heridos, hechos de nuevo.** Los anteriores parecían personas de brazos cruzados echadas para atrás: la toma elegida era mala. Ahora salen de otras capturas de gente herida, rengueando o arrastrando una pierna. Cada uno tiene su herida, su pierna mala y su velocidad, y la mano aprieta la ropa donde le duele. Se sumaron `Limp_Walk` e `Injured_Stumble`, un tropezón.
+- **Muertes, cinco por persona y 70 en total.** Las anteriores eran gente levantándose, pasada al revés. Ahora el golpe empieza en una captura real y la caída sale de una simulación física sobre el cuerpo de cada uno, con músculos que se aflojan por partes. Por eso cada uno queda tirado de otra manera.
+- **Golpes recibidos y derribos:** también propios de cada uno, y se sumó `Knockdown_Front`, que es caer de frente y levantarse.
+- **Quietos y gestos:** cada uno tiene su espera, de 8 a 12 segundos, y tres gestos propios. Son 42 gestos de 33 tipos.
+- **Miedo:** cinco maneras de estar asustado, tres de estar alerta y cuatro de acurrucarse, repartidas entre los 14.
+- **Marcha y armas:** los pasos son los mismos, pero los hombros, los brazos y la cabeza salen de otra forma de caminar en cada uno. Cada uno sostiene, apunta, recibe el retroceso y recarga a su modo.
+- **Pelea y cuchillo:** los 31 golpes nuevos de la 01 y los 16 de cuchillo están en los 14, cada uno con su guardia.
+- **Caras:** los 13 recibieron las 19 expresiones nuevas de la 01.
+
+Lo de cada uno, persona por persona, está en `QUIEN_HACE_QUE.md`.
+
+Los movimientos de la cápsula no están acá: falta decidir qué personajes la usan y la medida real.
 
 ## Cómo se mueve cada uno
 
@@ -33,37 +46,41 @@ Para no inventar las maneras, medí 16 formas de caminar de un mismo actor en 10
 
 ## Cómo se hizo
 
-- **Es la misma captura.** No hay caminatas nuevas: cada movimiento de la 01 se llevó al cuerpo de cada uno, cuadro por cuadro. Lo que en la 01 era a mano (el instante de los golpes, la respiración, la cara) sigue siendo a mano.
-- **Piernas:** la misma flexión de rodilla que la captura, con pasos del largo de sus piernas, y cada bota medida para apoyar sin hundirse.
-- **Brazos:** medí la ropa de cada cuerpo. El brazo guarda la misma distancia que guardaba en ella, y en los robustos pasa por encima de la panza.
-- **Armas:** cada uno apunta con su propio ojo y apoya la culata en su propio hombro.
-- **Piso:** al caer y al quedar tendidos, apoyan según el grosor de su cuerpo.
-- **Rig y cara:** los rehíce en los 13 con el método de la 01. En la 07, la 10 y el 13 las piernas del modelo venían pegadas entre sí, y las separé. Los originales de `humanos/` no se tocaron.
+- **Captura:** todo parte de tomas reales de CMU y 100STYLE, menos lo que se aclara abajo. La toma exacta de cada movimiento está en `datos/humano_NN/captura_de_cada_clip.json`.
+- **Simulación:** las muertes y los derribos usan la captura solo al principio, menos de medio segundo en casi todas; `Death_Collapse` y `Death_Slow` arrancan directo de la espera de cada uno. El resto es física calculada, no una persona filmada.
+- **A mano:** los dedos, el lugar exacto donde apoya la mano, la respiración, la puntada de dolor, el retroceso de las armas y la mano izquierda en las recargas.
+- **Cuerpos:** cada movimiento se resolvió sobre el largo de brazos, la ropa y las botas de cada uno.
 
 ## Comprobado
 
-- **Empalmes:** 481 por persona, 6.253 en total, leídos de los archivos entregados. Coinciden con 0,32 mm de diferencia como máximo.
-- **Formato:** los 39 archivos nuevos pasan el validador oficial de glTF sin errores.
-- **Herido:** el 06 es tan ancho que su mano derecha no llega a taparse la panza y queda sobre la cadera; en algunos cuadros se separa un poco.
-- **Saltos:** busqué sacudones de un cuadro en los 3.783 movimientos y los corregí. Quedan 49 con algún tirón más brusco que en la 01, casi todos de uno o dos cuadros: la rodilla al pasar de caminar a correr y en tres golpes, sobre todo en la 07, el 08 y la 14, y la mano al bajar la pistola en algunos.
-- **A la vista:** miré más de 30 poses de cada uno en imágenes fijas, y cuadros sueltos del video de los 14, no el video corrido.
+- **Empalmes:** 573 por persona, leídos de los archivos entregados. Coinciden con 0,07 mm de diferencia como máximo.
+- **Formato:** los 42 archivos pasan el validador oficial de glTF sin errores.
+- **Tiempos:** los de `eventos.json` y `puntos_de_salida.json` se compararon con los 42 archivos y coinciden.
+- **Saltos:** la 02 a la 14 quedaron al nivel de la 01. Los cortes secos que quedan son los de las versiones `_Impact`, donde el golpe frena a propósito, y los del cuerpo contra el piso.
+- **Arranques:** en el primer video se veía que los golpes y las muertes pasaban de quieto a golpeado en una décima de segundo. Ahora tardan entre 0,2 y 0,35 segundos: primero el torso, después los brazos, y los pies dan un paso.
+- **Brazos:** encontré y corregí unos 30 movimientos donde una muñeca o un brazo giraba de golpe, sobre todo al acurrucarse y al salir del miedo.
+- **A la vista:** miré en imágenes fijas los heridos, las 70 muertes, los golpes, los quietos, los gestos, el miedo, la marcha, las armas, la pelea y el cuchillo de los 14, y cuadros sueltos del video. No los vi corridos.
 
 ## Lo que queda flojo
 
 - **No se probó en Godot.**
-- **Estatura:** todos siguen midiendo 1,70 m, como vienen los modelos. Las diferencias de altura son decisión tuya y cambian mucho el conjunto.
-- **Mismo momento, misma toma:** los 14 parten de la misma persona capturada. La manera los separa, pero si ponés a dos juntos en `Idle` conviene arrancarlos en segundos distintos.
-- **Piernas robustas:** al correr, la tela de las piernas se cruza hasta unos 3 cm en varios. Girando, el 12 llega a casi 4 cm.
-- **Tendidos boca arriba:** el 05, el 06 y el 12 quedan con la cabeza entre 7 y 10 cm del piso, por el grosor de la espalda.
-- **Mano en la herida:** los más anchos no llegan a agarrarse el otro brazo y apoyan la mano en la panza.
+- **Muertes:** la simulación no sabe de paredes ni de escalones. En el piso plano anda bien; contra una pared, el cuerpo la atraviesa.
+- **Parecidas:** la muerte de frente del 04 y la de costado de la 10 terminan en poses casi iguales, y también `Death_Collapse` del 02 y `Death_Slow` de la 04.
+- **Pelea:** los golpes son la misma captura en los 14. Cambian la guardia, el ritmo y la amplitud, y la diferencia se nota poco.
+- **Pasos:** las piernas al caminar y correr son las mismas tomas de la entrega anterior. Lo que cambió es de la cadera para arriba y cuánto levantan el pie.
+- **Piso:** el rodete de la 07 y la 09 se mete hasta 4,5 cm en el piso al quedar tendidas, y una bota del 05, unos 3 cm al acurrucarse. El resto, hasta 2 cm.
+- **Arrodillarse:** el cuerpo gira unos 100 grados respecto de la raíz y vuelve al pararse. La raíz no gira.
+- **Brazos anchos:** el 06 no llega a cruzar la mano hasta la herida y usa la del mismo lado. Quedan manos que se hunden unos milímetros en hebillas y bolsillos.
+- **Estatura:** todos siguen midiendo 1,70 m, como vienen los modelos.
 - **Cara:** en el 05 y el 12 la boca abierta tiene el borde tosco, y en el 12 y el 13 los párpados cerrados se ven manchados.
-- **Ropa:** los delantales, las camperas y los cinturones se mueven pegados al cuerpo. No hay tela ni pelo con física.
+- **Ropa y pelo:** se mueven pegados al cuerpo, sin física.
 
 ## Archivos
 
-- `glb/`: 42 archivos, tres por persona. Los nuevos pesan unos 14 MB cada uno, porque las texturas van en JPEG.
+- `glb/`: 42 archivos, tres por persona.
+- `QUIEN_HACE_QUE.md`: herida, gestos, miedo, muertes y armas de cada uno.
+- `datos/humano_NN/`: `eventos.json`, `puntos_de_salida.json` y `captura_de_cada_clip.json`, con los tiempos **de esa persona**.
 - `blender/`: el rig, los pesos y la cara de cada uno, sin las animaciones.
-- `datos/humano_NN/`: `puntos_de_salida.json` y `eventos.json` con los tiempos, las velocidades y los alcances **de cada persona**. No uses los de la 01 con los demás.
 - `videos/` e `img/`: los 14 a la vez.
 - `COMO_USARLO_EN_GODOT.md` y `LICENCIAS.md`.
-- Los programas están en `pipeline/humanos_movimiento_completo/`.
+- Los programas están en `pipeline/humanos_movimiento_completo/`, y los de esta entrega en `segunda_entrega/`.

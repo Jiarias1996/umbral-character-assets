@@ -171,7 +171,7 @@
  },
  "movimientos": {
   "Idle": {
-   "duracion_s": 6.3667,
+   "duracion_s": 11.167,
    "recorrido_m": [
     0.0,
     0.0
@@ -2153,482 +2153,1038 @@
    ]
   }
  },
- "golpes_caidas_muertes": {
-  "Hit_Front": {
-   "cuadros_120": 126,
-   "segundos": 1.05,
+ "herida": {
+  "que_tiene": "costado izquierdo, lo aprieta cruzando la mano derecha; la izquierda equilibra",
+  "pierna_que_apoya_mal": {
+   "Injured": "R",
+   "Limp": "R"
+  }
+ },
+ "heridos": {
+  "Injured_Enter": {
+   "duracion_s": 1.05,
    "bucle": false,
-   "avance_m": -0.41,
-   "lado_izq_m": 0.209,
-   "giro": 0,
-   "vuelve_el_control_cuadro": 80,
-   "golpe": "recibido de frente",
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
-   "sale": "Idle cuadro 0 exacto",
-   "otro_golpe_desde": 37,
-   "sonido": {
-    "golpe_cuerpo": 0,
-    "pie_izq": 37,
-    "pie_der": 80
-   }
+   "entra_de": "Idle",
+   "sale_a": "Injured_Idle",
+   "avance_m": -0.0,
+   "mano_apoyada_cuadros": [
+    33,
+    63
+   ]
   },
-  "Hit_Back": {
-   "cuadros_120": 124,
-   "segundos": 1.033,
-   "bucle": false,
-   "avance_m": 0.322,
-   "lado_izq_m": 0.392,
-   "giro": 0,
-   "vuelve_el_control_cuadro": 79,
-   "golpe": "recibido por la espalda",
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
-   "sale": "Idle cuadro 0 exacto",
-   "otro_golpe_desde": 32,
-   "sonido": {
-    "golpe_cuerpo": 0,
-    "pie_der": [
-     32,
-     79
-    ],
-    "pie_izq": 70
-   }
+  "Injured_Idle": {
+   "duracion_s": 5.0,
+   "bucle": true,
+   "entra_de": "Injured_Enter, Injured_Walk_Stop",
+   "sale_a": "Injured_Exit, Injured_Walk_Start",
+   "avance_m": -0.0,
+   "puntada_de_dolor_cuadro": 135,
+   "respiraciones": 3
   },
-  "Hit_Left": {
-   "cuadros_120": 128,
-   "segundos": 1.067,
+  "Injured_Exit": {
+   "duracion_s": 1.15,
    "bucle": false,
-   "avance_m": 0.069,
-   "lado_izq_m": -0.233,
-   "giro": 0,
-   "vuelve_el_control_cuadro": 84,
-   "golpe": "recibido en su izquierda, sale hacia su derecha",
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
-   "sale": "Idle cuadro 0 exacto",
-   "otro_golpe_desde": 44,
-   "sonido": {
-    "golpe_cuerpo": 0,
-    "pie_izq": [
-     14,
-     58
-    ],
-    "pie_der": 44
-   }
+   "entra_de": "Injured_Idle",
+   "sale_a": "Idle",
+   "avance_m": -0.0,
+   "mano_apoyada_cuadros": [
+    0,
+    27
+   ]
   },
-  "Hit_Right": {
-   "cuadros_120": 122,
-   "segundos": 1.017,
+  "Injured_Walk_Start": {
+   "duracion_s": 2.1,
    "bucle": false,
-   "avance_m": 0.063,
-   "lado_izq_m": 0.236,
-   "giro": 0,
-   "vuelve_el_control_cuadro": 93,
-   "golpe": "recibido en su derecha, sale hacia su izquierda",
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
-   "sale": "Idle cuadro 0 exacto",
-   "otro_golpe_desde": 40,
-   "sonido": {
-    "golpe_cuerpo": 0,
-    "pie_der": [
-     15,
-     55
+   "entra_de": "Injured_Idle",
+   "sale_a": "Injured_Walk",
+   "avance_m": 0.311,
+   "lado_izq_m": 0.064,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      0,
+      80
+     ],
+     [
+      102,
+      126
+     ]
     ],
-    "pie_izq": [
-     40,
-     93
+    "Right": [
+     [
+      0,
+      24
+     ],
+     [
+      67,
+      126
+     ]
     ]
    }
   },
-  "Stagger_Back": {
-   "cuadros_120": 246,
-   "segundos": 2.05,
-   "bucle": false,
-   "avance_m": -1.564,
-   "lado_izq_m": 0.255,
-   "giro": 0,
-   "vuelve_el_control_cuadro": 176,
-   "golpe": "empujon fuerte de frente",
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
-   "sale": "Idle cuadro 0 exacto",
-   "otro_golpe_desde": 108,
-   "sonido": {
-    "golpe_cuerpo": 0,
-    "pie_izq": [
-     37,
-     165
+  "Injured_Walk": {
+   "duracion_s": 3.633,
+   "bucle": true,
+   "entra_de": "Injured_Walk_Start, Injured_Stumble",
+   "sale_a": "Injured_Walk_Stop, Injured_Stumble",
+   "avance_m": 1.214,
+   "velocidad_m_s": 0.334,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      0,
+      64
+     ],
+     [
+      91,
+      171
+     ],
+     [
+      193,
+      218
+     ]
     ],
-    "pie_der": 108
+    "Right": [
+     [
+      48,
+      116
+     ],
+     [
+      158,
+      218
+     ]
+    ]
    }
   },
-  "Knockdown_Back": {
-   "cuadros_120": 196,
-   "segundos": 1.633,
+  "Injured_Walk_Stop": {
+   "duracion_s": 1.933,
    "bucle": false,
-   "avance_m": -0.798,
-   "lado_izq_m": 0.009,
-   "giro": 0,
-   "vuelve_el_control_cuadro": null,
-   "golpe": "embestida de frente",
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
-   "sale": "Down_Back_Idle cuadro 0 exacto, o GetUp_Back directo",
-   "impacto_piso": 57,
-   "soltar_arma": 10,
-   "sonido": {
-    "golpe_cuerpo": 0,
-    "manos": 54,
-    "cadera": 57,
-    "espalda": 64,
-    "cabeza": 71,
-    "brazo": [
-     106,
-     112
+   "entra_de": "Injured_Walk",
+   "sale_a": "Injured_Idle",
+   "avance_m": 0.286,
+   "lado_izq_m": -0.064,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      0,
+      64
+     ],
+     [
+      91,
+      116
+     ]
+    ],
+    "Right": [
+     [
+      49,
+      116
+     ]
+    ]
+   }
+  },
+  "Injured_Stumble": {
+   "duracion_s": 3.817,
+   "bucle": false,
+   "entra_de": "Injured_Walk",
+   "sale_a": "Injured_Walk",
+   "avance_m": 1.214,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      0,
+      64
+     ],
+     [
+      98,
+      183
+     ],
+     [
+      204,
+      229
+     ]
+    ],
+    "Right": [
+     [
+      48,
+      125
+     ],
+     [
+      168,
+      229
+     ]
     ]
    },
-   "quieta_desde": 188
+   "peor_momento_cuadro": 113
+  },
+  "Limp_Walk_Start": {
+   "duracion_s": 3.433,
+   "bucle": false,
+   "entra_de": "Idle",
+   "sale_a": "Limp_Walk",
+   "avance_m": 0.966,
+   "lado_izq_m": 0.015,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      0,
+      81
+     ],
+     [
+      120,
+      170
+     ]
+    ],
+    "Right": [
+     [
+      0,
+      21
+     ],
+     [
+      67,
+      114
+     ],
+     [
+      156,
+      205
+     ]
+    ]
+   }
+  },
+  "Limp_Walk": {
+   "duracion_s": 3.1,
+   "bucle": true,
+   "entra_de": "Limp_Walk_Start",
+   "sale_a": "Limp_Walk_Stop",
+   "avance_m": 1.314,
+   "velocidad_m_s": 0.424,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      2,
+      60
+     ],
+     [
+      99,
+      150
+     ]
+    ],
+    "Right": [
+     [
+      46,
+      94
+     ],
+     [
+      136,
+      185
+     ]
+    ]
+   }
+  },
+  "Limp_Walk_Stop": {
+   "duracion_s": 2.067,
+   "bucle": false,
+   "entra_de": "Limp_Walk",
+   "sale_a": "Idle",
+   "avance_m": 0.279,
+   "lado_izq_m": -0.015,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      2,
+      60
+     ],
+     [
+      99,
+      124
+     ]
+    ],
+    "Right": [
+     [
+      46,
+      124
+     ]
+    ]
+   }
+  },
+  "Limp_Run_Start": {
+   "duracion_s": 1.867,
+   "bucle": false,
+   "entra_de": "Idle",
+   "sale_a": "Limp_Run",
+   "avance_m": 1.21,
+   "lado_izq_m": 0.014,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      0,
+      45
+     ],
+     [
+      75,
+      92
+     ]
+    ],
+    "Right": [
+     [
+      0,
+      23
+     ],
+     [
+      55,
+      63
+     ],
+     [
+      100,
+      112
+     ]
+    ]
+   }
+  },
+  "Limp_Run": {
+   "duracion_s": 1.533,
+   "bucle": true,
+   "entra_de": "Limp_Run_Start",
+   "sale_a": "Limp_Run_Stop",
+   "avance_m": 1.778,
+   "velocidad_m_s": 1.16,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      9,
+      24
+     ],
+     [
+      55,
+      72
+     ]
+    ],
+    "Right": [
+     [
+      34,
+      43
+     ],
+     [
+      80,
+      92
+     ]
+    ]
+   }
+  },
+  "Limp_Run_Stop": {
+   "duracion_s": 1.333,
+   "bucle": false,
+   "entra_de": "Limp_Run",
+   "sale_a": "Idle",
+   "avance_m": 0.61,
+   "lado_izq_m": -0.014,
+   "pies_apoyados_cuadros": {
+    "Left": [
+     [
+      8,
+      24
+     ],
+     [
+      55,
+      80
+     ]
+    ],
+    "Right": [
+     [
+      34,
+      80
+     ]
+    ]
+   }
+  },
+  "Pistol_Injured_Idle": {
+   "duracion_s": 5.0,
+   "bucle": true,
+   "avance_m": -0.0
+  },
+  "Pistol_Injured_Walk": {
+   "duracion_s": 3.633,
+   "bucle": true,
+   "avance_m": 1.214
+  },
+  "Pistol_Injured_Walk_Start": {
+   "duracion_s": 2.1,
+   "bucle": false,
+   "avance_m": 0.311
+  },
+  "Pistol_Injured_Walk_Stop": {
+   "duracion_s": 1.933,
+   "bucle": false,
+   "avance_m": 0.286
+  }
+ },
+ "golpes_caidas_muertes": {
+  "Death_Back": {
+   "duracion_s": 2.333,
+   "bucle": false,
+   "avance_m": -1.016,
+   "lado_izq_m": 0.238,
+   "giro": 0,
+   "golpe": "de frente: cae hacia atras",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "queda en la pose final",
+   "vuelve_el_control_cuadro": null,
+   "impacto_piso_cuadro": 61,
+   "cabeza_al_piso_cuadro": 65,
+   "soltar_arma_cuadro": 18,
+   "cae_desde_cuadro": 9,
+   "quieta_desde_cuadro": 108,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0,
+    "rodilla_der": 57,
+    "mano_izq": 47,
+    "mano_der": 61,
+    "cadera": 71,
+    "torso": 61,
+    "cabeza": 65
+   }
+  },
+  "Death_Collapse": {
+   "duracion_s": 3.05,
+   "bucle": false,
+   "avance_m": 0.161,
+   "lado_izq_m": -0.808,
+   "giro": 0,
+   "golpe": "se desploma en el lugar",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "queda en la pose final",
+   "vuelve_el_control_cuadro": null,
+   "impacto_piso_cuadro": 78,
+   "cabeza_al_piso_cuadro": 82,
+   "soltar_arma_cuadro": 10,
+   "cae_desde_cuadro": 0,
+   "quieta_desde_cuadro": 159,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0,
+    "rodilla_der": 76,
+    "mano_izq": 92,
+    "mano_der": 58,
+    "cadera": 78,
+    "torso": 83,
+    "cabeza": 82,
+    "pie_izq": [
+     119
+    ],
+    "pie_der": [
+     108
+    ]
+   }
+  },
+  "Death_Front": {
+   "duracion_s": 2.867,
+   "bucle": false,
+   "avance_m": 1.321,
+   "lado_izq_m": -0.281,
+   "giro": 0,
+   "golpe": "por la espalda o al vientre: cae hacia adelante",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "queda en la pose final",
+   "vuelve_el_control_cuadro": null,
+   "impacto_piso_cuadro": 49,
+   "cabeza_al_piso_cuadro": 49,
+   "soltar_arma_cuadro": 27,
+   "cae_desde_cuadro": 17,
+   "quieta_desde_cuadro": 141,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0,
+    "rodilla_izq": 55,
+    "rodilla_der": 50,
+    "mano_izq": 58,
+    "mano_der": 46,
+    "cadera": 50,
+    "torso": 53,
+    "cabeza": 49,
+    "pie_der": [
+     48
+    ]
+   }
+  },
+  "Death_Left": {
+   "duracion_s": 2.367,
+   "bucle": false,
+   "avance_m": -0.189,
+   "lado_izq_m": 0.167,
+   "giro": 0,
+   "golpe": "desde su derecha: cae hacia su izquierda",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "queda en la pose final",
+   "vuelve_el_control_cuadro": null,
+   "impacto_piso_cuadro": 61,
+   "cabeza_al_piso_cuadro": 65,
+   "soltar_arma_cuadro": 31,
+   "cae_desde_cuadro": 21,
+   "quieta_desde_cuadro": 117,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0,
+    "mano_izq": 78,
+    "mano_der": 98,
+    "cadera": 66,
+    "torso": 61,
+    "cabeza": 65
+   }
+  },
+  "Death_Slow": {
+   "duracion_s": 4.8,
+   "bucle": false,
+   "avance_m": 0.533,
+   "lado_izq_m": 0.689,
+   "giro": 0,
+   "golpe": "herida mortal: se arrodilla, aguanta y cae",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "queda en la pose final",
+   "vuelve_el_control_cuadro": null,
+   "impacto_piso_cuadro": 205,
+   "cabeza_al_piso_cuadro": 205,
+   "soltar_arma_cuadro": 42,
+   "cae_desde_cuadro": 18,
+   "quieta_desde_cuadro": 280,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0,
+    "rodilla_izq": 86,
+    "rodilla_der": 86,
+    "mano_izq": 179,
+    "mano_der": 179,
+    "cadera": 267,
+    "torso": 255,
+    "cabeza": 205,
+    "pie_izq": [
+     104
+    ],
+    "pie_der": [
+     126
+    ]
+   }
   },
   "Down_Back_Idle": {
-   "cuadros_120": 528,
-   "segundos": 4.4,
+   "duracion_s": 4.4,
    "bucle": true,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
    "giro": 0,
    "entra": "Knockdown_Back exacto",
    "sale": "GetUp_Back exacto en el cuadro 0; desde otro cuadro, mezcla de 0.15 s",
-   "sonido": {
+   "sonido_cuadros": {
     "respiracion": [
      0,
-     168,
-     360
+     84,
+     180
     ]
    }
   },
   "Down_Front_Idle": {
-   "cuadros_120": 528,
-   "segundos": 4.4,
+   "duracion_s": 4.4,
    "bucle": true,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
    "giro": 0,
-   "entra": "Death_Front exacto (sirve de caida hacia adelante para quien sigue viva)",
+   "entra": "Knockdown_Front exacto",
    "sale": "GetUp_Front exacto en el cuadro 0; desde otro cuadro, mezcla de 0.15 s",
-   "sonido": {
+   "sonido_cuadros": {
     "respiracion": [
      0,
-     168,
-     360
+     84,
+     180
     ]
    }
   },
   "GetUp_Back": {
-   "cuadros_120": 440,
-   "segundos": 3.667,
+   "duracion_s": 3.667,
    "bucle": false,
    "avance_m": 0.708,
    "lado_izq_m": 0.121,
    "giro": 0,
-   "vuelve_el_control_cuadro": 396,
    "entra": "Down_Back_Idle o Knockdown_Back exacto",
    "sale": "Idle cuadro 0 exacto",
-   "sonido": {
-    "manos": [
-     144,
-     150
-    ],
-    "ropa": [
-     35,
-     246,
-     344
-    ]
+   "vuelve_el_control_cuadro": 198,
+   "sonido_cuadros": {
+    "mano_izq": 74,
+    "mano_der": 72
    }
   },
   "GetUp_Front": {
-   "cuadros_120": 440,
-   "segundos": 3.667,
+   "duracion_s": 3.667,
    "bucle": false,
    "avance_m": -0.574,
    "lado_izq_m": 0.09,
    "giro": 0,
-   "vuelve_el_control_cuadro": 396,
-   "entra": "Down_Front_Idle o Death_Front exacto",
+   "entra": "Down_Front_Idle o Knockdown_Front exacto",
    "sale": "Idle cuadro 0 exacto",
-   "sonido": {
-    "ropa": [
-     28,
-     102
+   "vuelve_el_control_cuadro": 198,
+   "sonido_cuadros": {}
+  },
+  "Hit_Back": {
+   "duracion_s": 1.033,
+   "bucle": false,
+   "avance_m": 0.322,
+   "lado_izq_m": 0.392,
+   "giro": 0,
+   "golpe": "recibido por la espalda",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "vuelve_el_control_cuadro": 40,
+   "otro_golpe_desde_cuadro": 16,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0,
+    "pie_der": [
+     16
+    ]
+   }
+  },
+  "Hit_Front": {
+   "duracion_s": 1.05,
+   "bucle": false,
+   "avance_m": -0.41,
+   "lado_izq_m": 0.209,
+   "giro": 0,
+   "golpe": "recibido de frente",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "vuelve_el_control_cuadro": 40,
+   "otro_golpe_desde_cuadro": 18,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0
+   }
+  },
+  "Hit_Left": {
+   "duracion_s": 1.067,
+   "bucle": false,
+   "avance_m": 0.069,
+   "lado_izq_m": -0.233,
+   "giro": 0,
+   "golpe": "recibido en su izquierda, sale hacia su derecha",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "vuelve_el_control_cuadro": 41,
+   "otro_golpe_desde_cuadro": 18,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0
+   }
+  },
+  "Hit_Right": {
+   "duracion_s": 1.083,
+   "bucle": false,
+   "avance_m": 0.234,
+   "lado_izq_m": 0.214,
+   "giro": 0,
+   "golpe": "recibido en su derecha, sale hacia su izquierda",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "vuelve_el_control_cuadro": 42,
+   "otro_golpe_desde_cuadro": 18,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0
+   }
+  },
+  "Knockdown_Back": {
+   "duracion_s": 1.967,
+   "bucle": false,
+   "avance_m": -1.256,
+   "lado_izq_m": 0.294,
+   "giro": 0,
+   "golpe": "embestida de frente",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "Down_Back_Idle cuadro 0 exacto, o GetUp_Back directo",
+   "vuelve_el_control_cuadro": null,
+   "impacto_piso_cuadro": 36,
+   "soltar_arma_cuadro": 6,
+   "quieta_desde_cuadro": 108,
+   "sonido_cuadros": {
+    "golpe_cuerpo": 0,
+    "rodilla_izq": 77,
+    "rodilla_der": 45,
+    "mano_izq": 35,
+    "cadera": 36,
+    "torso": 36,
+    "pie_izq": [
+     11,
+     58
     ],
-    "pie_izq": 199,
-    "pie_der": 283
+    "pie_der": [
+     45
+    ]
    }
   },
-  "Death_Back": {
-   "cuadros_120": 240,
-   "segundos": 2.0,
+  "Knockdown_Front": {
+   "duracion_s": 2.3,
    "bucle": false,
-   "avance_m": -1.026,
-   "lado_izq_m": 0.323,
+   "avance_m": 1.073,
+   "lado_izq_m": -0.12,
    "giro": 0,
+   "golpe": "embestida por la espalda",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "Down_Front_Idle cuadro 0 exacto, o GetUp_Front directo",
    "vuelve_el_control_cuadro": null,
-   "golpe": "de frente",
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
-   "sale": "queda en la pose final",
-   "impacto_piso": 110,
-   "soltar_arma": 60,
-   "sonido": {
+   "impacto_piso_cuadro": 60,
+   "soltar_arma_cuadro": 6,
+   "quieta_desde_cuadro": 126,
+   "sonido_cuadros": {
     "golpe_cuerpo": 0,
-    "pie_izq": 36,
-    "mano": 84,
-    "cadera": 110,
-    "espalda": 132,
-    "cabeza": 147,
-    "pierna": 170
-   },
-   "quieta_desde": 230
+    "rodilla_izq": 61,
+    "rodilla_der": 50,
+    "mano_izq": 54,
+    "mano_der": 57,
+    "cadera": 60,
+    "torso": 103,
+    "cabeza": 60,
+    "pie_izq": [
+     96
+    ],
+    "pie_der": [
+     15,
+     59
+    ]
+   }
   },
-  "Death_Front": {
-   "cuadros_120": 220,
-   "segundos": 1.833,
+  "Stagger_Back": {
+   "duracion_s": 2.05,
    "bucle": false,
-   "avance_m": 0.727,
-   "lado_izq_m": -0.214,
+   "avance_m": -1.564,
+   "lado_izq_m": 0.255,
    "giro": 0,
-   "vuelve_el_control_cuadro": null,
-   "golpe": "al vientre o por la espalda",
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento del Idle, mezcla de 0.08 s)",
-   "sale": "queda en la pose final, que es Down_Front_Idle cuadro 0 exacto",
-   "impacto_piso": 83,
-   "soltar_arma": 40,
-   "sonido": {
+   "golpe": "empujon fuerte de frente",
+   "entra": "Idle cuadro 0 exacto (desde otro cuadro del Idle, mezcla de 0.08 s)",
+   "sale": "Idle cuadro 0 exacto",
+   "vuelve_el_control_cuadro": 88,
+   "otro_golpe_desde_cuadro": 12,
+   "sonido_cuadros": {
     "golpe_cuerpo": 0,
-    "rodilla_der": 83,
-    "mano_izq": 99,
-    "mano_der": 112,
-    "rodilla_izq": 115,
-    "pecho": 137,
-    "cabeza": 149
-   },
-   "quieta_desde": 217
-  },
-  "Add_Hit_Front": {
-   "cuadros_120": 60,
-   "segundos": 0.5,
-   "bucle": false,
-   "aditiva": true,
-   "huesos": "Spine, Chest, UpperChest, Neck, Head (los demas del torso van sin giro propio)",
-   "uso": "encima de cualquier animacion con arma; las dos manos no se separan del arma. Mientras dura, el arma se desvia hasta 11 grados",
-   "pico": 6,
-   "sonido": {
-    "golpe_cuerpo": 0
-   }
-  },
-  "Add_Hit_Back": {
-   "cuadros_120": 60,
-   "segundos": 0.5,
-   "bucle": false,
-   "aditiva": true,
-   "huesos": "Spine, Chest, UpperChest, Neck, Head (los demas del torso van sin giro propio)",
-   "uso": "encima de cualquier animacion con arma; las dos manos no se separan del arma. Mientras dura, el arma se desvia hasta 11 grados",
-   "pico": 6,
-   "sonido": {
-    "golpe_cuerpo": 0
-   }
-  },
-  "Add_Hit_Left": {
-   "cuadros_120": 60,
-   "segundos": 0.5,
-   "bucle": false,
-   "aditiva": true,
-   "huesos": "Spine, Chest, UpperChest, Neck, Head (los demas del torso van sin giro propio)",
-   "uso": "encima de cualquier animacion con arma; las dos manos no se separan del arma. Mientras dura, el arma se desvia hasta 11 grados",
-   "pico": 6,
-   "sonido": {
-    "golpe_cuerpo": 0
-   }
-  },
-  "Add_Hit_Right": {
-   "cuadros_120": 60,
-   "segundos": 0.5,
-   "bucle": false,
-   "aditiva": true,
-   "huesos": "Spine, Chest, UpperChest, Neck, Head (los demas del torso van sin giro propio)",
-   "uso": "encima de cualquier animacion con arma; las dos manos no se separan del arma. Mientras dura, el arma se desvia hasta 11 grados",
-   "pico": 6,
-   "sonido": {
-    "golpe_cuerpo": 0
+    "pie_izq": [
+     12
+    ]
    }
   }
  },
- "estados_de_terror": {
-  "Idle_Alert_Enter": {
-   "cuadros_120": 66,
-   "segundos": 0.55,
-   "bucle": false,
-   "avance_m": 0.0,
-   "lado_m": 0.0,
-   "velocidad_m_s": null,
-   "entra": "Idle cuadro 0, exacto",
-   "sale": "Idle_Alert cuadro 0, exacto"
+ "quietos_gestos_y_miedo": {
+  "Idle": {
+   "duracion_s": 11.167,
+   "bucle": true,
+   "entra_desde": [
+    "cualquiera que termine en Idle"
+   ],
+   "sale_a": [
+    "Idle"
+   ],
+   "contactos": []
   },
   "Idle_Alert": {
-   "cuadros_120": 366,
-   "segundos": 3.05,
+   "duracion_s": 3.633,
    "bucle": true,
-   "avance_m": 0.0,
-   "lado_m": 0.0,
-   "velocidad_m_s": 0.0,
-   "entra": "Idle_Alert_Enter",
-   "sale": "Idle_Alert_Exit, exacto desde el cuadro 0"
+   "entra_desde": [
+    "Idle_Alert_Enter"
+   ],
+   "sale_a": [
+    "Idle_Alert_Exit"
+   ],
+   "contactos": [],
+   "cuadro_de_salida": 0
+  },
+  "Idle_Alert_Enter": {
+   "duracion_s": 0.7,
+   "bucle": false,
+   "entra_desde": [
+    "Idle"
+   ],
+   "sale_a": [
+    "Idle_Alert"
+   ],
+   "contactos": []
   },
   "Idle_Alert_Exit": {
-   "cuadros_120": 66,
-   "segundos": 0.55,
+   "duracion_s": 0.933,
    "bucle": false,
-   "avance_m": 0.0,
-   "lado_m": 0.0,
-   "velocidad_m_s": null,
-   "entra": "Idle_Alert cuadro 0, exacto",
-   "sale": "Idle cuadro 0, exacto"
+   "entra_desde": [
+    "Idle_Alert"
+   ],
+   "sale_a": [
+    "Idle"
+   ],
+   "contactos": []
   },
-  "Idle_Look_Around": {
-   "cuadros_120": 466,
-   "segundos": 3.883,
+  "Idle_Gesture_A": {
+   "duracion_s": 2.0,
    "bucle": false,
-   "avance_m": 0.0,
-   "lado_m": 0.0,
-   "velocidad_m_s": null,
-   "entra": "Idle cuadro 0, exacto",
-   "sale": "Idle cuadro 0, exacto"
+   "entra_desde": [
+    "Idle"
+   ],
+   "sale_a": [
+    "Idle"
+   ],
+   "contactos": []
+  },
+  "Idle_Gesture_B": {
+   "duracion_s": 3.9,
+   "bucle": false,
+   "entra_desde": [
+    "Idle"
+   ],
+   "sale_a": [
+    "Idle"
+   ],
+   "contactos": [
+    {
+     "mano": "derecha",
+     "sobre": "cabeza",
+     "desde_s": 0.569,
+     "hasta_s": 2.674
+    },
+    {
+     "mano": "izquierda",
+     "sobre": "cabeza",
+     "desde_s": 1.167,
+     "hasta_s": 1.826
+    },
+    {
+     "mano": "izquierda",
+     "sobre": "cabeza",
+     "desde_s": 2.315,
+     "hasta_s": 2.724
+    }
+   ]
+  },
+  "Idle_Gesture_C": {
+   "duracion_s": 4.833,
+   "bucle": false,
+   "entra_desde": [
+    "Idle"
+   ],
+   "sale_a": [
+    "Idle"
+   ],
+   "contactos": [
+    {
+     "mano": "derecha",
+     "sobre": "mano",
+     "desde_s": 1.418,
+     "hasta_s": 1.677
+    },
+    {
+     "mano": "izquierda",
+     "sobre": "mano",
+     "desde_s": 1.418,
+     "hasta_s": 1.777
+    }
+   ]
   },
   "Scared_Enter": {
-   "cuadros_120": 264,
-   "segundos": 2.2,
+   "duracion_s": 0.883,
    "bucle": false,
-   "avance_m": 0.0,
-   "lado_m": 0.0,
-   "velocidad_m_s": null,
-   "entra": "Idle cuadro 0, exacto",
-   "sale": "Scared_Idle cuadro 0, exacto",
-   "manos_apoyadas": {
-    "L": [
-     [
-      10,
-      264
-     ]
-    ],
-    "R": [
-     [
-      14,
-      264
-     ]
-    ]
-   },
-   "distancia_mano_ropa_mm": {
-    "L": [
-     0.2,
-     8.7
-    ],
-    "R": [
-     0.3,
-     8.7
-    ]
-   }
-  },
-  "Scared_Idle": {
-   "cuadros_120": 332,
-   "segundos": 2.767,
-   "bucle": true,
-   "avance_m": 0.0,
-   "lado_m": 0.0,
-   "velocidad_m_s": 0.0,
-   "entra": "Scared_Enter",
-   "sale": "Scared_Exit, exacto desde el cuadro 275 (o mezcla de 0,3 s desde cualquier otro)",
-   "manos_apoyadas": {
-    "L": [
-     [
-      0,
-      332
-     ]
-    ],
-    "R": [
-     [
-      0,
-      332
-     ]
-    ]
-   },
-   "distancia_mano_ropa_mm": {
-    "L": [
-     0.3,
-     3.1
-    ],
-    "R": [
-     0.1,
-     1.0
-    ]
-   }
+   "entra_desde": [
+    "Idle"
+   ],
+   "sale_a": [
+    "Scared_Idle"
+   ],
+   "contactos": [
+    {
+     "mano": "izquierda",
+     "sobre": "tronco",
+     "desde_s": 0.76,
+     "hasta_s": 0.88
+    },
+    {
+     "mano": "derecha",
+     "sobre": "tronco",
+     "desde_s": 0.76,
+     "hasta_s": 0.88
+    }
+   ]
   },
   "Scared_Exit": {
-   "cuadros_120": 224,
-   "segundos": 1.867,
+   "duracion_s": 1.45,
    "bucle": false,
-   "avance_m": 0.0,
+   "entra_desde": [
+    "Scared_Idle"
+   ],
+   "sale_a": [
+    "Idle"
+   ],
+   "contactos": [
+    {
+     "mano": "izquierda",
+     "sobre": "tronco",
+     "desde_s": 0.0,
+     "hasta_s": 0.28
+    },
+    {
+     "mano": "derecha",
+     "sobre": "tronco",
+     "desde_s": 0.0,
+     "hasta_s": 0.33
+    }
+   ]
+  },
+  "Scared_Idle": {
+   "duracion_s": 4.2,
+   "bucle": true,
+   "entra_desde": [
+    "Scared_Enter"
+   ],
+   "sale_a": [
+    "Scared_Exit"
+   ],
+   "contactos": [
+    {
+     "mano": "izquierda",
+     "sobre": "tronco",
+     "desde_s": 0.0,
+     "hasta_s": 4.2
+    },
+    {
+     "mano": "derecha",
+     "sobre": "tronco",
+     "desde_s": 0.0,
+     "hasta_s": 4.2
+    }
+   ],
+   "cuadro_de_salida": 120
+  },
+  "Breath_Calm": {
+   "duracion_s": 21.483,
+   "capa_aditiva": true
+  },
+  "Breath_Heavy": {
+   "duracion_s": 15.283,
+   "capa_aditiva": true
+  },
+  "Look_Left": {
+   "duracion_s": 0.017,
+   "capa_aditiva": true
+  },
+  "Look_Right": {
+   "duracion_s": 0.017,
+   "capa_aditiva": true
+  },
+  "Look_Up": {
+   "duracion_s": 0.017,
+   "capa_aditiva": true
+  },
+  "Look_Down": {
+   "duracion_s": 0.017,
+   "capa_aditiva": true
+  },
+  "Scared_Run_Stop": {
+   "duracion_s": 2.1,
+   "bucle": false,
+   "avance_m": 2.437,
    "lado_m": 0.0,
    "velocidad_m_s": null,
-   "entra": "Scared_Idle cuadro 275, exacto",
-   "sale": "Idle cuadro 0, exacto",
-   "manos_apoyadas": {
-    "L": [
-     [
-      0,
-      208
-     ]
-    ],
-    "R": [
-     [
-      0,
-      207
-     ]
-    ]
-   },
-   "distancia_mano_ropa_mm": {
-    "L": [
-     1.6,
-     8.8
-    ],
-    "R": [
-     0.3,
-     9.7
-    ]
-   }
+   "entra": "Scared_Run cuadro 0, exacto",
+   "sale": "Idle cuadro 0, exacto"
   },
-  "Injured_Enter": {
-   "cuadros_120": 84,
-   "segundos": 0.7,
+  "Scared_Run_Start": {
+   "duracion_s": 0.867,
+   "bucle": false,
+   "avance_m": 1.601,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Scared_Run cuadro 0, exacto"
+  },
+  "Scared_Walk_Start": {
+   "duracion_s": 1.583,
+   "bucle": false,
+   "avance_m": 0.434,
+   "lado_m": 0.014,
+   "velocidad_m_s": null,
+   "entra": "Idle cuadro 0, exacto",
+   "sale": "Scared_Walk cuadro 0, exacto"
+  },
+  "Idle_Look_Around": {
+   "duracion_s": 3.883,
    "bucle": false,
    "avance_m": 0.0,
    "lado_m": 0.0,
    "velocidad_m_s": null,
    "entra": "Idle cuadro 0, exacto",
-   "sale": "Injured_Idle cuadro 0, exacto"
+   "sale": "Idle cuadro 0, exacto"
   },
-  "Injured_Idle": {
-   "cuadros_120": 244,
-   "segundos": 2.033,
+  "Cower_Exit": {
+   "duracion_s": 1.3,
+   "bucle": false,
+   "avance_m": 0.0,
+   "lado_m": 0.0,
+   "velocidad_m_s": null,
+   "entra": "Cower_Idle cuadro 92, exacto",
+   "sale": "Idle cuadro 0, exacto",
+   "manos_apoyadas": {
+    "L": [],
+    "R": []
+   }
+  },
+  "Scared_Walk_Stop": {
+   "duracion_s": 1.733,
+   "bucle": false,
+   "avance_m": 0.435,
+   "lado_m": -0.014,
+   "velocidad_m_s": null,
+   "entra": "Scared_Walk cuadro 0, exacto",
+   "sale": "Idle cuadro 0, exacto"
+  },
+  "Scared_Walk": {
+   "duracion_s": 4.567,
+   "bucle": true,
+   "avance_m": 2.259,
+   "lado_m": 0.0,
+   "velocidad_m_s": 0.49,
+   "entra": "Scared_Walk_Start; o desde Walk con mezcla de 0,35 s cuando apoya el mismo pie",
+   "sale": "Scared_Walk_Stop, exacto desde el cuadro 0; a Walk con mezcla de 0,35 s en el mismo apoyo",
+   "apoya": {
+    "L": [
+     62,
+     254,
+     443
+    ],
+    "R": [
+     158,
+     302,
+     365,
+     520
+    ]
+   },
+   "despega": {
+    "L": [
+     11,
+     203,
+     404
+    ],
+    "R": [
+     102,
+     269,
+     318,
+     462
+    ]
+   }
+  },
+  "Cower_Idle": {
+   "duracion_s": 2.033,
    "bucle": true,
    "avance_m": 0.0,
    "lado_m": 0.0,
    "velocidad_m_s": 0.0,
-   "entra": "Injured_Enter o Injured_Walk_Stop",
-   "sale": "Injured_Exit o Injured_Walk_Start, exactos desde el cuadro 0",
+   "entra": "Cower_Enter",
+   "sale": "Cower_Exit, exacto desde el cuadro 92",
    "manos_apoyadas": {
     "L": [
      [
       0,
+      140
+     ],
+     [
+      227,
       244
      ]
     ],
     "R": [
      [
       0,
+      178
+     ],
+     [
+      212,
       244
      ]
     ]
@@ -2636,27 +3192,45 @@
    "distancia_mano_ropa_mm": {
     "L": [
      0.1,
-     0.5
+     0.2
     ],
     "R": [
-     0.4,
-     3.5
+     0.0,
+     0.3
     ]
    }
   },
-  "Injured_Exit": {
-   "cuadros_120": 84,
-   "segundos": 0.7,
-   "bucle": false,
-   "avance_m": 0.0,
+  "Scared_Run": {
+   "duracion_s": 1.5,
+   "bucle": true,
+   "avance_m": 4.374,
    "lado_m": 0.0,
-   "velocidad_m_s": null,
-   "entra": "Injured_Idle cuadro 0, exacto",
-   "sale": "Idle cuadro 0, exacto"
+   "velocidad_m_s": 2.92,
+   "entra": "Scared_Run_Start; o desde Run en el mismo cuadro (las piernas son iguales), con mezcla de 0,25 s del tronco para arriba",
+   "sale": "Scared_Run_Stop, exacto desde el cuadro 0; o a Run en el mismo cuadro módulo 90",
+   "apoya": {
+    "L": [
+     79,
+     169
+    ],
+    "R": [
+     34,
+     124
+    ]
+   },
+   "despega": {
+    "L": [
+     17,
+     107
+    ],
+    "R": [
+     62,
+     152
+    ]
+   }
   },
   "Cower_Enter": {
-   "cuadros_120": 123,
-   "segundos": 1.025,
+   "duracion_s": 1.033,
    "bucle": false,
    "avance_m": 0.0,
    "lado_m": 0.0,
@@ -2691,740 +3265,2985 @@
      1.1
     ]
    }
-  },
-  "Cower_Idle": {
-   "cuadros_120": 244,
-   "segundos": 2.033,
-   "bucle": true,
-   "avance_m": 0.0,
-   "lado_m": 0.0,
-   "velocidad_m_s": 0.0,
-   "entra": "Cower_Enter",
-   "sale": "Cower_Exit, exacto desde el cuadro 184",
-   "manos_apoyadas": {
-    "L": [
-     [
-      0,
-      140
-     ],
-     [
-      227,
-      244
-     ]
-    ],
-    "R": [
-     [
-      0,
-      178
-     ],
-     [
-      212,
-      244
-     ]
-    ]
-   },
-   "distancia_mano_ropa_mm": {
-    "L": [
-     0.1,
-     0.2
-    ],
-    "R": [
-     0.0,
-     0.3
-    ]
-   }
-  },
-  "Cower_Exit": {
-   "cuadros_120": 156,
-   "segundos": 1.3,
-   "bucle": false,
-   "avance_m": 0.0,
-   "lado_m": 0.0,
-   "velocidad_m_s": null,
-   "entra": "Cower_Idle cuadro 184, exacto",
-   "sale": "Idle cuadro 0, exacto",
-   "manos_apoyadas": {
-    "L": [],
-    "R": []
-   }
-  },
-  "Scared_Walk": {
-   "cuadros_120": 548,
-   "segundos": 4.567,
-   "bucle": true,
-   "avance_m": 2.259,
-   "lado_m": 0.0,
-   "velocidad_m_s": 0.49,
-   "entra": "Scared_Walk_Start; o desde Walk con mezcla de 0,35 s cuando apoya el mismo pie",
-   "sale": "Scared_Walk_Stop, exacto desde el cuadro 0; a Walk con mezcla de 0,35 s en el mismo apoyo",
-   "apoya": {
-    "L": [
-     62,
-     254,
-     443
-    ],
-    "R": [
-     158,
-     302,
-     365,
-     520
-    ]
-   },
-   "despega": {
-    "L": [
-     11,
-     203,
-     404
-    ],
-    "R": [
-     102,
-     269,
-     318,
-     462
-    ]
-   }
-  },
-  "Scared_Walk_Start": {
-   "cuadros_120": 190,
-   "segundos": 1.583,
-   "bucle": false,
-   "avance_m": 0.434,
-   "lado_m": 0.014,
-   "velocidad_m_s": null,
-   "entra": "Idle cuadro 0, exacto",
-   "sale": "Scared_Walk cuadro 0, exacto"
-  },
-  "Scared_Walk_Stop": {
-   "cuadros_120": 208,
-   "segundos": 1.733,
-   "bucle": false,
-   "avance_m": 0.435,
-   "lado_m": -0.014,
-   "velocidad_m_s": null,
-   "entra": "Scared_Walk cuadro 0, exacto",
-   "sale": "Idle cuadro 0, exacto"
-  },
-  "Injured_Walk": {
-   "cuadros_120": 312,
-   "segundos": 2.6,
-   "bucle": true,
-   "avance_m": 1.981,
-   "lado_m": 0.0,
-   "velocidad_m_s": 0.76,
-   "entra": "Injured_Walk_Start; o desde Walk con mezcla de 0,35 s en el mismo apoyo",
-   "sale": "Injured_Walk_Stop, exacto desde el cuadro 0",
-   "apoya": {
-    "L": [
-     62,
-     230
-    ],
-    "R": [
-     146,
-     305
-    ]
-   },
-   "despega": {
-    "L": [
-     9,
-     167
-    ],
-    "R": [
-     76,
-     244
-    ]
-   },
-   "manos_apoyadas": {
-    "L": [
-     [
-      0,
-      312
-     ]
-    ],
-    "R": [
-     [
-      0,
-      312
-     ]
-    ]
-   },
-   "distancia_mano_ropa_mm": {
-    "L": [
-     4.4,
-     9.7
-    ],
-    "R": [
-     0.2,
-     3.3
-    ]
-   }
-  },
-  "Injured_Walk_Start": {
-   "cuadros_120": 191,
-   "segundos": 1.592,
-   "bucle": false,
-   "avance_m": 0.505,
-   "lado_m": 0.013,
-   "velocidad_m_s": null,
-   "entra": "Injured_Idle cuadro 0, exacto",
-   "sale": "Injured_Walk cuadro 0, exacto"
-  },
-  "Injured_Walk_Stop": {
-   "cuadros_120": 196,
-   "segundos": 1.633,
-   "bucle": false,
-   "avance_m": 0.588,
-   "lado_m": -0.013,
-   "velocidad_m_s": null,
-   "entra": "Injured_Walk cuadro 0, exacto",
-   "sale": "Injured_Idle cuadro 0, exacto"
-  },
-  "Limp_Run": {
-   "cuadros_120": 188,
-   "segundos": 1.567,
-   "bucle": true,
-   "avance_m": 1.79,
-   "lado_m": 0.0,
-   "velocidad_m_s": 1.14,
-   "entra": "Limp_Run_Start; o desde Injured_Walk con mezcla de 0,3 s en el mismo apoyo",
-   "sale": "Limp_Run_Stop, exacto desde el cuadro 0",
-   "apoya": {
-    "L": [
-     74,
-     173
-    ],
-    "R": [
-     42,
-     134
-    ]
-   },
-   "despega": {
-    "L": [
-     28,
-     112
-    ],
-    "R": [
-     66,
-     163
-    ]
-   }
-  },
-  "Limp_Run_Start": {
-   "cuadros_120": 206,
-   "segundos": 1.717,
-   "bucle": false,
-   "avance_m": 1.168,
-   "lado_m": 0.014,
-   "velocidad_m_s": null,
-   "entra": "Idle cuadro 0, exacto",
-   "sale": "Limp_Run cuadro 0, exacto"
-  },
-  "Limp_Run_Stop": {
-   "cuadros_120": 184,
-   "segundos": 1.533,
-   "bucle": false,
-   "avance_m": 0.785,
-   "lado_m": -0.014,
-   "velocidad_m_s": null,
-   "entra": "Limp_Run cuadro 0, exacto",
-   "sale": "Idle cuadro 0, exacto"
-  },
-  "Scared_Run": {
-   "cuadros_120": 180,
-   "segundos": 1.5,
-   "bucle": true,
-   "avance_m": 4.374,
-   "lado_m": 0.0,
-   "velocidad_m_s": 2.92,
-   "entra": "Scared_Run_Start; o desde Run en el mismo cuadro (las piernas son iguales), con mezcla de 0,25 s del tronco para arriba",
-   "sale": "Scared_Run_Stop, exacto desde el cuadro 0; o a Run en el mismo cuadro módulo 90",
-   "apoya": {
-    "L": [
-     79,
-     169
-    ],
-    "R": [
-     34,
-     124
-    ]
-   },
-   "despega": {
-    "L": [
-     17,
-     107
-    ],
-    "R": [
-     62,
-     152
-    ]
-   }
-  },
-  "Scared_Run_Start": {
-   "cuadros_120": 105,
-   "segundos": 0.875,
-   "bucle": false,
-   "avance_m": 1.601,
-   "lado_m": 0.0,
-   "velocidad_m_s": null,
-   "entra": "Idle cuadro 0, exacto",
-   "sale": "Scared_Run cuadro 0, exacto"
-  },
-  "Scared_Run_Stop": {
-   "cuadros_120": 253,
-   "segundos": 2.108,
-   "bucle": false,
-   "avance_m": 2.437,
-   "lado_m": 0.0,
-   "velocidad_m_s": null,
-   "entra": "Scared_Run cuadro 0, exacto",
-   "sale": "Idle cuadro 0, exacto"
-  },
-  "Breath_Calm": {
-   "capa_aditiva": true,
-   "cuadros_120": 2578,
-   "segundos": 21.483,
-   "bucle": true,
-   "hecha_a_mano": true,
-   "uso": "peso 1 sobre quieto o caminata; 0,5 a 0,6 sobre Scared_Idle e Injured_Idle, que tienen las manos apoyadas"
-  },
-  "Breath_Heavy": {
-   "capa_aditiva": true,
-   "cuadros_120": 1834,
-   "segundos": 15.283,
-   "bucle": true,
-   "hecha_a_mano": true,
-   "uso": "peso 1 sobre quieto o caminata; 0,5 a 0,6 sobre Scared_Idle e Injured_Idle, que tienen las manos apoyadas"
-  },
-  "Look_Left": {
-   "capa_aditiva": true,
-   "cuadros_120": 2,
-   "segundos": 0.017,
-   "bucle": false,
-   "hecha_a_mano": true,
-   "uso": "pose para mezclar por peso (espacio de mezcla de dos ejes): izquierda y derecha 70 grados, arriba 30, abajo 40"
-  },
-  "Look_Right": {
-   "capa_aditiva": true,
-   "cuadros_120": 2,
-   "segundos": 0.017,
-   "bucle": false,
-   "hecha_a_mano": true,
-   "uso": "pose para mezclar por peso (espacio de mezcla de dos ejes): izquierda y derecha 70 grados, arriba 30, abajo 40"
-  },
-  "Look_Up": {
-   "capa_aditiva": true,
-   "cuadros_120": 2,
-   "segundos": 0.017,
-   "bucle": false,
-   "hecha_a_mano": true,
-   "uso": "pose para mezclar por peso (espacio de mezcla de dos ejes): izquierda y derecha 70 grados, arriba 30, abajo 40"
-  },
-  "Look_Down": {
-   "capa_aditiva": true,
-   "cuadros_120": 2,
-   "segundos": 0.017,
-   "bucle": false,
-   "hecha_a_mano": true,
-   "uso": "pose para mezclar por peso (espacio de mezcla de dos ejes): izquierda y derecha 70 grados, arriba 30, abajo 40"
   }
  },
- "nota_cuadros": "En golpes_caidas_muertes y estados_de_terror los cuadros van a 120 por segundo; en los GLB son la mitad (60 por segundo).",
  "punos_y_patadas": {
+  "Fight_Block": {
+   "duracion_s": 0.767,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "se cubre con los dos antebrazos, aguanta el golpe y vuelve",
+   "captura": "CMU 14_03, cuadros 2634-2722",
+   "a_mano": [
+    "la sacudida del golpe recibido",
+    "dedos",
+    "giro de los pies"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido"
+    ],
+    [
+     0.12,
+     "ojos apretados"
+    ],
+    [
+     0.5,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "antebrazos (recibe el golpe)",
+     "fuerza": 0.7,
+     "segundo": 0.217,
+     "cuadro": 13
+    }
+   ]
+  },
+  "Fight_Dodge_Back": {
+   "duracion_s": 0.8,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "se echa atras con las manos en la cara, sin mover los pies de lugar",
+   "captura": "CMU 13_18, cuadros 744-845",
+   "a_mano": [
+    "dedos abiertos",
+    "menton abajo",
+    "giro de los pies"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido"
+    ],
+    [
+     0.15,
+     "susto, ojos muy abiertos"
+    ],
+    [
+     0.5,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": []
+  },
   "Fight_Enter": {
-   "cuadros_120": 84,
-   "segundos": 0.7,
+   "duracion_s": 0.7,
+   "bucle": false,
+   "avance_xy_m": [
+    0.005,
+    -0.144
+   ],
+   "entra": "Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "se pone en guardia",
+   "captura": "CMU 56_06, cuadros 352-417",
+   "a_mano": [
+    "huellas",
+    "guardia"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.35,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": []
+  },
+  "Fight_Exit": {
+   "duracion_s": 0.867,
+   "bucle": false,
+   "avance_xy_m": [
+    0.058,
+    -0.133
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Idle cuadro 0",
+   "que_es": "baja la guardia",
+   "captura": "CMU 56_04, cuadros 3172-3262",
+   "a_mano": [
+    "huellas",
+    "dedos"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido"
+    ],
+    [
+     0.4,
+     "alivio, sigue alerta"
+    ]
+   ],
+   "contactos": []
+  },
+  "Fight_Idle": {
+   "duracion_s": 2.767,
+   "bucle": true,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "espera en guardia, asustada",
+   "captura": "CMU 56_04, cuadros 226-356",
+   "a_mano": [
+    "hombros subidos, pecho hundido, menton abajo, manos desparejas",
+    "respiracion corta, tres por vuelta",
+    "dedos"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mandibula apretada, respira por la boca"
+    ]
+   ],
+   "contactos": []
+  },
+  "Fight_Step_Back": {
+   "duracion_s": 0.467,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.33
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "paso atras en guardia",
+   "captura": "CMU 14_01, cuadros 4692-4772",
+   "a_mano": [
+    "distancia y huellas"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ]
+   ],
+   "contactos": []
+  },
+  "Fight_Step_Fwd": {
+   "duracion_s": 0.45,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    -0.36
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "paso adelante en guardia",
+   "captura": "CMU 14_02 espejada, cuadros 4608-4652",
+   "a_mano": [
+    "distancia y huellas"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ]
+   ],
+   "contactos": []
+  },
+  "Fight_Step_Left": {
+   "duracion_s": 0.467,
+   "bucle": false,
+   "avance_xy_m": [
+    0.32,
+    -0.02
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "paso a su izquierda",
+   "captura": "CMU 14_03 espejada, cuadros 757-813",
+   "a_mano": [
+    "direccion (la toma iba en diagonal), distancia y huellas"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ]
+   ],
+   "contactos": []
+  },
+  "Fight_Step_Right": {
+   "duracion_s": 0.467,
+   "bucle": false,
+   "avance_xy_m": [
+    -0.32,
+    0.02
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "paso a su derecha",
+   "captura": "CMU 14_03, cuadros 5419-5488",
+   "a_mano": [
+    "direccion (la toma iba en diagonal), distancia y huellas"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ]
+   ],
+   "contactos": []
+  },
+  "Kick_Front": {
+   "duracion_s": 0.95,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "patada de frente a la panza",
+   "captura": "CMU 86_06, cuadros 3452-3588",
+   "a_mano": [
+    "dedos",
+    "giro del pie de apoyo",
+    "impulso de cadera"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.2,
+     "esfuerzo 70%"
+    ],
+    [
+     0.5,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "pie derecho",
+     "punto_desde_Root_m": [
+      -0.013,
+      -0.819,
+      0.88
+     ],
+     "velocidad_m_s": 6.6,
+     "fuerza": 0.8,
+     "segundo": 0.333,
+     "cuadro": 20
+    }
+   ],
+   "encadena_otro_desde_s": 0.667,
+   "si_pega_cambiar_a": "Kick_Front_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Kick_Front_Impact": {
+   "duracion_s": 0.95,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "patada de frente a la panza: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 86_06, cuadros 3452-3588",
+   "a_mano": [
+    "dedos",
+    "giro del pie de apoyo",
+    "impulso de cadera",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.2,
+     "esfuerzo 70%"
+    ],
+    [
+     0.5,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "pie derecho",
+     "punto_desde_Root_m": [
+      -0.013,
+      -0.819,
+      0.88
+     ],
+     "velocidad_m_s": 6.6,
+     "fuerza": 0.8,
+     "segundo": 0.333,
+     "cuadro": 20
+    }
+   ],
+   "encadena_otro_desde_s": 0.667
+  },
+  "Kick_Low": {
+   "duracion_s": 0.867,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "patada baja, a la rodilla o la canilla",
+   "captura": "CMU 143_24, cuadros 580-690",
+   "a_mano": [
+    "dedos",
+    "altura",
+    "giro del pie de apoyo"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.12,
+     "esfuerzo 60%"
+    ],
+    [
+     0.45,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "pie derecho",
+     "punto_desde_Root_m": [
+      0.011,
+      -0.836,
+      0.403
+     ],
+     "velocidad_m_s": 7.6,
+     "fuerza": 0.6,
+     "segundo": 0.217,
+     "cuadro": 13
+    }
+   ],
+   "encadena_otro_desde_s": 0.55,
+   "si_pega_cambiar_a": "Kick_Low_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Kick_Low_Impact": {
+   "duracion_s": 0.867,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "patada baja, a la rodilla o la canilla: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 143_24, cuadros 580-690",
+   "a_mano": [
+    "dedos",
+    "altura",
+    "giro del pie de apoyo",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.12,
+     "esfuerzo 60%"
+    ],
+    [
+     0.45,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "pie derecho",
+     "punto_desde_Root_m": [
+      0.011,
+      -0.836,
+      0.403
+     ],
+     "velocidad_m_s": 7.6,
+     "fuerza": 0.6,
+     "segundo": 0.217,
+     "cuadro": 13
+    }
+   ],
+   "encadena_otro_desde_s": 0.55
+  },
+  "Kick_Round": {
+   "duracion_s": 1.033,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "patada de costado",
+   "captura": "CMU 86_08, cuadros 4005-4150",
+   "a_mano": [
+    "dedos",
+    "giro del pie de apoyo",
+    "impulso de cadera"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.2,
+     "esfuerzo 80%"
+    ],
+    [
+     0.55,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "pie derecho",
+     "punto_desde_Root_m": [
+      -0.084,
+      -0.81,
+      0.995
+     ],
+     "velocidad_m_s": 5.8,
+     "fuerza": 0.85,
+     "segundo": 0.333,
+     "cuadro": 20
+    }
+   ],
+   "encadena_otro_desde_s": 0.733,
+   "si_pega_cambiar_a": "Kick_Round_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Kick_Round_Impact": {
+   "duracion_s": 1.033,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "patada de costado: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 86_08, cuadros 4005-4150",
+   "a_mano": [
+    "dedos",
+    "giro del pie de apoyo",
+    "impulso de cadera",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.2,
+     "esfuerzo 80%"
+    ],
+    [
+     0.55,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "pie derecho",
+     "punto_desde_Root_m": [
+      -0.084,
+      -0.81,
+      0.995
+     ],
+     "velocidad_m_s": 5.8,
+     "fuerza": 0.85,
+     "segundo": 0.333,
+     "cuadro": 20
+    }
+   ],
+   "encadena_otro_desde_s": 0.733
+  },
+  "Kick_Shove": {
+   "duracion_s": 1.067,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Idle cuadro 0",
+   "sale": "Idle cuadro 0",
+   "que_es": "empuja con el pie para sacarselo de encima",
+   "captura": "CMU 143_24, cuadros 250-386",
+   "a_mano": [
+    "dedos",
+    "giro del pie de apoyo"
+   ],
+   "cara": [
+    [
+     0.0,
+     "asco y miedo"
+    ],
+    [
+     0.18,
+     "esfuerzo 90%"
+    ],
+    [
+     0.6,
+     "miedo"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "pie izquierdo",
+     "punto_desde_Root_m": [
+      0.027,
+      -0.839,
+      0.958
+     ],
+     "velocidad_m_s": 6.5,
+     "fuerza": 0.9,
+     "segundo": 0.283,
+     "cuadro": 17
+    }
+   ],
+   "si_pega_cambiar_a": "Kick_Shove_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Kick_Shove_Impact": {
+   "duracion_s": 1.067,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Idle cuadro 0",
+   "sale": "Idle cuadro 0",
+   "que_es": "empuja con el pie para sacarselo de encima: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 143_24, cuadros 250-386",
+   "a_mano": [
+    "dedos",
+    "giro del pie de apoyo",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "asco y miedo"
+    ],
+    [
+     0.18,
+     "esfuerzo 90%"
+    ],
+    [
+     0.6,
+     "miedo"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "pie izquierdo",
+     "punto_desde_Root_m": [
+      0.027,
+      -0.839,
+      0.958
+     ],
+     "velocidad_m_s": 6.5,
+     "fuerza": 0.9,
+     "segundo": 0.283,
+     "cuadro": 17
+    }
+   ]
+  },
+  "Knee_Strike": {
+   "duracion_s": 0.833,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "agarra, tira hacia abajo y da un rodillazo",
+   "captura": "CMU 86_06, cuadros 6200-6352 (subida a 1,7x)",
+   "a_mano": [
+    "dedos que agarran",
+    "tronco que se dobla y tira",
+    "cadera 5 cm adelante"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.15,
+     "esfuerzo 90%, dientes apretados"
+    ],
+    [
+     0.5,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "rodilla derecha",
+     "punto_desde_Root_m": [
+      -0.001,
+      -0.311,
+      0.899
+     ],
+     "velocidad_m_s": 3.2,
+     "fuerza": 0.85,
+     "segundo": 0.275,
+     "cuadro": 16
+    }
+   ],
+   "encadena_otro_desde_s": 0.55,
+   "si_pega_cambiar_a": "Knee_Strike_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Knee_Strike_Impact": {
+   "duracion_s": 0.833,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "agarra, tira hacia abajo y da un rodillazo: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 86_06, cuadros 6200-6352 (subida a 1,7x)",
+   "a_mano": [
+    "dedos que agarran",
+    "tronco que se dobla y tira",
+    "cadera 5 cm adelante",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.15,
+     "esfuerzo 90%, dientes apretados"
+    ],
+    [
+     0.5,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "rodilla derecha",
+     "punto_desde_Root_m": [
+      -0.001,
+      -0.311,
+      0.899
+     ],
+     "velocidad_m_s": 3.2,
+     "fuerza": 0.85,
+     "segundo": 0.275,
+     "cuadro": 16
+    }
+   ],
+   "encadena_otro_desde_s": 0.55
+  },
+  "Punch_Combo": {
+   "duracion_s": 0.95,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "derecha, izquierda, derecha",
+   "captura": "CMU 14_01, cuadros 5292-5408",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "pasito del pie de adelante",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera",
+    "primer golpe estirado: codo de 111 a 150 en la extension"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.08,
+     "esfuerzo 60%"
+    ],
+    [
+     0.3,
+     "esfuerzo 75%"
+    ],
+    [
+     0.5,
+     "esfuerzo 95%, grito"
+    ],
+    [
+     0.75,
+     "agotada, miedo"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño derecho",
+     "punto_desde_Root_m": [
+      -0.059,
+      -0.599,
+      1.35
+     ],
+     "velocidad_m_s": 5.8,
+     "fuerza": 0.6,
+     "segundo": 0.15,
+     "cuadro": 9
+    },
+    {
+     "parte": "puño izquierdo",
+     "punto_desde_Root_m": [
+      0.023,
+      -0.747,
+      1.366
+     ],
+     "velocidad_m_s": 5.8,
+     "fuerza": 0.6,
+     "segundo": 0.325,
+     "cuadro": 20
+    },
+    {
+     "parte": "puño derecho",
+     "punto_desde_Root_m": [
+      0.047,
+      -0.78,
+      1.371
+     ],
+     "velocidad_m_s": 5.2,
+     "fuerza": 0.6,
+     "segundo": 0.533,
+     "cuadro": 32
+    }
+   ],
+   "encadena_otro_desde_s": 0.7,
+   "si_pega_cambiar_a": "Punch_Combo_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Punch_Combo_Impact": {
+   "duracion_s": 0.95,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "derecha, izquierda, derecha: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 14_01, cuadros 5292-5408",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "pasito del pie de adelante",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera",
+    "primer golpe estirado: codo de 111 a 150 en la extension",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.08,
+     "esfuerzo 60%"
+    ],
+    [
+     0.3,
+     "esfuerzo 75%"
+    ],
+    [
+     0.5,
+     "esfuerzo 95%, grito"
+    ],
+    [
+     0.75,
+     "agotada, miedo"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño derecho",
+     "punto_desde_Root_m": [
+      -0.059,
+      -0.599,
+      1.35
+     ],
+     "velocidad_m_s": 5.8,
+     "fuerza": 0.6,
+     "segundo": 0.15,
+     "cuadro": 9
+    },
+    {
+     "parte": "puño izquierdo",
+     "punto_desde_Root_m": [
+      0.023,
+      -0.747,
+      1.366
+     ],
+     "velocidad_m_s": 5.8,
+     "fuerza": 0.6,
+     "segundo": 0.325,
+     "cuadro": 20
+    },
+    {
+     "parte": "puño derecho",
+     "punto_desde_Root_m": [
+      0.047,
+      -0.78,
+      1.371
+     ],
+     "velocidad_m_s": 5.2,
+     "fuerza": 0.6,
+     "segundo": 0.533,
+     "cuadro": 32
+    }
+   ],
+   "encadena_otro_desde_s": 0.7
+  },
+  "Punch_Cross": {
+   "duracion_s": 0.75,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "directo de derecha, con el cuerpo",
+   "captura": "CMU 14_03, cuadros 4349-4442",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "pasito del pie de adelante",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera",
+    "codo algo mas estirado y levantado detras del puño"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.08,
+     "esfuerzo 80%, dientes apretados"
+    ],
+    [
+     0.4,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño derecho",
+     "punto_desde_Root_m": [
+      -0.021,
+      -0.727,
+      1.381
+     ],
+     "velocidad_m_s": 8.3,
+     "fuerza": 0.8,
+     "segundo": 0.158,
+     "cuadro": 9
+    }
+   ],
+   "encadena_otro_desde_s": 0.333,
+   "si_pega_cambiar_a": "Punch_Cross_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Punch_Cross_Impact": {
+   "duracion_s": 0.75,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "directo de derecha, con el cuerpo: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 14_03, cuadros 4349-4442",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "pasito del pie de adelante",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera",
+    "codo algo mas estirado y levantado detras del puño",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.08,
+     "esfuerzo 80%, dientes apretados"
+    ],
+    [
+     0.4,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño derecho",
+     "punto_desde_Root_m": [
+      -0.021,
+      -0.727,
+      1.381
+     ],
+     "velocidad_m_s": 8.3,
+     "fuerza": 0.8,
+     "segundo": 0.158,
+     "cuadro": 9
+    }
+   ],
+   "encadena_otro_desde_s": 0.333
+  },
+  "Punch_Desperate": {
+   "duracion_s": 1.033,
+   "bucle": false,
+   "avance_xy_m": [
+    0.02,
+    -0.46
+   ],
+   "entra": "Idle cuadro 0",
+   "sale": "Idle cuadro 0",
+   "que_es": "se tira encima sin guardia",
+   "captura": "CMU 76_02, cuadros 1052-1163",
+   "a_mano": [
+    "dedos",
+    "altura: 30 grados repartidos entre omoplato, pecho y brazo, mas 13 de tronco enderezado",
+    "distancia del paso"
+   ],
+   "cara": [
+    [
+     0.0,
+     "panico"
+    ],
+    [
+     0.2,
+     "grito de esfuerzo 100%"
+    ],
+    [
+     0.55,
+     "panico, sin aire"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño izquierdo",
+     "punto_desde_Root_m": [
+      0.009,
+      -0.558,
+      1.318
+     ],
+     "velocidad_m_s": 5.1,
+     "fuerza": 0.8,
+     "segundo": 0.308,
+     "cuadro": 18
+    }
+   ],
+   "si_pega_cambiar_a": "Punch_Desperate_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Punch_Desperate_Impact": {
+   "duracion_s": 1.033,
+   "bucle": false,
+   "avance_xy_m": [
+    0.02,
+    -0.46
+   ],
+   "entra": "Idle cuadro 0",
+   "sale": "Idle cuadro 0",
+   "que_es": "se tira encima sin guardia: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 76_02, cuadros 1052-1163",
+   "a_mano": [
+    "dedos",
+    "altura: 30 grados repartidos entre omoplato, pecho y brazo, mas 13 de tronco enderezado",
+    "distancia del paso",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "panico"
+    ],
+    [
+     0.2,
+     "grito de esfuerzo 100%"
+    ],
+    [
+     0.55,
+     "panico, sin aire"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño izquierdo",
+     "punto_desde_Root_m": [
+      0.009,
+      -0.558,
+      1.318
+     ],
+     "velocidad_m_s": 5.1,
+     "fuerza": 0.8,
+     "segundo": 0.308,
+     "cuadro": 18
+    }
+   ]
+  },
+  "Punch_Hook": {
+   "duracion_s": 0.783,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "gancho de izquierda a la cara",
+   "captura": "CMU 14_01, cuadros 2884-2982",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera",
+    "codo cerrado de 130 a 100 grados y levantado"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.1,
+     "esfuerzo 80%"
+    ],
+    [
+     0.45,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño izquierdo",
+     "punto_desde_Root_m": [
+      -0.021,
+      -0.426,
+      1.392
+     ],
+     "velocidad_m_s": 7.6,
+     "fuerza": 0.85,
+     "segundo": 0.217,
+     "cuadro": 13
+    }
+   ],
+   "encadena_otro_desde_s": 0.4,
+   "si_pega_cambiar_a": "Punch_Hook_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Punch_Hook_Impact": {
+   "duracion_s": 0.783,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "gancho de izquierda a la cara: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 14_01, cuadros 2884-2982",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera",
+    "codo cerrado de 130 a 100 grados y levantado",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.1,
+     "esfuerzo 80%"
+    ],
+    [
+     0.45,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño izquierdo",
+     "punto_desde_Root_m": [
+      -0.021,
+      -0.426,
+      1.392
+     ],
+     "velocidad_m_s": 7.6,
+     "fuerza": 0.85,
+     "segundo": 0.217,
+     "cuadro": 13
+    }
+   ],
+   "encadena_otro_desde_s": 0.4
+  },
+  "Punch_Jab": {
+   "duracion_s": 0.55,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "directo de izquierda, corto y rapido",
+   "captura": "CMU 14_03, cuadros 4326-4393",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "pasito del pie de adelante",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.1,
+     "esfuerzo 50%"
+    ],
+    [
+     0.3,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño izquierdo",
+     "punto_desde_Root_m": [
+      -0.019,
+      -0.752,
+      1.334
+     ],
+     "velocidad_m_s": 5.9,
+     "fuerza": 0.5,
+     "segundo": 0.142,
+     "cuadro": 9
+    }
+   ],
+   "encadena_otro_desde_s": 0.25,
+   "si_pega_cambiar_a": "Punch_Jab_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Punch_Jab_Impact": {
+   "duracion_s": 0.55,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "directo de izquierda, corto y rapido: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 14_03, cuadros 4326-4393",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "pasito del pie de adelante",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.1,
+     "esfuerzo 50%"
+    ],
+    [
+     0.3,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño izquierdo",
+     "punto_desde_Root_m": [
+      -0.019,
+      -0.752,
+      1.334
+     ],
+     "velocidad_m_s": 5.9,
+     "fuerza": 0.5,
+     "segundo": 0.142,
+     "cuadro": 9
+    }
+   ],
+   "encadena_otro_desde_s": 0.25
+  },
+  "Punch_Uppercut": {
+   "duracion_s": 0.85,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "de abajo hacia arriba",
+   "captura": "CMU 14_03, cuadros 2994-3100",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "pasito del pie de adelante",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.18,
+     "esfuerzo 90%, boca abierta"
+    ],
+    [
+     0.5,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño derecho",
+     "punto_desde_Root_m": [
+      0.052,
+      -0.766,
+      1.226
+     ],
+     "velocidad_m_s": 11.0,
+     "fuerza": 0.9,
+     "segundo": 0.325,
+     "cuadro": 20
+    }
+   ],
+   "encadena_otro_desde_s": 0.483,
+   "si_pega_cambiar_a": "Punch_Uppercut_Impact en el mismo cuadro: son identicos hasta el contacto"
+  },
+  "Punch_Uppercut_Impact": {
+   "duracion_s": 0.85,
+   "bucle": false,
+   "avance_xy_m": [
+    0.0,
+    0.0
+   ],
+   "entra": "Fight_Idle cuadro 0",
+   "sale": "Fight_Idle cuadro 0",
+   "que_es": "de abajo hacia arriba: frena contra un cuerpo blando, rebota y vuelve",
+   "captura": "CMU 14_03, cuadros 2994-3100",
+   "a_mano": [
+    "dedos",
+    "muñeca en linea con el antebrazo al contacto",
+    "altura del golpe (repartida en omoplato, pecho y brazo)",
+    "pasito del pie de adelante",
+    "giro de los pies (sale del giro de la cadera capturada)",
+    "impulso extra de cadera",
+    "todo lo que pasa despues del contacto: frenada, rebote y parte de la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo contenido, mirada fija"
+    ],
+    [
+     0.18,
+     "esfuerzo 90%, boca abierta"
+    ],
+    [
+     0.5,
+     "miedo contenido"
+    ]
+   ],
+   "contactos": [
+    {
+     "parte": "puño derecho",
+     "punto_desde_Root_m": [
+      0.052,
+      -0.766,
+      1.226
+     ],
+     "velocidad_m_s": 11.0,
+     "fuerza": 0.9,
+     "segundo": 0.325,
+     "cuadro": 20
+    }
+   ],
+   "encadena_otro_desde_s": 0.483
+  }
+ },
+ "cuchillo": {
+  "Knife_Enter": {
+   "duracion_s": 0.933,
    "bucle": false,
    "avance_m": 0.144,
    "lado_izq_m": 0.005,
-   "giro": 0,
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto"
+   "entra": "Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "mete la mano atrás de la cadera, saca el cuchillo y se pone en guardia",
+   "captura": "CMU 56_06, 352 a 424",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "recorrido de la mano derecha hasta la cadera y de vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "neutra"
+    ],
+    [
+     0.25,
+     "tensa, cejas juntas"
+    ],
+    [
+     0.9,
+     "alerta, boca cerrada"
+    ]
+   ],
+   "cuchillo_aparece_s": 0.3
   },
-  "Fight_Idle": {
-   "cuadros_120": 332,
-   "segundos": 2.767,
+  "Knife_Idle": {
+   "duracion_s": 5.2,
    "bucle": true,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto"
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "espera en guardia, el cuchillo adelante y la izquierda cubriendo",
+   "captura": "CMU 56_04, 226 a 356, tres vueltas de distinta velocidad y tamaño, más el vaivén de Idle (CMU 82_08)",
+   "a_mano": [
+    "dedos y agarre",
+    "posición media de los brazos",
+    "respiración",
+    "dos miradas cortas al costado",
+    "pies fijos"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     1.9,
+     "miedo leve, traga"
+    ],
+    [
+     3.4,
+     "alerta"
+    ]
+   ]
   },
-  "Fight_Exit": {
-   "cuadros_120": 104,
-   "segundos": 0.867,
+  "Knife_Exit": {
+   "duracion_s": 1.1,
    "bucle": false,
    "avance_m": 0.133,
    "lado_izq_m": 0.058,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Idle cuadro 0 exacto"
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Idle cuadro 0",
+   "que_es": "baja la guardia, guarda el cuchillo atrás de la cadera",
+   "captura": "CMU 56_04, 3172 a 3266",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "recorrido de la mano derecha hasta la cadera"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.5,
+     "suelta el aire"
+    ],
+    [
+     1.0,
+     "neutra"
+    ]
+   ],
+   "cuchillo_desaparece_s": 0.658
   },
-  "Punch_Jab": {
-   "cuadros_120": 64,
-   "segundos": 0.533,
+  "Knife_Slash": {
+   "duracion_s": 0.733,
    "bucle": false,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto",
-   "que_es": "directo de izquierda, el rápido",
-   "apunta_a": "cara",
-   "golpes": [
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "tajo de derecha a izquierda",
+   "captura": "CMU 56_08, 550 a 628 (golpe cruzado del actor)",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "la muñeca llevada más adelante en el contacto y en el seguimiento, hasta la vuelta"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.2,
+     "esfuerzo"
+    ],
+    [
+     0.5,
+     "esfuerzo que afloja"
+    ]
+   ],
+   "apunta_a": "pecho o cara",
+   "contactos": [
     {
-     "con": "puño izquierdo",
-     "hueso": "LeftHand",
-     "contacto_cuadro": 20,
-     "contacto_s": 0.167,
-     "ventana_s": [
-      0.133,
-      0.2
+     "parte": "filo, último tercio",
+     "ventana_dano_s": [
+      0.275,
+      0.375
      ],
-     "alcance_m": 0.74,
-     "altura_m": 1.4,
-     "velocidad_max_m_s": 6.4
+     "punta_m": [
+      -0.057,
+      -0.788,
+      1.387
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.175,
+       -0.636,
+       1.565
+      ],
+      [
+       -0.057,
+       -0.788,
+       1.387
+      ],
+      [
+       0.134,
+       -0.714,
+       1.332
+      ]
+     ],
+     "hoja_dir": [
+      -0.35,
+      -0.79,
+      0.5
+     ],
+     "filo_dir": [
+      0.78,
+      -0.54,
+      -0.32
+     ],
+     "movimiento_dir": [
+      0.4,
+      -0.64,
+      -0.66
+     ],
+     "alcance_desde_cadera_m": 0.8,
+     "altura_m": 1.39,
+     "velocidad_punta_max_m_s": 12.0,
+     "fuerza_sugerida": 0.7,
+     "pausa_impacto_s": 0.065,
+     "segundo": 0.325,
+     "cuadro": 20
     }
    ],
-   "encadena_otro_desde_s": 0.217,
-   "vuelve_el_control_s": 0.4,
-   "pausa_al_impacto_s": 0.061,
-   "cara": "Face_Effort al 50 por ciento"
+   "encadena_otro_desde_s": 0.592,
+   "vuelve_el_control_s": 0.642
   },
-  "Punch_Cross": {
-   "cuadros_120": 88,
-   "segundos": 0.733,
+  "Knife_Slash_Back": {
+   "duracion_s": 0.783,
    "bucle": false,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto",
-   "que_es": "directo de derecha, con giro de cadera",
-   "apunta_a": "cara",
-   "golpes": [
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "revés, de izquierda a derecha",
+   "captura": "CMU 56_08, 598 a 672 (el mismo actor, la vuelta del brazo)",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "la muñeca llevada más adelante en la carga y en el contacto"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.25,
+     "esfuerzo"
+    ],
+    [
+     0.55,
+     "alerta"
+    ]
+   ],
+   "apunta_a": "pecho o cuello",
+   "contactos": [
     {
-     "con": "puño derecho",
-     "hueso": "RightHand",
-     "contacto_cuadro": 22,
-     "contacto_s": 0.183,
-     "ventana_s": [
-      0.167,
-      0.267
+     "parte": "filo, último tercio",
+     "ventana_dano_s": [
+      0.325,
+      0.4
      ],
-     "alcance_m": 0.76,
-     "altura_m": 1.4,
-     "velocidad_max_m_s": 9.1
+     "punta_m": [
+      -0.077,
+      -0.679,
+      1.323
+     ],
+     "punta_en_la_ventana": [
+      [
+       0.157,
+       -0.641,
+       1.459
+      ],
+      [
+       -0.077,
+       -0.679,
+       1.323
+      ],
+      [
+       -0.254,
+       -0.633,
+       1.271
+      ]
+     ],
+     "hoja_dir": [
+      0.38,
+      -0.84,
+      0.39
+     ],
+     "filo_dir": [
+      -0.76,
+      -0.53,
+      -0.38
+     ],
+     "movimiento_dir": [
+      -0.75,
+      -0.25,
+      -0.62
+     ],
+     "alcance_desde_cadera_m": 0.69,
+     "altura_m": 1.32,
+     "velocidad_punta_max_m_s": 6.9,
+     "fuerza_sugerida": 0.55,
+     "pausa_impacto_s": 0.058,
+     "segundo": 0.367,
+     "cuadro": 22
     }
    ],
-   "encadena_otro_desde_s": 0.475,
-   "vuelve_el_control_s": 0.558,
-   "pausa_al_impacto_s": 0.073,
-   "cara": "Face_Effort"
+   "encadena_otro_desde_s": 0.667,
+   "vuelve_el_control_s": 0.708
   },
-  "Punch_Hook": {
-   "cuadros_120": 92,
-   "segundos": 0.767,
+  "Knife_Stab": {
+   "duracion_s": 0.733,
    "bucle": false,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto",
-   "que_es": "gancho de izquierda, abierto",
-   "apunta_a": "costado de la cara",
-   "golpes": [
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "puntazo recto",
+   "captura": "CMU 86_06, 4424 a 4494 (directo de derecha)",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "altura del contacto"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.2,
+     "esfuerzo"
+    ],
+    [
+     0.45,
+     "alerta"
+    ]
+   ],
+   "apunta_a": "pecho",
+   "contactos": [
     {
-     "con": "puño izquierdo",
-     "hueso": "LeftHand",
-     "contacto_cuadro": 26,
-     "contacto_s": 0.217,
-     "ventana_s": [
-      0.158,
-      0.25
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.225,
+      0.325
      ],
-     "alcance_m": 0.52,
-     "altura_m": 1.43,
-     "velocidad_max_m_s": 8.4
+     "punta_m": [
+      0.026,
+      -0.963,
+      1.122
+     ],
+     "punta_en_la_ventana": [
+      [
+       0.065,
+       -0.712,
+       1.167
+      ],
+      [
+       0.026,
+       -0.963,
+       1.122
+      ],
+      [
+       0.204,
+       -0.927,
+       1.195
+      ]
+     ],
+     "hoja_dir": [
+      0.0,
+      -0.99,
+      0.16
+     ],
+     "filo_dir": [
+      0.31,
+      -0.16,
+      -0.94
+     ],
+     "movimiento_dir": [
+      -0.15,
+      -0.97,
+      -0.17
+     ],
+     "alcance_desde_cadera_m": 0.97,
+     "altura_m": 1.12,
+     "velocidad_punta_max_m_s": 8.4,
+     "fuerza_sugerida": 0.8,
+     "pausa_impacto_s": 0.07,
+     "segundo": 0.283,
+     "cuadro": 17
     }
    ],
    "encadena_otro_desde_s": 0.525,
-   "vuelve_el_control_s": 0.6,
-   "pausa_al_impacto_s": 0.073,
-   "cara": "Face_Effort"
+   "vuelve_el_control_s": 0.6
   },
-  "Punch_Uppercut": {
-   "cuadros_120": 100,
-   "segundos": 0.833,
+  "Knife_Stab_Up": {
+   "duracion_s": 0.817,
    "bucle": false,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto",
-   "que_es": "de abajo hacia arriba, con la derecha",
-   "apunta_a": "mentón",
-   "golpes": [
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "puntazo de abajo hacia arriba",
+   "captura": "CMU 14_02, 2182 a 2290 (gancho de abajo, boxeo)",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "la muñeca en el contacto; después sube menos que en la toma"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.2,
+     "dientes apretados"
+    ],
+    [
+     0.55,
+     "esfuerzo"
+    ]
+   ],
+   "apunta_a": "panza",
+   "contactos": [
     {
-     "con": "puño derecho",
-     "hueso": "RightHand",
-     "contacto_cuadro": 37,
-     "contacto_s": 0.308,
-     "ventana_s": [
-      0.283,
-      0.325
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.267,
+      0.358
      ],
-     "alcance_m": 0.73,
-     "altura_m": 1.28,
-     "velocidad_max_m_s": 12.6
+     "punta_m": [
+      -0.051,
+      -0.739,
+      1.048
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.177,
+       -0.638,
+       0.896
+      ],
+      [
+       -0.051,
+       -0.739,
+       1.048
+      ],
+      [
+       0.004,
+       -0.666,
+       1.237
+      ]
+     ],
+     "hoja_dir": [
+      0.28,
+      -0.74,
+      0.61
+     ],
+     "filo_dir": [
+      -0.02,
+      -0.64,
+      -0.77
+     ],
+     "movimiento_dir": [
+      0.57,
+      -0.51,
+      0.64
+     ],
+     "alcance_desde_cadera_m": 0.75,
+     "altura_m": 1.05,
+     "velocidad_punta_max_m_s": 11.0,
+     "fuerza_sugerida": 0.9,
+     "pausa_impacto_s": 0.075,
+     "segundo": 0.308,
+     "cuadro": 18
     }
    ],
    "encadena_otro_desde_s": 0.617,
-   "vuelve_el_control_s": 0.683,
-   "pausa_al_impacto_s": 0.081,
-   "cara": "Face_Effort"
+   "vuelve_el_control_s": 0.692
   },
-  "Punch_Combo": {
-   "cuadros_120": 112,
-   "segundos": 0.933,
+  "Knife_Overhead": {
+   "duracion_s": 0.833,
    "bucle": false,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto",
-   "que_es": "tres seguidos: derecha, izquierda, derecha",
-   "apunta_a": "cara",
-   "golpes": [
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "de arriba hacia abajo",
+   "captura": "CMU 86_05, 6618 a 6740 (golpe de hacha con la derecha)",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "la mano más alta en la carga y más adelante en el contacto"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.3,
+     "boca abierta, grito"
+    ],
+    [
+     0.55,
+     "esfuerzo"
+    ]
+   ],
+   "apunta_a": "cabeza, cuello u hombro",
+   "contactos": [
     {
-     "con": "puño derecho",
-     "hueso": "RightHand",
-     "contacto_cuadro": 20,
-     "contacto_s": 0.167,
-     "ventana_s": [
-      0.158,
-      0.258
+     "parte": "filo, último tercio",
+     "ventana_dano_s": [
+      0.417,
+      0.45
      ],
-     "alcance_m": 0.49,
-     "altura_m": 1.37,
-     "velocidad_max_m_s": 6.8
-    },
-    {
-     "con": "puño izquierdo",
-     "hueso": "LeftHand",
-     "contacto_cuadro": 42,
-     "contacto_s": 0.35,
-     "ventana_s": [
-      0.325,
-      0.433
+     "punta_m": [
+      -0.042,
+      -0.733,
+      1.325
      ],
-     "alcance_m": 0.75,
-     "altura_m": 1.37,
-     "velocidad_max_m_s": 6.8
-    },
-    {
-     "con": "puño derecho",
-     "hueso": "RightHand",
-     "contacto_cuadro": 66,
-     "contacto_s": 0.55,
-     "ventana_s": [
-      0.533,
-      0.633
+     "punta_en_la_ventana": [
+      [
+       -0.096,
+       -0.612,
+       1.491
+      ],
+      [
+       -0.042,
+       -0.733,
+       1.325
+      ],
+      [
+       0.009,
+       -0.779,
+       1.158
+      ]
      ],
-     "alcance_m": 0.76,
-     "altura_m": 1.4,
-     "velocidad_max_m_s": 6.8
+     "hoja_dir": [
+      0.42,
+      -0.57,
+      0.71
+     ],
+     "filo_dir": [
+      -0.45,
+      -0.8,
+      -0.39
+     ],
+     "movimiento_dir": [
+      0.1,
+      -0.82,
+      -0.56
+     ],
+     "alcance_desde_cadera_m": 0.74,
+     "altura_m": 1.32,
+     "velocidad_punta_max_m_s": 13.2,
+     "fuerza_sugerida": 1.0,
+     "pausa_impacto_s": 0.08,
+     "segundo": 0.433,
+     "cuadro": 26
     }
    ],
-   "encadena_otro_desde_s": 0.708,
-   "vuelve_el_control_s": 0.817,
-   "pausa_al_impacto_s": 0.065,
-   "cara": "Face_Effort"
+   "encadena_otro_desde_s": 0.675,
+   "vuelve_el_control_s": 0.733
   },
-  "Punch_Desperate": {
-   "cuadros_120": 124,
-   "segundos": 1.033,
+  "Knife_Lunge": {
+   "duracion_s": 1.217,
    "bucle": false,
-   "avance_m": 0.46,
-   "lado_izq_m": 0.02,
-   "giro": 0,
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Idle cuadro 0 exacto",
-   "que_es": "se tira encima con la izquierda, sin guardia",
-   "apunta_a": "pecho o cuello",
-   "golpes": [
+   "avance_m": 0.8,
+   "lado_izq_m": 0.0,
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "se tira adelante con un paso largo y clava",
+   "captura": "CMU 135_09, 236 a 370 (paso con puño de karate)",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "avance de la cadera y el segundo paso, con el pie izquierdo, para volver a la guardia",
+    "la muñeca en el contacto",
+    "inclinación del tronco"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.3,
+     "esfuerzo"
+    ],
+    [
+     0.6,
+     "miedo"
+    ],
+    [
+     1.0,
+     "alerta"
+    ]
+   ],
+   "apunta_a": "pecho o panza",
+   "contactos": [
     {
-     "con": "puño izquierdo",
-     "hueso": "LeftHand",
-     "contacto_cuadro": 34,
-     "contacto_s": 0.283,
-     "ventana_s": [
-      0.25,
-      0.4
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.383,
+      0.525
      ],
-     "alcance_m": 0.67,
-     "altura_m": 1.27,
-     "velocidad_max_m_s": 5.1
+     "punta_m": [
+      -0.083,
+      -1.272,
+      1.071
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.141,
+       -1.049,
+       1.174
+      ],
+      [
+       -0.083,
+       -1.272,
+       1.071
+      ],
+      [
+       -0.078,
+       -1.377,
+       1.056
+      ]
+     ],
+     "hoja_dir": [
+      -0.02,
+      -0.98,
+      0.17
+     ],
+     "filo_dir": [
+      0.29,
+      -0.17,
+      -0.94
+     ],
+     "movimiento_dir": [
+      0.23,
+      -0.88,
+      -0.41
+     ],
+     "alcance_desde_cadera_m": 1.28,
+     "altura_m": 1.07,
+     "velocidad_punta_max_m_s": 8.4,
+     "fuerza_sugerida": 1.0,
+     "pausa_impacto_s": 0.08,
+     "segundo": 0.442,
+     "cuadro": 27
     }
    ],
    "encadena_otro_desde_s": 0.792,
-   "vuelve_el_control_s": 0.867,
-   "pausa_al_impacto_s": 0.077,
-   "cara": "Face_Fear y Face_Effort al contacto"
+   "vuelve_el_control_s": 0.908
   },
-  "Kick_Front": {
-   "cuadros_120": 116,
-   "segundos": 0.967,
+  "Knife_Combo": {
+   "duracion_s": 1.4,
    "bucle": false,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto",
-   "que_es": "patada de frente",
-   "apunta_a": "panza",
-   "golpes": [
-    {
-     "con": "pie derecho",
-     "hueso": "RightFoot",
-     "contacto_cuadro": 44,
-     "contacto_s": 0.367,
-     "ventana_s": [
-      0.308,
-      0.483
-     ],
-     "alcance_m": 0.82,
-     "altura_m": 0.94,
-     "velocidad_max_m_s": 8.2
-    }
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "tajo, revés y puntazo, ritmo desparejo",
+   "captura": "CMU 56_08, 550 a 756, toda seguida",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "el tercer golpe: en la toma baja el brazo, acá clava de frente (muñeca y giro de la espalda)",
+    "muñeca en los contactos"
    ],
-   "encadena_otro_desde_s": 0.775,
-   "vuelve_el_control_s": 0.85,
-   "pausa_al_impacto_s": 0.081,
-   "cara": "Face_Effort"
-  },
-  "Kick_Round": {
-   "cuadros_120": 126,
-   "segundos": 1.05,
-   "bucle": false,
-   "avance_m": -0.0,
-   "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto",
-   "que_es": "patada de costado",
-   "apunta_a": "costillas",
-   "golpes": [
-    {
-     "con": "pie derecho",
-     "hueso": "RightFoot",
-     "contacto_cuadro": 46,
-     "contacto_s": 0.383,
-     "ventana_s": [
-      0.342,
-      0.5
-     ],
-     "alcance_m": 0.93,
-     "altura_m": 0.99,
-     "velocidad_max_m_s": 6.7
-    }
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.2,
+     "esfuerzo"
+    ],
+    [
+     0.75,
+     "respira, mira"
+    ],
+    [
+     0.9,
+     "esfuerzo"
+    ],
+    [
+     1.2,
+     "alerta"
+    ]
    ],
-   "encadena_otro_desde_s": 0.892,
-   "vuelve_el_control_s": 0.942,
-   "pausa_al_impacto_s": 0.085,
-   "cara": "Face_Effort"
-  },
-  "Kick_Low": {
-   "cuadros_120": 104,
-   "segundos": 0.867,
-   "bucle": false,
-   "avance_m": -0.0,
-   "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto",
-   "que_es": "patada baja",
-   "apunta_a": "muslo o rodilla",
-   "golpes": [
+   "apunta_a": "pecho",
+   "contactos": [
     {
-     "con": "pie derecho",
-     "hueso": "RightFoot",
-     "contacto_cuadro": 38,
-     "contacto_s": 0.317,
-     "ventana_s": [
-      0.233,
+     "parte": "filo, último tercio",
+     "ventana_dano_s": [
+      0.275,
       0.367
      ],
-     "alcance_m": 1.01,
-     "altura_m": 0.52,
-     "velocidad_max_m_s": 10.7
+     "punta_m": [
+      -0.05,
+      -0.785,
+      1.389
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.175,
+       -0.637,
+       1.563
+      ],
+      [
+       -0.05,
+       -0.785,
+       1.389
+      ],
+      [
+       0.135,
+       -0.716,
+       1.353
+      ]
+     ],
+     "hoja_dir": [
+      -0.33,
+      -0.78,
+      0.52
+     ],
+     "filo_dir": [
+      0.77,
+      -0.55,
+      -0.33
+     ],
+     "movimiento_dir": [
+      0.42,
+      -0.63,
+      -0.65
+     ],
+     "alcance_desde_cadera_m": 0.8,
+     "altura_m": 1.39,
+     "velocidad_punta_max_m_s": 12.0,
+     "fuerza_sugerida": 0.7,
+     "pausa_impacto_s": 0.065,
+     "segundo": 0.325,
+     "cuadro": 20
+    },
+    {
+     "parte": "filo, último tercio",
+     "ventana_dano_s": [
+      0.533,
+      0.625
+     ],
+     "punta_m": [
+      -0.134,
+      -0.755,
+      1.385
+     ],
+     "punta_en_la_ventana": [
+      [
+       0.02,
+       -0.606,
+       1.55
+      ],
+      [
+       -0.134,
+       -0.755,
+       1.385
+      ],
+      [
+       -0.284,
+       -0.677,
+       1.327
+      ]
+     ],
+     "hoja_dir": [
+      0.03,
+      -0.83,
+      0.56
+     ],
+     "filo_dir": [
+      -0.33,
+      -0.54,
+      -0.77
+     ],
+     "movimiento_dir": [
+      -0.57,
+      -0.55,
+      -0.61
+     ],
+     "alcance_desde_cadera_m": 0.78,
+     "altura_m": 1.38,
+     "velocidad_punta_max_m_s": 6.4,
+     "fuerza_sugerida": 0.7,
+     "pausa_impacto_s": 0.065,
+     "segundo": 0.592,
+     "cuadro": 36
+    },
+    {
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.908,
+      1.058
+     ],
+     "punta_m": [
+      -0.073,
+      -0.878,
+      1.2
+     ],
+     "punta_en_la_ventana": [
+      [
+       0.023,
+       -0.62,
+       1.19
+      ],
+      [
+       -0.073,
+       -0.878,
+       1.2
+      ],
+      [
+       -0.129,
+       -0.801,
+       1.379
+      ]
+     ],
+     "hoja_dir": [
+      0.08,
+      -0.98,
+      0.2
+     ],
+     "filo_dir": [
+      -0.69,
+      -0.2,
+      -0.7
+     ],
+     "movimiento_dir": [
+      -0.38,
+      -0.9,
+      -0.21
+     ],
+     "alcance_desde_cadera_m": 0.89,
+     "altura_m": 1.2,
+     "velocidad_punta_max_m_s": 6.6,
+     "fuerza_sugerida": 0.7,
+     "pausa_impacto_s": 0.065,
+     "segundo": 0.983,
+     "cuadro": 59
     }
    ],
-   "encadena_otro_desde_s": 0.658,
-   "vuelve_el_control_s": 0.733,
-   "pausa_al_impacto_s": 0.069,
-   "cara": "Face_Effort al 60 por ciento"
+   "encadena_otro_desde_s": 1.225,
+   "vuelve_el_control_s": 1.292
   },
-  "Kick_Shove": {
-   "cuadros_120": 128,
-   "segundos": 1.067,
+  "Knife_Desperate": {
+   "duracion_s": 1.933,
    "bucle": false,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Idle cuadro 0 exacto",
-   "que_es": "patada para sacárselo de encima, sin guardia",
-   "apunta_a": "panza",
-   "golpes": [
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "cuatro puñaladas desordenadas, en pánico; en el medio empuja con la izquierda",
+   "captura": "CMU 79_08, 140 a 390, toda seguida (boxeo con mímica)",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "muñeca y altura de cada puñalada, distintas",
+    "inclinación y giro del tronco"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo"
+    ],
+    [
+     0.15,
+     "pánico, boca abierta"
+    ],
+    [
+     1.0,
+     "llanto o grito"
+    ],
+    [
+     1.3,
+     "pánico"
+    ],
+    [
+     1.65,
+     "miedo"
+    ]
+   ],
+   "apunta_a": "pecho, panza, cuello, panza",
+   "contactos": [
     {
-     "con": "pie izquierdo",
-     "hueso": "LeftFoot",
-     "contacto_cuadro": 40,
-     "contacto_s": 0.333,
-     "ventana_s": [
-      0.275,
-      0.383
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.15,
+      0.258
      ],
-     "alcance_m": 0.92,
-     "altura_m": 0.97,
-     "velocidad_max_m_s": 7.7
+     "punta_m": [
+      -0.044,
+      -0.823,
+      1.271
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.078,
+       -0.635,
+       1.378
+      ],
+      [
+       -0.044,
+       -0.823,
+       1.271
+      ],
+      [
+       -0.1,
+       -0.637,
+       1.322
+      ]
+     ],
+     "hoja_dir": [
+      -0.12,
+      -0.89,
+      0.44
+     ],
+     "filo_dir": [
+      0.58,
+      -0.42,
+      -0.69
+     ],
+     "movimiento_dir": [
+      0.13,
+      -0.9,
+      -0.42
+     ],
+     "alcance_desde_cadera_m": 0.83,
+     "altura_m": 1.27,
+     "velocidad_punta_max_m_s": 8.0,
+     "fuerza_sugerida": 0.6,
+     "pausa_impacto_s": 0.06,
+     "segundo": 0.2,
+     "cuadro": 12
+    },
+    {
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.442,
+      0.55
+     ],
+     "punta_m": [
+      0.041,
+      -0.824,
+      1.023
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.021,
+       -0.647,
+       1.171
+      ],
+      [
+       0.041,
+       -0.824,
+       1.023
+      ],
+      [
+       -0.03,
+       -0.729,
+       1.152
+      ]
+     ],
+     "hoja_dir": [
+      0.07,
+      -0.99,
+      0.15
+     ],
+     "filo_dir": [
+      0.41,
+      -0.11,
+      -0.91
+     ],
+     "movimiento_dir": [
+      0.2,
+      -0.68,
+      -0.71
+     ],
+     "alcance_desde_cadera_m": 0.83,
+     "altura_m": 1.02,
+     "velocidad_punta_max_m_s": 8.3,
+     "fuerza_sugerida": 0.6,
+     "pausa_impacto_s": 0.06,
+     "segundo": 0.517,
+     "cuadro": 31
+    },
+    {
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.7,
+      0.833
+     ],
+     "punta_m": [
+      -0.131,
+      -0.849,
+      1.37
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.174,
+       -0.651,
+       1.467
+      ],
+      [
+       -0.131,
+       -0.849,
+       1.37
+      ],
+      [
+       -0.124,
+       -0.696,
+       1.225
+      ]
+     ],
+     "hoja_dir": [
+      -0.2,
+      -0.82,
+      0.54
+     ],
+     "filo_dir": [
+      0.52,
+      -0.56,
+      -0.64
+     ],
+     "movimiento_dir": [
+      0.16,
+      -0.91,
+      -0.39
+     ],
+     "alcance_desde_cadera_m": 0.87,
+     "altura_m": 1.37,
+     "velocidad_punta_max_m_s": 7.4,
+     "fuerza_sugerida": 0.6,
+     "pausa_impacto_s": 0.06,
+     "segundo": 0.75,
+     "cuadro": 45
+    },
+    {
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      1.292,
+      1.442
+     ],
+     "punta_m": [
+      -0.029,
+      -0.91,
+      1.052
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.09,
+       -0.668,
+       1.116
+      ],
+      [
+       -0.029,
+       -0.91,
+       1.052
+      ],
+      [
+       0.042,
+       -0.9,
+       1.184
+      ]
+     ],
+     "hoja_dir": [
+      0.17,
+      -0.97,
+      0.17
+     ],
+     "filo_dir": [
+      -0.97,
+      -0.2,
+      -0.15
+     ],
+     "movimiento_dir": [
+      0.2,
+      -0.94,
+      -0.27
+     ],
+     "alcance_desde_cadera_m": 0.92,
+     "altura_m": 1.05,
+     "velocidad_punta_max_m_s": 6.7,
+     "fuerza_sugerida": 0.6,
+     "pausa_impacto_s": 0.06,
+     "segundo": 1.358,
+     "cuadro": 81
     }
    ],
-   "encadena_otro_desde_s": 0.65,
-   "vuelve_el_control_s": 0.858,
-   "pausa_al_impacto_s": 0.085,
-   "cara": "Face_Fear y Face_Effort al contacto"
+   "encadena_otro_desde_s": 1.742,
+   "vuelve_el_control_s": 1.808
   },
-  "Knee_Strike": {
-   "cuadros_120": 112,
-   "segundos": 0.933,
+  "Knife_Stab_Grab": {
+   "duracion_s": 1.267,
    "bucle": false,
    "avance_m": -0.0,
    "lado_izq_m": 0.0,
-   "giro": 0,
-   "entra": "Fight_Idle cuadro 0 exacto (desde cualquier momento, mezcla de 0,08 a 0,1 s)",
-   "sale": "Fight_Idle cuadro 0 exacto",
-   "que_es": "agarra, tira hacia abajo y da un rodillazo",
-   "apunta_a": "panza, con el rival agarrado",
-   "golpes": [
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "agarra con la izquierda, tira y apuñala dos veces",
+   "captura": "CMU 86_06, 4396 a 4500 (directo de izquierda y de derecha); la segunda puñalada repite la primera hacia atrás y adelante",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "la izquierda fija donde agarra",
+    "la carga y el contacto de la derecha"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.2,
+     "esfuerzo"
+    ],
+    [
+     0.45,
+     "dientes apretados"
+    ],
+    [
+     0.95,
+     "miedo"
+    ]
+   ],
+   "mano_izquierda": {
+    "agarra_s": 0.24,
+    "suelta_s": 0.84,
+    "hueso": "LeftHand",
+    "punto_m": [
+     0.105,
+     -0.599,
+     1.313
+    ]
+   },
+   "apunta_a": "hombro o cuello de la ropa con la izquierda; panza con el cuchillo",
+   "contactos": [
     {
-     "con": "rodilla derecha",
-     "hueso": "RightLowerLeg",
-     "contacto_cuadro": 42,
-     "contacto_s": 0.35,
-     "ventana_s": [
-      0.233,
-      0.467
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.425,
+      0.558
      ],
-     "alcance_m": 0.28,
-     "altura_m": 0.91,
-     "velocidad_max_m_s": 3.1
+     "punta_m": [
+      -0.12,
+      -0.781,
+      0.853
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.273,
+       -0.588,
+       0.841
+      ],
+      [
+       -0.12,
+       -0.781,
+       0.853
+      ],
+      [
+       -0.093,
+       -0.681,
+       0.917
+      ]
+     ],
+     "hoja_dir": [
+      0.1,
+      -0.99,
+      0.03
+     ],
+     "filo_dir": [
+      -0.3,
+      -0.06,
+      -0.95
+     ],
+     "movimiento_dir": [
+      0.62,
+      -0.78,
+      0.05
+     ],
+     "alcance_desde_cadera_m": 0.8,
+     "altura_m": 0.85,
+     "velocidad_punta_max_m_s": 7.3,
+     "fuerza_sugerida": 0.9,
+     "pausa_impacto_s": 0.075,
+     "segundo": 0.475,
+     "cuadro": 28
+    },
+    {
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.7,
+      0.833
+     ],
+     "punta_m": [
+      -0.129,
+      -0.8,
+      0.946
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.275,
+       -0.606,
+       0.924
+      ],
+      [
+       -0.129,
+       -0.8,
+       0.946
+      ],
+      [
+       -0.039,
+       -0.828,
+       0.962
+      ]
+     ],
+     "hoja_dir": [
+      0.07,
+      -0.97,
+      0.23
+     ],
+     "filo_dir": [
+      -0.26,
+      -0.24,
+      -0.93
+     ],
+     "movimiento_dir": [
+      0.62,
+      -0.78,
+      0.1
+     ],
+     "alcance_desde_cadera_m": 0.82,
+     "altura_m": 0.95,
+     "velocidad_punta_max_m_s": 7.6,
+     "fuerza_sugerida": 0.9,
+     "pausa_impacto_s": 0.075,
+     "segundo": 0.75,
+     "cuadro": 45
     }
    ],
-   "encadena_otro_desde_s": 0.767,
-   "vuelve_el_control_s": 0.825,
-   "pausa_al_impacto_s": 0.077,
-   "cara": "Face_Effort"
-  }
- }
+   "encadena_otro_desde_s": 0.867,
+   "vuelve_el_control_s": 1.15
+  },
+  "Knife_Step_Fwd": {
+   "duracion_s": 0.767,
+   "bucle": false,
+   "avance_m": 0.34,
+   "lado_izq_m": 0.0,
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "paso adelante en guardia",
+   "captura": "CMU 17_10, 2018 a 2086 (tronco); los pies van a marcas",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "largo y ritmo del paso"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ]
+   ]
+  },
+  "Knife_Step_Back": {
+   "duracion_s": 0.8,
+   "bucle": false,
+   "avance_m": -0.34,
+   "lado_izq_m": 0.0,
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "paso atrás en guardia",
+   "captura": "CMU 14_01, 4700 a 4768 (tronco); los pies van a marcas",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "largo y ritmo del paso"
+   ],
+   "cara": [
+    [
+     0.0,
+     "alerta"
+    ],
+    [
+     0.2,
+     "miedo leve"
+    ]
+   ]
+  },
+  "Knife_Down_Stab": {
+   "duracion_s": 1.533,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "se agacha y clava hacia abajo, al rival caído",
+   "captura": "CMU 86_06, 5952 a 6150 (golpe con los dos brazos hacia abajo)",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "la cadera baja 20 cm más y va adelante",
+    "el talón derecho levantado",
+    "los dos brazos en la carga y el contacto"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo"
+    ],
+    [
+     0.25,
+     "esfuerzo"
+    ],
+    [
+     0.6,
+     "dientes apretados"
+    ],
+    [
+     1.0,
+     "asco o angustia"
+    ]
+   ],
+   "apunta_a": "cuerpo en el piso, a unos 35 cm de alto",
+   "contactos": [
+    {
+     "parte": "punta del cuchillo",
+     "ventana_dano_s": [
+      0.517,
+      0.65
+     ],
+     "punta_m": [
+      -0.108,
+      -0.836,
+      0.372
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.091,
+       -0.835,
+       0.61
+      ],
+      [
+       -0.108,
+       -0.836,
+       0.372
+      ],
+      [
+       -0.103,
+       -0.839,
+       0.321
+      ]
+     ],
+     "hoja_dir": [
+      0.05,
+      -0.33,
+      -0.94
+     ],
+     "filo_dir": [
+      -0.15,
+      -0.93,
+      0.32
+     ],
+     "movimiento_dir": [
+      -0.06,
+      -0.11,
+      -0.99
+     ],
+     "alcance_desde_cadera_m": 0.85,
+     "altura_m": 0.37,
+     "velocidad_punta_max_m_s": 9.7,
+     "fuerza_sugerida": 1.0,
+     "pausa_impacto_s": 0.08,
+     "segundo": 0.567,
+     "cuadro": 34
+    }
+   ],
+   "encadena_otro_desde_s": 1.142,
+   "vuelve_el_control_s": 1.225
+  },
+  "Knife_Threat": {
+   "duracion_s": 1.633,
+   "bucle": false,
+   "avance_m": -0.0,
+   "lado_izq_m": 0.0,
+   "entra": "Knife_Idle cuadro 0",
+   "sale": "Knife_Idle cuadro 0",
+   "que_es": "agita el cuchillo de lado a lado y amaga, para mantener distancia",
+   "captura": "CMU 56_08, 604 a 770 (tronco, más lento y con ida y vuelta)",
+   "a_mano": [
+    "dedos y agarre",
+    "orientación de la hoja (muñeca)",
+    "mirada",
+    "pies llevados a la huella de la guardia",
+    "el recorrido de la mano derecha"
+   ],
+   "cara": [
+    [
+     0.0,
+     "miedo"
+    ],
+    [
+     0.2,
+     "amenaza, dientes"
+    ],
+    [
+     0.8,
+     "miedo"
+    ],
+    [
+     0.95,
+     "grito corto"
+    ]
+   ],
+   "apunta_a": "aire",
+   "contactos": [
+    {
+     "parte": "filo, último tercio",
+     "ventana_dano_s": [
+      0.208,
+      0.342
+     ],
+     "punta_m": [
+      0.099,
+      -0.702,
+      1.364
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.17,
+       -0.662,
+       1.313
+      ],
+      [
+       0.099,
+       -0.702,
+       1.364
+      ],
+      [
+       -0.065,
+       -0.743,
+       1.269
+      ]
+     ],
+     "hoja_dir": [
+      -0.28,
+      -0.72,
+      0.64
+     ],
+     "filo_dir": [
+      0.95,
+      -0.29,
+      0.1
+     ],
+     "movimiento_dir": [
+      0.98,
+      -0.15,
+      0.15
+     ],
+     "alcance_desde_cadera_m": 0.72,
+     "altura_m": 1.36,
+     "velocidad_punta_max_m_s": 5.1,
+     "fuerza_sugerida": 0.25,
+     "pausa_impacto_s": 0.042,
+     "segundo": 0.283,
+     "cuadro": 17
+    },
+    {
+     "parte": "filo, último tercio",
+     "ventana_dano_s": [
+      0.342,
+      0.442
+     ],
+     "punta_m": [
+      -0.326,
+      -0.681,
+      1.189
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.065,
+       -0.743,
+       1.269
+      ],
+      [
+       -0.326,
+       -0.681,
+       1.189
+      ],
+      [
+       -0.158,
+       -0.698,
+       1.214
+      ]
+     ],
+     "hoja_dir": [
+      -0.0,
+      -0.94,
+      0.35
+     ],
+     "filo_dir": [
+      -0.71,
+      -0.25,
+      -0.66
+     ],
+     "movimiento_dir": [
+      -0.93,
+      0.22,
+      -0.29
+     ],
+     "alcance_desde_cadera_m": 0.76,
+     "altura_m": 1.19,
+     "velocidad_punta_max_m_s": 7.4,
+     "fuerza_sugerida": 0.25,
+     "pausa_impacto_s": 0.042,
+     "segundo": 0.4,
+     "cuadro": 24
+    },
+    {
+     "parte": "filo, último tercio",
+     "ventana_dano_s": [
+      0.45,
+      0.575
+     ],
+     "punta_m": [
+      0.127,
+      -0.643,
+      1.33
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.101,
+       -0.699,
+       1.229
+      ],
+      [
+       0.127,
+       -0.643,
+       1.33
+      ],
+      [
+       -0.063,
+       -0.642,
+       1.232
+      ]
+     ],
+     "hoja_dir": [
+      0.27,
+      -0.73,
+      0.63
+     ],
+     "filo_dir": [
+      0.75,
+      -0.25,
+      -0.62
+     ],
+     "movimiento_dir": [
+      0.89,
+      0.22,
+      0.4
+     ],
+     "alcance_desde_cadera_m": 0.66,
+     "altura_m": 1.33,
+     "velocidad_punta_max_m_s": 7.1,
+     "fuerza_sugerida": 0.25,
+     "pausa_impacto_s": 0.042,
+     "segundo": 0.508,
+     "cuadro": 30
+    },
+    {
+     "parte": "filo, último tercio",
+     "ventana_dano_s": [
+      0.917,
+      1.083
+     ],
+     "punta_m": [
+      -0.065,
+      -0.867,
+      1.182
+     ],
+     "punta_en_la_ventana": [
+      [
+       -0.137,
+       -0.626,
+       1.078
+      ],
+      [
+       -0.065,
+       -0.867,
+       1.182
+      ],
+      [
+       -0.219,
+       -0.737,
+       1.215
+      ]
+     ],
+     "hoja_dir": [
+      -0.02,
+      -0.95,
+      0.32
+     ],
+     "filo_dir": [
+      0.11,
+      -0.32,
+      -0.94
+     ],
+     "movimiento_dir": [
+      0.28,
+      -0.84,
+      0.46
+     ],
+     "alcance_desde_cadera_m": 0.88,
+     "altura_m": 1.18,
+     "velocidad_punta_max_m_s": 3.6,
+     "fuerza_sugerida": 0.25,
+     "pausa_impacto_s": 0.042,
+     "segundo": 1.017,
+     "cuadro": 61
+    }
+   ],
+   "encadena_otro_desde_s": 1.35,
+   "vuelve_el_control_s": 1.45
+  },
+  "_ejes": "metros, ejes de Blender: mira a -Y, izquierda +X, arriba +Z, respecto del Root en el segundo 0. El filo y la hoja son direcciones unitarias en esos ejes."
+ },
+ "nota_cuadros": "Todos los cuadros de este archivo van a 60 por segundo y todos los segundos son los de esta persona, como en sus GLB."
 }

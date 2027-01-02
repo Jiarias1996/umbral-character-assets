@@ -1,0 +1,1881 @@
+{
+ "heridos": {
+  "Injured_Enter": {
+   "variante": "03 (gut3)",
+   "fuente": "ritmo con que se dobla o endereza: CMU 77_23 cuadros 100-215; poses: Idle e Injured_Idle",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): -4, 0, 4; mezcla entre las dos poses, camino de la mano; mano apoyada en la ropa: derecha en el tronco, izquierda en el tronco"
+  },
+  "Injured_Idle": {
+   "variante": "03 (gut3)",
+   "fuente": "vaiven: 100STYLE Depressed_ID cuadros 935 en adelante, 5.6 s (ganancia 1.1); postura: promedio de CMU 77_23 cuadros 515-671",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): -4, 0, 4; respiracion corta; puntada de dolor; peso sobre la pierna sana y talon levantado; mano apoyada en la ropa: derecha en el tronco, izquierda en el tronco"
+  },
+  "Injured_Exit": {
+   "variante": "03 (gut3)",
+   "fuente": "ritmo con que se dobla o endereza: CMU 77_20 cuadros 1355-1466; poses: Idle e Injured_Idle",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): -4, 0, 4; mezcla entre las dos poses, camino de la mano; mano apoyada en la ropa: derecha en el tronco, izquierda en el tronco"
+  },
+  "Injured_Walk_Start": {
+   "variante": "03 (gut3)",
+   "fuente": "CMU 77_23 cuadros 515-671",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): -4, 0, 4; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo; mano apoyada en la ropa: derecha en el tronco, izquierda en el tronco"
+  },
+  "Injured_Walk": {
+   "variante": "03 (gut3)",
+   "fuente": "CMU 77_23 cuadros 515-671",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): -4, 0, 4; mano apoyada en la ropa: derecha en el tronco, izquierda en el tronco"
+  },
+  "Injured_Walk_Stop": {
+   "variante": "03 (gut3)",
+   "fuente": "CMU 77_23 cuadros 515-671",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): -4, 0, 4; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo; mano apoyada en la ropa: derecha en el tronco, izquierda en el tronco"
+  },
+  "Injured_Stumble": {
+   "variante": "03 (gut3)",
+   "fuente": "CMU 77_23 cuadros 515-671; la pierna que cede: CMU 77_20 cuadros 395-470",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): -4, 0, 4; brazos que se abren; mano apoyada en la ropa: derecha en el tronco, izquierda en el tronco"
+  },
+  "Limp_Walk_Start": {
+   "variante": "03 (limpR2_m)",
+   "fuente": "CMU 91_24 cuadros 1411-1871",
+   "espejo": true,
+   "a_mano": "los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo"
+  },
+  "Limp_Walk": {
+   "variante": "03 (limpR2_m)",
+   "fuente": "CMU 91_24 cuadros 1411-1871",
+   "espejo": true,
+   "a_mano": ""
+  },
+  "Limp_Walk_Stop": {
+   "variante": "03 (limpR2_m)",
+   "fuente": "CMU 91_24 cuadros 1411-1871",
+   "espejo": true,
+   "a_mano": "los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo"
+  },
+  "Limp_Run_Start": {
+   "variante": "03 (rlimpL)",
+   "fuente": "100STYLE LimpLeft_FR cuadros 2509-2591",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 4, 0, 0; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo"
+  },
+  "Limp_Run": {
+   "variante": "03 (rlimpL)",
+   "fuente": "100STYLE LimpLeft_FR cuadros 2509-2591",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 4, 0, 0"
+  },
+  "Limp_Run_Stop": {
+   "variante": "03 (rlimpL)",
+   "fuente": "100STYLE LimpLeft_FR cuadros 2509-2591",
+   "espejo": false,
+   "a_mano": "postura sumada en grados (adelante, costado, cabeza): 4, 0, 0; los mismos pasos de la captura, llevados a la pisada del quieto; paso corto mas bajo"
+  }
+ },
+ "muertes": {
+  "Death_Back": {
+   "variante": "atras_desplome:1020",
+   "como": "medio paso atras, ceden las rodillas, cae sentado y rueda de espaldas",
+   "fuente": "CMU 76_11 cuadros 60-218, hasta el cuadro 18 del clip; despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": false,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida)"
+  },
+  "Death_Front": {
+   "variante": "frente_manos:1015",
+   "como": "pone las manos y los brazos no aguantan",
+   "fuente": "CMU 19_05 cuadros 169-297, hasta el cuadro 22 del clip; despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": false,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida)"
+  },
+  "Death_Left": {
+   "variante": "lado_brazo:1013",
+   "como": "estira el brazo de ese lado y no lo sostiene",
+   "fuente": "CMU 19_06 cuadros 130-286, hasta el cuadro 26 del clip; despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": true,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida)"
+  },
+  "Death_Collapse": {
+   "variante": "col_adelante:1001",
+   "como": "se pliega y cae hacia donde venia inclinado",
+   "fuente": "el Idle de la persona (sin pasos); despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": false,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida)"
+  },
+  "Death_Slow": {
+   "variante": "lenta_frente:1005",
+   "como": "se arrodilla, aguanta y cae hacia adelante",
+   "fuente": "CMU 19_05 cuadros 169-297, hasta el cuadro 18 del clip; despues la caida es una simulacion fisica propia (MuJoCo), no captura: cuerpo con sus largos y el volumen de su ropa, musculos que se apagan por partes",
+   "espejo": false,
+   "a_mano": "empuje, momento en que cede cada musculo y poses a las que tiende (manos, encogida); equilibrio de rodillas ayudado"
+  },
+  "Hit_Front": {
+   "variante": "b",
+   "fuente": "CMU 76_03 cuadros 114-248; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": false,
+   "a_mano": "fuerza 0.75, empuje 58 N s (para 75 kg), ritmo 1.1; mano al golpe"
+  },
+  "Hit_Back": {
+   "variante": "b",
+   "fuente": "CMU 142_02 cuadros 284-452; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": false,
+   "a_mano": "fuerza 0.75, empuje 60 N s (para 75 kg), ritmo 1.1"
+  },
+  "Hit_Left": {
+   "variante": "a",
+   "fuente": "CMU 19_06 cuadros 130-286; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": false,
+   "a_mano": "fuerza 0.75, empuje 60 N s (para 75 kg), ritmo 1.1"
+  },
+  "Hit_Right": {
+   "variante": "a",
+   "fuente": "CMU 19_06 cuadros 130-286; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": true,
+   "a_mano": "fuerza 0.75, empuje 58 N s (para 75 kg), ritmo 1.1"
+  },
+  "Stagger_Back": {
+   "variante": "b",
+   "fuente": "CMU 76_03 cuadros 114-392; el sacudon de tronco, cabeza y brazos es simulacion fisica propia",
+   "espejo": false,
+   "a_mano": "fuerza 0.75, empuje 70 N s (para 75 kg), ritmo 1.1"
+  },
+  "Knockdown_Back": {
+   "variante": "Hit_Front__b>c",
+   "fuente": "CMU 76_03 cuadros 114-248 (arranque); despues simulacion fisica de un cuerpo despierto que termina en su Down_Back_Idle",
+   "espejo": false,
+   "a_mano": "empuje, brazos que buscan el piso, medio segundo final llevado a la pose exacta"
+  },
+  "Down_Back_Idle": {
+   "variante": "c",
+   "fuente": "pose de CMU 139_18 asentada en el simulador sobre su cuerpo + temblor minimo de CMU 113_08",
+   "espejo": false,
+   "a_mano": "respiracion con claves"
+  },
+  "GetUp_Back": {
+   "variante": "c",
+   "fuente": "CMU 139_18 cuadros 72-592",
+   "espejo": false,
+   "a_mano": "apoyo de manos, codos, rodillas y pies en el piso"
+  },
+  "Knockdown_Front": {
+   "variante": "Hit_Back>b",
+   "fuente": "CMU 19_05 cuadros 169-297 (arranque); despues simulacion fisica de un cuerpo despierto que termina en su Down_Front_Idle",
+   "espejo": false,
+   "a_mano": "empuje, brazos que buscan el piso, medio segundo final llevado a la pose exacta"
+  },
+  "Down_Front_Idle": {
+   "variante": "b",
+   "fuente": "pose de CMU 139_16 asentada en el simulador sobre su cuerpo + temblor minimo de CMU 114_02",
+   "espejo": false,
+   "a_mano": "respiracion con claves"
+  },
+  "GetUp_Front": {
+   "variante": "b",
+   "fuente": "CMU 139_16 cuadros 188-488",
+   "espejo": false,
+   "a_mano": "apoyo de manos, codos, rodillas y pies en el piso"
+  }
+ },
+ "estados": {
+  "Idle": {
+   "variante": "Followed_ID",
+   "fuente": "100STYLE Followed_ID cuadros 1180-2460 (a 120 Hz)",
+   "espejo": false,
+   "a_mano": "respiracion, dedos, 0,67 s de mezcla con la pose de Idle en cada extremo, amplitud bajada"
+  },
+  "Idle_Gesture_A": {
+   "variante": "frio",
+   "fuente": "CMU 79_68 cuadros 90-470 y 940-1178",
+   "espejo": false,
+   "a_mano": "dedos, mezcla de entrada y salida, manos apoyadas en la ropa de cada uno"
+  },
+  "Idle_Gesture_B": {
+   "variante": "nervio",
+   "fuente": "CMU 137_28 cuadros 250-620",
+   "espejo": false,
+   "a_mano": "dedos, mezcla de entrada y salida, manos apoyadas en la ropa de cada uno"
+  },
+  "Idle_Gesture_C": {
+   "variante": "ojos",
+   "fuente": "CMU 80_45 cuadros 60-420 y 1420-1600",
+   "espejo": false,
+   "a_mano": "dedos, mezcla de entrada y salida, manos apoyadas en la ropa de cada uno"
+  },
+  "Idle_Look_Around": {
+   "variante": "gira",
+   "fuente": "CMU 139_27 cuadros 10-722",
+   "espejo": false,
+   "a_mano": "dedos, mezcla de entrada y salida, manos apoyadas en la ropa de cada uno"
+  },
+  "Scared_Enter": {
+   "variante": "abrazo",
+   "fuente": "CMU 79_68 cuadros 84-271",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Scared_Idle": {
+   "variante": "abrazo",
+   "fuente": "CMU 79_68 cuadros 271-900 a 1.0 de velocidad",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Scared_Exit": {
+   "variante": "abrazo",
+   "fuente": "CMU 79_68 cuadros 996-1178",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Idle_Alert_Enter": {
+   "variante": "escucha",
+   "fuente": "CMU 22_11 cuadros 110-255",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Idle_Alert": {
+   "variante": "escucha",
+   "fuente": "CMU 22_11 cuadros 255-490 a 0.62 de velocidad",
+   "espejo": false,
+   "a_mano": "dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Idle_Alert_Exit": {
+   "variante": "escucha",
+   "fuente": "CMU 22_11 cuadros sigue el bucle y afloja",
+   "espejo": false,
+   "a_mano": "la salida es una mezcla de 0,95 a 1,1 s desde el bucle hasta Idle; dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Cower_Enter": {
+   "variante": "ovillo",
+   "fuente": "CMU 113_08 cuadros 70-385 (se sienta) y 1382-1660 (se para); CMU 82_05 1250-1545 a 0,62 de velocidad (sentado, brazos en las piernas)",
+   "espejo": false,
+   "a_mano": "cabeza y espalda 15 a 33 grados mas cerradas que en la captura; dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Cower_Idle": {
+   "variante": "ovillo",
+   "fuente": "CMU 113_08 cuadros 70-385 (se sienta) y 1382-1660 (se para); CMU 82_05 1250-1545 a 0,62 de velocidad (sentado, brazos en las piernas)",
+   "espejo": false,
+   "a_mano": "cabeza y espalda 15 a 33 grados mas cerradas que en la captura; dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Cower_Exit": {
+   "variante": "ovillo",
+   "fuente": "CMU 113_08 cuadros 70-385 (se sienta) y 1382-1660 (se para); CMU 82_05 1250-1545 a 0,62 de velocidad (sentado, brazos en las piernas)",
+   "espejo": false,
+   "a_mano": "cabeza y espalda 15 a 33 grados mas cerradas que en la captura; dedos, respiracion, manos apoyadas en la ropa de cada uno, mezclas de entrada y salida"
+  },
+  "Scared_Walk": {
+   "variante": "abrazada",
+   "fuente": "CMU 91_32 cuadros 871-1175 (piernas y avance) y CMU 79_68 420-724 (tronco y brazos)",
+   "espejo": false,
+   "a_mano": "union de dos capturas"
+  },
+  "Scared_Walk_Start": {
+   "variante": "abrazada",
+   "fuente": "CMU 91_32 cuadros 871-1175 (piernas y avance) y CMU 79_68 420-724 (tronco y brazos)",
+   "espejo": false,
+   "a_mano": "union de dos capturas"
+  },
+  "Scared_Walk_Stop": {
+   "variante": "abrazada",
+   "fuente": "CMU 91_32 cuadros 871-1175 (piernas y avance) y CMU 79_68 420-724 (tronco y brazos)",
+   "espejo": false,
+   "a_mano": "union de dos capturas"
+  },
+  "Scared_Run": {
+   "variante": "cubierta",
+   "fuente": "piernas, cadera y avance de Run (CMU 09_07); tronco y brazos CMU 76_04 232-258",
+   "espejo": false,
+   "a_mano": "union de dos capturas"
+  },
+  "Scared_Run_Start": {
+   "variante": "cubierta",
+   "fuente": "piernas, cadera y avance de Run (CMU 09_07); tronco y brazos CMU 76_04 232-258",
+   "espejo": false,
+   "a_mano": "union de dos capturas"
+  },
+  "Scared_Run_Stop": {
+   "variante": "cubierta",
+   "fuente": "piernas, cadera y avance de Run (CMU 09_07); tronco y brazos CMU 76_04 232-258",
+   "espejo": false,
+   "a_mano": "union de dos capturas"
+  }
+ },
+ "marcha_y_armas": {
+  "Fight_Enter": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Fight_Exit": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Fight_Idle": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Kick_Front": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Kick_Low": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Kick_Round": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Kick_Shove": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Knee_Strike": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Punch_Combo": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Punch_Cross": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Punch_Desperate": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Punch_Hook": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Punch_Jab": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Punch_Uppercut": {
+   "variante": "guardia y manera de la 03",
+   "fuente": "la misma captura del humano 01 (work/PK)",
+   "a_mano": "guardia (-0.035, -0.06, 0.05) (-0.03, 0.01, 0.065) m; giro x0.7; ritmo antes/después del contacto -0.12/0.13; patada x0.85; el instante de contacto no se movió",
+   "espejo": false
+  },
+  "Run": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Run_Start": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Run_Stop": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Run_Stop_L1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Run_Stop_Quick_L1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Run_Stop_Quick_R1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Run_To_Walk": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Run_To_Walk_L1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Stealth": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Strafe_Left": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Strafe_Right": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Turn_Left_180": {
+   "variante": "cabeza propia",
+   "fuente": "la misma captura del humano 01",
+   "a_mano": "la cabeza se adelanta 15 cuadros; giro propio x1.2",
+   "espejo": false
+  },
+  "Turn_Left_90": {
+   "variante": "cabeza propia",
+   "fuente": "la misma captura del humano 01",
+   "a_mano": "la cabeza se adelanta 15 cuadros; giro propio x1.2",
+   "espejo": false
+  },
+  "Turn_Right_180": {
+   "variante": "cabeza propia",
+   "fuente": "la misma captura del humano 01",
+   "a_mano": "la cabeza se adelanta 15 cuadros; giro propio x1.2",
+   "espejo": false
+  },
+  "Turn_Right_90": {
+   "variante": "cabeza propia",
+   "fuente": "la misma captura del humano 01",
+   "a_mano": "la cabeza se adelanta 15 cuadros; giro propio x1.2",
+   "espejo": false
+  },
+  "Walk": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Back": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Back_Start": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Back_Stop": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Start": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Start_Quick": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Stop": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Stop_Quick_L1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Stop_Quick_L2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Stop_Quick_R1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Stop_Quick_R2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_To_Run": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %) y FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_To_Run_L1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %) y FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_To_Run_L2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %) y FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_To_Run_R2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %) y FR Followed (80 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Left_180": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Left_180_L1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Left_180_L2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Left_180_R2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Left_90": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Left_90_L1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Left_90_L2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Left_90_R2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Right_180": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Right_180_L1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Right_180_L2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Right_180_R2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Right_90": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Right_90_L1": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Right_90_L2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Walk_Turn_Right_90_R2": {
+   "variante": "torso y brazos de otra captura",
+   "fuente": "pasos: CMU/100STYLE del humano 01; torso, brazos y cabeza: 100STYLE (CC BY 4.0), diferencia contra Neutral del mismo actor: FW Followed (55 %) + Rushed (30 %)",
+   "a_mano": "altura del pie en el aire x0.95 caminando, x0.85 corriendo",
+   "espejo": false
+  },
+  "Pistol_Aim_Fire": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Idle": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Reload": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Stealth": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Stealth_Fire": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Stealth_Reload": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Strafe_Left": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Strafe_Left_Fire": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Strafe_Left_Reload": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Strafe_Right": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Strafe_Right_Fire": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Strafe_Right_Reload": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Turn_Left_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Turn_Left_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Turn_Right_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Turn_Right_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Back": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Back_Fire": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Back_Reload": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Back_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Back_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Fire": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Reload": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Start_Quick": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Stop_Quick_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Stop_Quick_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Stop_Quick_R1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Stop_Quick_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Left_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Left_180_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Left_180_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Left_180_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Left_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Left_90_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Left_90_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Left_90_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Right_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Right_180_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Right_180_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Right_180_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Right_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Right_90_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Right_90_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Aim_Walk_Turn_Right_90_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Injured_Idle": {
+   "variante": "herido con pistola",
+   "fuente": "la tanda heridos (Injured_Idle de la 03)",
+   "a_mano": "brazo derecho: su propio balanceo a la mitad, 6° más afuera, agarre de la pistola; espejado si la mano derecha era la de la herida",
+   "espejo": false
+  },
+  "Pistol_Injured_Walk": {
+   "variante": "herido con pistola",
+   "fuente": "la tanda heridos (Injured_Walk de la 03)",
+   "a_mano": "brazo derecho: su propio balanceo a la mitad, 6° más afuera, agarre de la pistola; espejado si la mano derecha era la de la herida",
+   "espejo": false
+  },
+  "Pistol_Injured_Walk_Start": {
+   "variante": "herido con pistola",
+   "fuente": "la tanda heridos (Injured_Walk_Start de la 03)",
+   "a_mano": "brazo derecho: su propio balanceo a la mitad, 6° más afuera, agarre de la pistola; espejado si la mano derecha era la de la herida",
+   "espejo": false
+  },
+  "Pistol_Injured_Walk_Stop": {
+   "variante": "herido con pistola",
+   "fuente": "la tanda heridos (Injured_Walk_Stop de la 03)",
+   "a_mano": "brazo derecho: su propio balanceo a la mitad, 6° más afuera, agarre de la pistola; espejado si la mano derecha era la de la herida",
+   "espejo": false
+  },
+  "Pistol_Low_Idle": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Run": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Run_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Run_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Run_Stop_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Run_Stop_Quick_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Run_Stop_Quick_R1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Run_To_Walk": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Run_To_Walk_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Stealth": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Strafe_Left": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Strafe_Right": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Turn_Left_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Turn_Left_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Turn_Right_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Turn_Right_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Back": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Back_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Back_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Start_Quick": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Stop_Quick_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Stop_Quick_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Stop_Quick_R1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Stop_Quick_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_To_Run": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_To_Run_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_To_Run_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_To_Run_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Left_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Left_180_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Left_180_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Left_180_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Left_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Left_90_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Left_90_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Left_90_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Right_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Right_180_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Right_180_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Right_180_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Right_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Right_90_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Right_90_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Low_Walk_Turn_Right_90_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Lower": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Pistol_Raise": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Fire": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Idle": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Load": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Pump": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Stealth": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Stealth_Fire_Pump": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Stealth_Load": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Strafe_Left": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Strafe_Left_Fire_Pump": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Strafe_Left_Load": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Strafe_Right": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Strafe_Right_Fire_Pump": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Strafe_Right_Load": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Turn_Left_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Turn_Left_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Turn_Right_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Turn_Right_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Back": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Back_Fire_Pump": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Back_Load": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Back_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Back_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Fire_Pump": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Load": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Start_Quick": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Stop_Quick_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Stop_Quick_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Stop_Quick_R1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Stop_Quick_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Left_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Left_180_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Left_180_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Left_180_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Left_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Left_90_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Left_90_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Left_90_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Right_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Right_180_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Right_180_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Right_180_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Right_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Right_90_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Right_90_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Aim_Walk_Turn_Right_90_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Idle": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Run": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Run_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Run_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Run_Stop_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Run_Stop_Quick_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Run_Stop_Quick_R1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Run_To_Walk": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Run_To_Walk_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Stealth": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Strafe_Left": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Strafe_Right": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Turn_Left_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Turn_Left_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Turn_Right_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Turn_Right_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Back": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Back_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Back_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Start": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Start_Quick": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Stop": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Stop_Quick_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Stop_Quick_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Stop_Quick_R1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Stop_Quick_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_To_Run": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_To_Run_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_To_Run_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_To_Run_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Left_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Left_180_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Left_180_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Left_180_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Left_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Left_90_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Left_90_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Left_90_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Right_180": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Right_180_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Right_180_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Right_180_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Right_90": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Right_90_L1": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Right_90_L2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Low_Walk_Turn_Right_90_R2": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Lower": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Shotgun_Raise": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Add_Pistol_Aim_Fire": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Add_Pistol_Aim_Reload": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Add_Shotgun_Aim_Fire": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Add_Shotgun_Aim_Load": {
+   "variante": "apurada",
+   "fuente": "pasos de la misma captura; medido en 100STYLE Swat",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  },
+  "Add_Shotgun_Aim_Pump": {
+   "variante": "postura propia",
+   "fuente": "pasos de la misma captura; tirón y tiempos: Universal Animation Library CC0 / CMU 79_96",
+   "a_mano": "postura, codos, pies y miras: sc/ar_manera.py; mano izquierda de la recarga con puntos puestos a mano",
+   "espejo": false
+  }
+ }
+}
