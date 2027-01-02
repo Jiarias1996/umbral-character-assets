@@ -193,7 +193,7 @@ Seis expresiones nuevas: tristeza, resignación, angustia, llanto, ansiedad y gr
 - **Desesperada:** en `Retreat`, las manos quedan al lado de la cabeza y no la aprietan. El codazo y el hombrazo tienen el brazo a mano. Al cargar los dos puños, un brazo roza la cabeza. En `Back`, las piernas se tocan un instante al girar.
 - **Resignada:** el codo pasa el vidrio 17 mm en `Give_Up` y `Glass_Up`, y la cola de pelo 25 mm sentada contra el vidrio. Al taparse la cara, los antebrazos se hunden un poco entre sí, y al agarrarse la cabeza el brazo entra 45 mm en la campera o el pelo.
 - **Inquieta:** al frotarse, las manos se separan por momentos 2 o 3 cm. En `Pace_Tight_Enter` y `Pace_Tight_Exit`, un pie roza el piso.
-- No hay lágrimas: la cara llora sin agua.
+- No hay lágrimas: la cara llora sin agua. Y como la resignada va con la cabeza gacha, la cara se ve poco: conviene una cámara baja.
 - La cola de pelo va rígida con la cabeza.
 
 ## 7. Para pasarlos a los otros humanos
@@ -205,6 +205,7 @@ Seis expresiones nuevas: tristeza, resignación, angustia, llanto, ansiedad y gr
 ## 8. Archivos
 
 - `videos/humano01_combate_y_capsula.mp4`.
+- `img/`: los ataques con cuchillo en el contacto y las seis caras nuevas.
 - `COMO_USARLO_EN_GODOT.md`, con la regla para sortear los movimientos sin que se repitan.
 - `datos/eventos.json` y `datos/eventos_capsula.json`: contactos con segundo, punto y fuerza, para sonidos, daño y vibración.
 - `blender/`: los dos archivos. En el de la cápsula, la cara está en acciones sueltas; la que va adentro de cada movimiento está en el GLB.
