@@ -81,6 +81,6 @@ Para no inventar las maneras, medí 16 formas de caminar de un mismo actor en 10
 - `QUIEN_HACE_QUE.md`: herida, gestos, miedo, muertes y armas de cada uno.
 - `datos/humano_NN/`: `eventos.json`, `puntos_de_salida.json` y `captura_de_cada_clip.json`, con los tiempos **de esa persona**.
 - `blender/`: el rig, los pesos y la cara de cada uno, sin las animaciones.
-- `videos/` e `img/`: los 14 a la vez.
+- `videos/los_14_humanos.mp4`: los 14 a la vez, 2 minutos y 4 segundos, con los heridos de antes y los de ahora. `img/`: cuadros de ese video.
 - `COMO_USARLO_EN_GODOT.md` y `LICENCIAS.md`.
 - Los programas están en `pipeline/humanos_movimiento_completo/`, y los de esta entrega en `segunda_entrega/`.
